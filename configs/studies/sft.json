@@ -1,0 +1,26 @@
+{
+  "parent": "base:d8_local_final:4000",
+  "reference": "sft:d8_local_final:200",
+  "variants": [
+    {
+      "tag": "d8_sft_low_lr",
+      "sft_steps": 200,
+      "sft_init_lr_frac": 0.2,
+      "sft_mixture": "gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1"
+    },
+    {
+      "tag": "d8_sft_low_lr_long",
+      "sft_steps": 400,
+      "sft_init_lr_frac": 0.2,
+      "sft_mixture": "gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1"
+    },
+    {
+      "tag": "d8_sft_balanced",
+      "sft_steps": 400,
+      "sft_init_lr_frac": 0.2,
+      "sft_mixture": "gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1"
+    }
+  ],
+  "seed": "official training script seed 42",
+  "evaluation": "full 638 problems, official solver, batch 4"
+}

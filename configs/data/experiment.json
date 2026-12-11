@@ -1,0 +1,39 @@
+{
+  "comment": "Domain-mixture study. Fixed FineWeb source for the official tokenizer. All processing uses the official pipeline.",
+  "pretrain": {
+    "fineweb": {
+      "registry": "fineweb",
+      "num_shards": 4
+    },
+    "finemath": {
+      "registry": "finemath",
+      "num_shards": 5
+    },
+    "codeparrot": {
+      "registry": "codeparrot",
+      "num_shards": 4
+    }
+  },
+  "sft": {
+    "gsm8k": {
+      "registry": "gsm8k"
+    },
+    "mbpp": {
+      "registry": "mbpp"
+    },
+    "tinygsm": {
+      "registry": "tinygsm",
+      "max_docs": 200000
+    },
+    "metamathqa": {
+      "registry": "metamathqa"
+    },
+    "magicoder": {
+      "registry": "magicoder"
+    },
+    "smoltalk": {
+      "registry": "smoltalk",
+      "max_docs": 46000
+    }
+  }
+}

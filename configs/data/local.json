@@ -1,0 +1,39 @@
+{
+  "comment": "Local M5 study. Fixed FineWeb tokenizer source; smaller domain sources to limit disk usage.",
+  "pretrain": {
+    "fineweb": {
+      "registry": "fineweb",
+      "num_shards": 4
+    },
+    "finemath": {
+      "registry": "finemath",
+      "num_shards": 2
+    },
+    "codeparrot": {
+      "registry": "codeparrot",
+      "num_shards": 2
+    }
+  },
+  "sft": {
+    "gsm8k": {
+      "registry": "gsm8k"
+    },
+    "mbpp": {
+      "registry": "mbpp"
+    },
+    "tinygsm": {
+      "registry": "tinygsm",
+      "max_docs": 200000
+    },
+    "metamathqa": {
+      "registry": "metamathqa"
+    },
+    "magicoder": {
+      "registry": "magicoder"
+    },
+    "smoltalk": {
+      "registry": "smoltalk",
+      "max_docs": 46000
+    }
+  }
+}

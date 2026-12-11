@@ -7,3 +7,6 @@ submission*/
 .env
 .DS_Store
 .pytest_cache/
+
+artifacts/
+report/generated/

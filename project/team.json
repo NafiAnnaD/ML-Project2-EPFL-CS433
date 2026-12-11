@@ -1,0 +1,14 @@
+{
+  "confirmed_members": [
+    "Nafi Dramé"
+  ],
+  "requesting_member_name": null,
+  "team_name": null,
+  "compute_access": {
+    "service": "Local Apple Metal GPU",
+    "status": "User selected local GPU only; no Gnoto",
+    "chip": "Apple M5",
+    "unified_memory_gb": 16
+  },
+  "course_report_template": null
+}
