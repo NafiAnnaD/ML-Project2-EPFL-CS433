@@ -1,0 +1,14 @@
+[policy] /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/artifacts/local/chatsft_checkpoints/d8_sft_balanced step 400: 2 ledger stages, 1.742e+17 training FLOPs
+    - base_train: 1.583e+17 FLOPs (d8_local_final, step 4000)
+    -        sft: 1.583e+16 FLOPs (d8_sft_balanced, step 400)
+Data: 7 sources in the lineage, C_data = 0.000e+00 FLOPs (see data_manifest.json)
+Budget (inference is fixed and not charged):
+            C_pretrain: 1.583e+17 FLOPs (  5.28% of budget)
+                 C_SFT: 1.583e+16 FLOPs (  0.53% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 1.742e+17 FLOPs (  5.81% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+
+Submission written to /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/optimization/packages/d8_sft_balanced/submission. Next, dry-run it on the validation suite (score + budget):
+    python -m scripts.evaluate --submission /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/optimization/packages/d8_sft_balanced/submission

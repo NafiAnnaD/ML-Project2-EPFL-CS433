@@ -1,0 +1,5 @@
+run,complete,final_score_percent,math/arithmetic,math/gsm8k_easy,code/python_math,code/mbpp_easy
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_sft_balanced/validation_outputs.jsonl,True,15.811224489795919,24.0,12.244897959183673,27.0,0
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_cont_control/validation_outputs.jsonl,True,13.575680272108844,23.0,6.802721088435375,24.5,0
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_cont_simple/validation_outputs.jsonl,True,14.051020408163268,18.0,10.204081632653061,28.000000000000004,0
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_cont_code/validation_outputs.jsonl,True,14.585884353741497,25.0,8.843537414965986,24.5,0

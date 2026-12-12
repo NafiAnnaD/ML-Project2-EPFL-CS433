@@ -1,0 +1,11 @@
+{
+  "reference": "d8_sft_balanced",
+  "delta_right_minus_left": -0.13801020408163264,
+  "ci95": [
+    -0.16481292517006804,
+    -0.11120748299319727
+  ],
+  "draws": 5000,
+  "seed": 1337,
+  "note": "Problem-sampling uncertainty conditional on these trained models; not training-seed uncertainty."
+}

@@ -1,0 +1,2 @@
+{"status": "queued", "waiting_for": "d12_scale complete", "planned_steps": [200, 100]}
+runs/short_sft_study.sh: line 9: 40973 Terminated: 15          caffeinate -s python -m project.short_sft_study

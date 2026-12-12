@@ -1,0 +1,3630 @@
+run,id,subset,tokens,over_allowance,output
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1411,arithmetic,524,False,#### 37
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1885,arithmetic,526,False,#### 126
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-50,arithmetic,526,False,#### -780
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1352,arithmetic,526,False,#### 31
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1637,arithmetic,524,False,#### 17
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1342,arithmetic,524,False,#### 78
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-984,arithmetic,526,False,#### 112
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1010,arithmetic,524,False,#### 97
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1868,arithmetic,524,False,#### 27
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1456,arithmetic,526,False,#### 79
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-227,arithmetic,97,False,#### 62
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1072,arithmetic,84,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-29,arithmetic,524,False,#### 63
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1782,arithmetic,524,False,#### 47
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-597,arithmetic,169,False,#### 168750000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1714,arithmetic,154,False,#### 83
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-284,arithmetic,524,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-419,arithmetic,141,False,#### 20
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1836,arithmetic,125,False,#### 1250
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-278,arithmetic,524,False,#### 42
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1166,arithmetic,525,False,#### -1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-640,arithmetic,526,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1558,arithmetic,524,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1849,arithmetic,524,False,#### 87
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-489,arithmetic,526,False,#### 893
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-906,arithmetic,524,False,#### 0
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-180,arithmetic,115,False,#### 94
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-201,arithmetic,524,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1131,arithmetic,524,False,#### 24
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-430,arithmetic,526,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-64,arithmetic,524,False,#### 97
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-512,arithmetic,133,False,#### 27
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-446,arithmetic,524,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1583,arithmetic,115,False,#### 13
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1193,arithmetic,526,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1919,arithmetic,57,False,#### 97
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-621,arithmetic,524,False,#### 69
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1178,arithmetic,120,False,#### 18
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-388,arithmetic,111,False,#### 525
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-278,arithmetic,526,False,#### 685
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1665,arithmetic,524,False,#### 98
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-639,arithmetic,245,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-217,arithmetic,128,False,#### 22
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1826,arithmetic,524,False,#### 201
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-86,arithmetic,528,False,#### 4
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1125,arithmetic,526,False,#### 398
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-935,arithmetic,91,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1464,arithmetic,526,False,#### 28
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-976,arithmetic,524,False,#### 44
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-720,arithmetic,526,False,#### 808
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1289,arithmetic,141,False,#### 20
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1248,arithmetic,525,False,#### 27
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-66,arithmetic,137,False,#### 375
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1872,arithmetic,524,False,#### 95
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-222,arithmetic,526,False,#### 754
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-92,arithmetic,526,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-264,arithmetic,524,False,#### 582
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-450,arithmetic,115,False,#### 19
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-699,arithmetic,524,False,#### 24
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-132,arithmetic,70,False,#### 40
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-309,arithmetic,524,False,#### 59
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-844,arithmetic,524,False,#### 10
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-549,arithmetic,69,False,#### 9
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-1483,arithmetic,134,False,#### 5
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-620,arithmetic,60,False,#### 67
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1596,arithmetic,526,False,#### 53
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-354,arithmetic,524,False,#### 156
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1504,arithmetic,526,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-899,arithmetic,136,False,#### 21
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-706,arithmetic,73,False,#### 840
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-702,arithmetic,132,False,#### 172
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-969,arithmetic,524,False,#### 51840
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-203,arithmetic,526,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-806,arithmetic,139,False,#### 8900
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1957,arithmetic,524,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1087,arithmetic,524,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-711,arithmetic,115,False,#### 10
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-188,arithmetic,526,False,#### 385
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-935,arithmetic,106,False,#### 47
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-891,arithmetic,524,False,#### 10
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-1990,arithmetic,528,False,#### 9
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-345,arithmetic,526,False,#### 940
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-104,arithmetic,144,False,#### 21
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1560,arithmetic,524,False,#### -42
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-128,arithmetic,528,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1875,arithmetic,524,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1591,arithmetic,524,False,#### 5
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1823,arithmetic,57,False,#### 97
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1289,arithmetic,525,False,#### 896
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1380,arithmetic,118,False,#### 31
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1197,arithmetic,219,False,#### 5
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-743,arithmetic,524,False,#### 38
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-458,arithmetic,187,False,#### 55
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1635,arithmetic,210,False,#### 4
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-251,arithmetic,526,False,#### 481
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-553,arithmetic,132,False,#### 6
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-200,arithmetic,524,False,#### 8686
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-735,arithmetic,152,False,#### 8
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-62,arithmetic,191,False,#### 150
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1294,arithmetic,525,False,#### 975
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1147,arithmetic,526,False,#### 763
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1192,arithmetic,524,False,#### -1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1642,arithmetic,163,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1341,arithmetic,526,False,#### -244
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1957,arithmetic,525,False,#### 325
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-319,arithmetic,113,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1322,arithmetic,133,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1212,arithmetic,169,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1625,arithmetic,526,False,#### 27
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1041,arithmetic,176,False,#### 77
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1361,arithmetic,62,False,#### 52
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-140,arithmetic,524,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1806,arithmetic,524,False,#### 67
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-537,arithmetic,526,False,#### 66
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1747,arithmetic,524,False,#### 53
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-626,arithmetic,524,False,#### 8844
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-306,arithmetic,219,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1313,arithmetic,526,False,#### -78
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-620,arithmetic,525,False,#### 19
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1118,arithmetic,120,False,#### 427
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-935,arithmetic,526,False,#### 883
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-928,arithmetic,189,False,#### 7
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-1346,arithmetic,528,False,#### 7
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1386,arithmetic,221,False,#### 34
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1444,arithmetic,232,False,#### 1150
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1948,arithmetic,524,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1030,arithmetic,526,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1184,arithmetic,524,False,#### 91
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-985,arithmetic,524,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1303,arithmetic,526,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1043,arithmetic,207,False,#### 6720
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1920,arithmetic,526,False,#### 781
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-193,arithmetic,99,False,#### 4620
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-901,arithmetic,524,False,#### 0
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-810,arithmetic,524,False,#### 89
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1610,arithmetic,524,False,#### 52
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1348,arithmetic,526,False,#### 784
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-841,arithmetic,194,False,#### 13845841
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-857,arithmetic,526,False,#### 182
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-926,arithmetic,524,False,#### -7
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1487,arithmetic,524,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1216,arithmetic,526,False,#### 919
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-699,arithmetic,526,False,#### 505
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1091,arithmetic,526,False,#### 0
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-1070,arithmetic,524,False,#### 17
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-910,arithmetic,106,False,#### 91
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1513,arithmetic,150,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-807,arithmetic,63,False,#### 8
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-770,arithmetic,524,False,#### 57
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-25,arithmetic,528,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-573,arithmetic,524,False,#### 61
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-787,arithmetic,526,False,#### 696
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-265,arithmetic,524,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1995,arithmetic,526,False,#### 0
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-839,arithmetic,213,False,#### 5035536
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-680,arithmetic,526,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1276,arithmetic,231,False,#### 334
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-325,arithmetic,132,False,#### 9
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1318,arithmetic,130,False,#### 372
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-31,arithmetic,120,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1486,arithmetic,526,False,#### 844
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-81,arithmetic,524,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-899,arithmetic,524,False,#### 61
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-194,arithmetic,526,False,#### 826
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-87,arithmetic,524,False,#### 8
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-445,arithmetic,524,False,#### -41
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1247,arithmetic,526,False,#### 16
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-358,arithmetic,525,False,#### 897
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1782,arithmetic,526,False,#### 231
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1222,arithmetic,526,False,#### 150
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1333,arithmetic,146,False,#### 199
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-75,arithmetic,524,False,#### 30
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-523,arithmetic,528,False,#### 39
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1605,arithmetic,524,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-1874,arithmetic,526,False,#### 46
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-1319,arithmetic,524,False,#### 9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1641,arithmetic,176,False,#### 24
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/1dc-382,arithmetic,78,False,#### 36
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1375,arithmetic,526,False,#### 457
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-831,arithmetic,524,False,#### 78
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-461,arithmetic,149,False,#### 216
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-1675,arithmetic,62,False,#### 37
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-248,arithmetic,526,False,#### 702
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3ds-247,arithmetic,526,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-707,arithmetic,524,False,#### 11
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1505,arithmetic,136,False,#### 60
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2da-16,arithmetic,57,False,#### 46
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2ds-719,arithmetic,524,False,#### 39
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/3da-1943,arithmetic,526,False,#### 612
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,arithmetic/2dm-513,arithmetic,524,False,#### 35
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/653,gsm8k_easy,586,False,"Sally has received no other money into her bank account this week, so she has received no other money into her bank account.
+She has received no other money into her bank account this week, so she has received no other money into her bank account.
+She has received no other money into her bank account this week, so she has received no other money into her bank account.
+She has received no other money into her bank account this week, so she has received no other money into her bank account.
+She has received no other money into her bank account this week, so she has received no other money into her bank account.
+She has received no other money into her bank account this week, so she has received no other money into her bank account.
+She has received no other money into her bank account this week, so she has received no other money into her bank account.
+She has received no other money into her bank account this week, so she has received no other money into her bank account.
+She has received no other money into her bank account this week, so she has received no other money into her bank account.
+She has received no other money into her bank account this week, so she has received no other money into her bank account.
+She has received no other money into her bank account this week, so she has received no other money into her bank account.
+She has received no other money into her bank account this week, so she has received no other money into her bank account this week.
+She has received no other money into her bank account this week, so she has received no other money into her bank account this week.
+She has received no other money into her bank account this week, so she has received no other money into her bank account this week.
+She has received no other money into her bank account this week, so she has received no other money into her bank account this week.
+She has received no other money into her bank account this week, so she has received no other money into her bank account this week.
+She has received no other money into her bank account this week, so she has received no other money into her bank account this week.
+She has received no other money into her bank account this week, so she has received no other money into her bank account this week.
+She has received no other money into her bank account this week, so she has received no other money into her bank account this week.
+She has received no other money into her bank account this week, so she has received no other money"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/783,gsm8k_easy,220,False,#### 32
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/963,gsm8k_easy,220,False,#### 11
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1018,gsm8k_easy,145,False,#### 10600
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1106,gsm8k_easy,137,False,#### 10
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/433,gsm8k_easy,143,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/476,gsm8k_easy,141,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1127,gsm8k_easy,212,False,#### 60
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/631,gsm8k_easy,175,False,#### 2000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/769,gsm8k_easy,216,False,#### 105
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/4,gsm8k_easy,226,False,#### 1200
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/496,gsm8k_easy,190,False,#### 7
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/176,gsm8k_easy,139,False,#### 20
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1080,gsm8k_easy,143,False,#### 1200
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/866,gsm8k_easy,169,False,#### 30
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/419,gsm8k_easy,263,False,#### 8000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1208,gsm8k_easy,144,False,#### 668
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/529,gsm8k_easy,203,False,#### 72
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/655,gsm8k_easy,142,False,#### 8
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1160,gsm8k_easy,161,False,#### 126
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/958,gsm8k_easy,152,False,#### 12
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1246,gsm8k_easy,137,False,#### 640
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/366,gsm8k_easy,578,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1317,gsm8k_easy,146,False,#### 640
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/616,gsm8k_easy,570,False,#### 44
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/388,gsm8k_easy,143,False,#### 44
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/481,gsm8k_easy,174,False,#### 480
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/140,gsm8k_easy,184,False,#### 0.2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/997,gsm8k_easy,231,False,#### 1000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/79,gsm8k_easy,139,False,#### 90
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/733,gsm8k_easy,122,False,#### 20
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1232,gsm8k_easy,182,False,#### 4
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/64,gsm8k_easy,225,False,#### 5
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/82,gsm8k_easy,140,False,#### 300
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/321,gsm8k_easy,548,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1170,gsm8k_easy,185,False,#### 144
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/266,gsm8k_easy,278,False,#### 432
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1257,gsm8k_easy,211,False,#### 840
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/914,gsm8k_easy,557,False,#### 27000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/289,gsm8k_easy,577,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/942,gsm8k_easy,170,False,#### 135
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/46,gsm8k_easy,206,False,#### 12
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1163,gsm8k_easy,155,False,#### 54
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/617,gsm8k_easy,204,False,#### 9
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/930,gsm8k_easy,265,False,#### 456
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/630,gsm8k_easy,169,False,#### 90
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1126,gsm8k_easy,231,False,#### 10000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1225,gsm8k_easy,193,False,#### 6
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1179,gsm8k_easy,159,False,#### 20
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/134,gsm8k_easy,153,False,#### 1680
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/548,gsm8k_easy,148,False,#### 90
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/869,gsm8k_easy,164,False,#### 22000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1234,gsm8k_easy,137,False,#### 132
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/241,gsm8k_easy,556,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/413,gsm8k_easy,575,False,#### 99
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1204,gsm8k_easy,179,False,#### 42
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1268,gsm8k_easy,157,False,#### 324
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/499,gsm8k_easy,233,False,#### 1500
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/57,gsm8k_easy,588,False,#### 50
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/440,gsm8k_easy,125,False,#### 184
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/166,gsm8k_easy,576,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/809,gsm8k_easy,202,False,#### 100
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1158,gsm8k_easy,230,False,#### 11200
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/120,gsm8k_easy,138,False,#### 1800
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/450,gsm8k_easy,596,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1152,gsm8k_easy,559,False,#### 20
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/112,gsm8k_easy,191,False,#### 1440
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/516,gsm8k_easy,147,False,#### 13
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/656,gsm8k_easy,142,False,#### 50
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/139,gsm8k_easy,202,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1278,gsm8k_easy,169,False,#### 173
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/562,gsm8k_easy,596,False,#### 5
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/232,gsm8k_easy,135,False,#### 150
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/0,gsm8k_easy,225,False,#### 192
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/720,gsm8k_easy,219,False,#### 5
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1162,gsm8k_easy,120,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/613,gsm8k_easy,553,False,#### 1000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/957,gsm8k_easy,154,False,#### 81
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/127,gsm8k_easy,125,False,#### 140
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/899,gsm8k_easy,180,False,#### 40
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/541,gsm8k_easy,575,False,#### 4444
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/462,gsm8k_easy,103,False,#### 15
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/160,gsm8k_easy,571,False,#### 7
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/668,gsm8k_easy,132,False,#### 4
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1194,gsm8k_easy,216,False,#### 2400
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/758,gsm8k_easy,177,False,#### 21
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1,gsm8k_easy,104,False,#### 5
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/180,gsm8k_easy,157,False,#### 0
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/107,gsm8k_easy,294,False,#### 14
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1273,gsm8k_easy,150,False,#### 12
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/41,gsm8k_easy,252,False,#### 9000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/493,gsm8k_easy,585,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/105,gsm8k_easy,117,False,#### 15
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/591,gsm8k_easy,272,False,#### 246
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/473,gsm8k_easy,185,False,#### 30
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/863,gsm8k_easy,129,False,#### 70
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1224,gsm8k_easy,553,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/253,gsm8k_easy,186,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/660,gsm8k_easy,128,False,#### 25.0
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/884,gsm8k_easy,166,False,#### 20
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/59,gsm8k_easy,125,False,#### 12000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1081,gsm8k_easy,137,False,#### 15
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1149,gsm8k_easy,549,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/89,gsm8k_easy,149,False,#### 10
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/222,gsm8k_easy,127,False,#### 136
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/628,gsm8k_easy,185,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/595,gsm8k_easy,540,False,#### 3
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/463,gsm8k_easy,168,False,#### 6
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1025,gsm8k_easy,136,False,#### 180
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1091,gsm8k_easy,293,False,#### 22000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/88,gsm8k_easy,138,False,#### 1000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/888,gsm8k_easy,104,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1293,gsm8k_easy,179,False,#### 20000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/329,gsm8k_easy,178,False,#### 9
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1143,gsm8k_easy,150,False,#### 600
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/579,gsm8k_easy,100,False,#### 10
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/695,gsm8k_easy,142,False,#### 32
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/235,gsm8k_easy,171,False,#### 160
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/902,gsm8k_easy,557,False,#### 45.0
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/431,gsm8k_easy,586,False,#### 2
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1103,gsm8k_easy,588,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/420,gsm8k_easy,177,False,#### 4000
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1250,gsm8k_easy,124,False,#### 55
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/913,gsm8k_easy,307,False,#### 292
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1184,gsm8k_easy,129,False,#### 100
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/705,gsm8k_easy,160,False,#### 6
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/114,gsm8k_easy,187,False,#### 0
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/181,gsm8k_easy,229,False,#### 190
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/756,gsm8k_easy,171,False,#### 132
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/767,gsm8k_easy,150,False,#### 30
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/845,gsm8k_easy,141,False,#### 4
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/196,gsm8k_easy,127,False,#### 80
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1214,gsm8k_easy,151,False,#### 20
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/56,gsm8k_easy,560,False,#### 7142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1305,gsm8k_easy,158,False,#### 5400
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/334,gsm8k_easy,572,False,#### 1
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/752,gsm8k_easy,157,False,#### 1600
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/977,gsm8k_easy,165,False,#### 32
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/517,gsm8k_easy,566,False,#### 4
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/1168,gsm8k_easy,156,False,#### 26
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,gsm8k_easy/670,gsm8k_easy,157,False,#### 5
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/xqNHNf18thgykLAa,python_math,168,False,"def solution() -> int:
+    '''
+    Ora had 4 Book . He mince each Book into 17 slices . How many Book slices did Ora make?
+    '''
+    Book_slices = 4
+    Book_slices = 17
+    Book_slices = Book_slices * Book_slices
+    result = Book_slices
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/smjqv5PrRHuGja3W,python_math,191,False,"def solution() -> int:
+    """"""
+    Kurt had 211 cherry.
+    George get hold of some cherry.
+    Now Curtis has 65  cherry.
+    How many did George get hold ofs?
+    """"""
+    cherry_initial = 211
+    cherry_initial = 65
+    cherry_initial = cherry_initial - cherry_initial
+    result = cherry_initial
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/x1qr8QkpO9POXqvP,python_math,166,False,"def solution() -> int:
+    """"""
+    Joshua get hold of 4 bags of Press . how many Press in each bag?
+    If total 33 Press Joshua  get hold of.
+    """"""
+    total_capacity = 33
+    
+    total_capacity = total_capacity * 4
+    
+    result = total_capacity
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/dYliK9JVJhRcFXeU,python_math,177,False,"def solution() -> int:
+    """"""
+    Clinton had 163 kiwi.
+    Joshua take hold of some kiwi.
+    Now Clifford has 24  kiwi.
+    How many did Joshua take hold ofs?
+    """"""
+    kiwi = 163
+    kiwi = 24
+    
+    result = kiwi
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/KMH6fw1Z0LGg6q33,python_math,189,False,"def solution() -> int:
+    """"""
+    Elinor wants to share some kiwi among 15 friends.If each friend get 8 kiwi, then how many kiwi john would have?
+    """"""
+    kiwi_per_friend = 8
+    kiwi_per_friend = 8
+    
+    total_kiwi = kiwi_per_friend * kiwi_per_friend
+    
+    result = total_kiwi
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/x02HlXY83X1uOjmY,python_math,174,False,"def solution() -> int:
+    """"""
+    Beverly had 118 banana.
+    Barbara clasped some banana.
+    Now Beverly has 20  banana.
+    How many did Barbara claspeds?
+    """"""
+    banana_banana = 118
+    banana_banana = 20
+    
+    result = banana_banana
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/Ic5jCSy8KpHnIpw7,python_math,250,False,"def solution() -> int:
+    """"""
+    Eve ran 0.7 mile and walked 0.6 mile . How much farther did Eve run than walk ?#### 0.7
+    
+    distance = 0.7
+    
+    distance_difference = 0.6 - distance
+    
+    distance_difference_in_distance = distance_difference * 0.7
+    
+    distance_difference_in_distance = distance_difference * 0.8
+    
+    difference_in_distance = distance_difference_in_distance - distance_difference_in_distance
+    
+    result = difference_in_distance
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/FQAROK4eDjACnu2K,python_math,176,False,"def solution() -> int:
+    """"""
+    Vincent had 39 toy.
+    Christopher presented him some more.
+    Now Vincent has 139 toy.
+    How many did Christopher present him?
+    """"""
+    total_toy = 39
+    
+    Vincent_toy = 139
+    
+    result = total_toy - Vincent_toy
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/G9VT3QxYYjKNmEpt,python_math,168,False,"def solution() -> int:
+    """"""
+    Bonnie had some raspberry.
+    Vanessa took 18 from him.
+    Now Bonnie has 80 raspberry.
+    How many raspberry Bonnie had initially?
+    """"""
+    raspberry = 18
+    
+    raspberry = 80
+    
+    result = raspberry
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/1okVjYk3FAePYN19,python_math,174,False,"def solution() -> int:
+    """"""
+    Dorothy wants to dispense 75 Biscuits among 28 friends.
+    How many would each friend earn?
+    """"""
+    num_friends = 28
+    num_friends_per_friend = 75
+    
+    total_num_friends = num_friends * num_friends_per_friend
+    
+    result = total_num_friends
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/jwZRvx34M3K7COgE,python_math,168,False,"def solution() -> int:
+    """"""
+    Jimmy had 175 lime.
+    Kevin gripped some lime.
+    Now Jimmy has 86  lime.
+    How many did Kevin grippeds?
+    """"""
+    lime_Jimmy = 175
+    lu_Jimmy = 86
+    
+    result = lu_Jimmy
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/sGySi33uvm9xdfaE,python_math,147,False,"def solution() -> int:
+    """"""
+    Joshua had 15 pear.
+    Eric presented him some more.
+    Now Joshua has 57 pear.
+    How many did Eric present him?
+    """"""
+    
+    result = 15
+    
+    result = 15
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/6y5kTOBCfLiM5H5P,python_math,201,False,"def solution() -> int:
+    """"""
+    Bethany had some Pen.
+    James took 34 from him.
+    Now Bethany has 41 Pen.
+    How many Pen Bethany had in the beginning?
+    """"""
+    Pen_in_beginning = 34
+    Pen_in_beginning = 41
+    Pen_in_beginning = Pen_in_beginning - Pen_in_beginning
+    result = Pen_in_beginning
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/n6OxT9dQHvtScJJX,python_math,180,False,"def solution() -> int:
+    """"""
+    Frank had 62 pineapples.
+    He splits all pineapples evenly among some friends.
+    How many friends were there, If each of his friend get 30 pineapples?
+    """"""
+    total_pineapples = 62
+    num_friends = total_pineapples // 30
+    result = num_friends
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/Rp0601FduEvnxSxo,python_math,225,False,"def solution() -> int:
+    """"""
+    Luke had 20 stickers.
+    He bought 12 stickers from a store in the mall and got 20 stickers for his birthday.
+    Then Luke gave 5 of the stickers to his sister and used 8 to decorate a greeting card.
+    How many stickers does Luke have left?
+    """"""
+    stickers = 20
+    stickers = stickers - 12
+    stickers = stickers - 5
+    stickers = stickers - 8
+    result = stickers
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/0vVYiUxIktCtEzND,python_math,187,False,"def solution() -> int:
+    """"""
+    Juanita had some lychee.
+    Phil took 44 from him.
+    Now Juanita has 67 lychee.
+    How many lychee Juanita had at first?
+    """"""
+    total_picks = 44
+    
+    juanita_picks = 67
+    
+    result = juanita_picks
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/Q5v6UkjGZcOWxYfo,python_math,195,False,"def solution() -> int:
+    """"""
+    John had some apricot.
+    John has 79 apricot.
+    How many apricot John had primitively?
+    """"""
+    apricot_john = 79
+    apricot_john = 79
+    
+    apricot_john = apricot_john - apricot_john
+    
+    result = apricot_john
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/MwDeO6MxzYHzcCfc,python_math,168,False,"def solution() -> int:
+    """"""
+    Richard had 292 Flower.
+    Erica clasped some Flower.
+    Now Richard has 40  Flower.
+    How many did Erica claspeds?
+    """"""
+    Flower = 292
+    Flower = 40
+    
+    result = Flower + Flower
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/Cestex7jPNdV2Wlp,python_math,175,False,"def solution() -> int:
+    """"""
+    Daniel had some coconut.
+    Clair took 51 from him.
+    Now Daniel has 77 coconut.
+    How many coconut Daniel had primitively?
+    """"""
+    total_money = 77
+    
+    coconut_money = 77
+    
+    result = total_money - coconut_money
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/mweFTP2D199ImMPJ,python_math,570,False,"def solution() -> int:
+    """"""
+    Mignon had some Beg.
+    James gave him 4 more.
+    Now Mignon has 17 Beg.
+    How many Beg did Mignon have originally?
+    """"""
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/1pDFIbGCD1hTLnoM,python_math,571,False,"def solution() -> int:
+    """"""
+    Lorraine had some Biscuit.
+    Larry took 88 from him.
+    Now Lorraine has 94 Biscuit.
+    How many Biscuit Lorraine had at first?
+    """"""
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/1BBKHylo0wuNnKoh,python_math,152,False,"def solution() -> int:
+    '''
+    Sally had 8 pennies and 7 nickels in her bank . Her dad gave her 9 nickels and her mother gave her 2 nickels . How many nickels does Sally have now ?#### 2
+The answer is: 2"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/IyU1PpVLMonCQ87Y,python_math,568,False,"def solution() -> int:
+    """"""
+    Matthew had 199 peach.
+    Willie clutched some peach.
+    Now Matthew has 46  peach.
+    How many did Willie clutcheds?
+    """"""
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/rMuNuE3aSgxEAOyx,python_math,177,False,"def solution() -> int:
+    """"""
+    Bernard has 152 Marbles.
+    George gave him 192 more.
+    How many Marbles does Bernard have to sum?
+    """"""
+    total_Marbles = 152
+    marbles_George = 192
+    marbles_Bernard = total_Marbles - marbles_George
+    result = marbles_Bernard
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/yxh6Unzm1tdYben5,python_math,201,False,"def solution() -> int:
+    """"""
+    Joan has 47 green and 48 red marbles . Fred took 24 of Joan 's green marbles . How many green marbles does Joan now have ?#### 24
+    
+    green_marbles = 47
+    
+    red_marbles = 48
+    
+    green_marbles = green_marbles - red_marbles
+    
+    result = green_marbles
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/1pC15ylxS2laFppm,python_math,159,False,"def solution() -> int:
+    """"""
+    Tina had 7 mango.
+    Jasmine contributeed him some more.
+    Now Tina has 166 mango.
+    How many did Jasmine contribute him?
+    """"""
+    mango = 7
+    jasmine = mango - 166
+    result = jasmine
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/oX0mWSyJoAoaMR7v,python_math,195,False,"def solution() -> int:
+    """"""
+    Anita had some Book.
+    Jean gave him 6 more.
+    Now Anita has 28 Book.
+    How many Book did Anita have incipiently?
+    """"""
+    book_initial = 28
+    book_initial = 28
+    
+    book_initial = book_initial + book_initial
+    
+    result = book_initial
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/6R1P2sOy778rC6TQ,python_math,562,False,"def solution() -> int:
+    """"""
+    Diane had 165 Chocolate.
+    Wm took 55 from him.
+    Now How many Chocolate Diane have difference?
+    """"""
+    
+    result = 165
+    
+    
+    
+    
+    result = 165
+    
+    
+    
+    
+    result = result
+    
+    
+    
+    
+    
+    result = result
+    
+    
+    
+    
+    
+    
+    result = result
+    
+    
+    
+    
+    
+    
+    result = result
+    
+    
+    
+    
+    
+    
+    
+    
+    result = result
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/CraLlIcXWu2hCnAV,python_math,179,False,"def solution() -> int:
+    """"""
+    Mary wants to impart 547 limes among 24 friends.
+    How many would each friend obtain?
+    """"""
+    num_friends = 24
+    num_friends_per_friend = 547
+    
+    num_friends_per_friend = num_friends_per_friend / num_friends_per_friend
+    
+    result = num_friends_per_friend
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/RIzvChYLIQY4K40X,python_math,196,False,"def solution() -> int:
+    """"""
+    Kathryn had some lychee.
+    Pauline took 10 from him.
+    Now Kathryn has 28 lychee.
+    How many lychee Kathryn had initially?
+    """"""
+    kathryn_total = 10
+    kathryn_total = 28
+    
+    result = kathryn_total - kathryn_total
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/WiugDz5NcHjAHgaG,python_math,163,False,"def solution() -> int:
+    """"""
+    Leonard invest 4 bags of pear . how many pear in each bag?
+    If total 80 pear Leonard  invest.
+    """"""
+    total_bags = 80
+    
+    total_bags_in_bag = total_bags * 4
+    
+    result = total_bags_in_bag
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/2acHOC5t7mQIOFXQ,python_math,148,False,"def solution() -> int:
+    """"""
+    Tami pay for 10 bags of Banana . how many Banana in each bag?
+    If total 31 Banana Tami  pay for.
+    """"""
+    total_cost = 10 * 31
+    
+    result = total_cost
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/RbW1OkX4eKtkZFTM,python_math,168,False,"def solution() -> int:
+    """"""
+    Fred had some Flower.
+    Bobby took 78 from him.
+    Now Fred has 98 Flower.
+    How many Flower Fred had at first?
+    """"""
+    Flower_Fred = 78
+    Flower_Fred = 98
+    Flower_Fred = Flower_Fred - Flower_Fred
+    result = Flower_Fred
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/R97mmYkcgyfo82qA,python_math,186,False,"def solution() -> int:
+    """"""
+    Cheryl had 193 cherry.
+    Now Cheri has 32  cherry.
+    How many did Michele graspeds?
+    """"""
+    cherry_initial = 193
+    cherry_initial = 32
+    
+    cherry_initial = cherry_initial - cherry_initial
+    
+    result = cherry_initial
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/7bgnepsLm09F5GGf,python_math,173,False,"def solution() -> int:
+    '''
+    The Montoya family spends 0.6 of their budget on groceries and another 0.2 going out to eat.
+    Altogether, what fraction of their budget does the Montoya family spend on food?
+    '''
+    budget = 0.6 * 0.6
+    result = budget
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/RkqdLSzUKmkdL6ln,python_math,129,False,"def solution() -> int:
+    '''
+    Tom found 5 seashells on the beach.
+    he gave Jessica 2 of the seashells.
+    How many seashells does he now have ?#### 2
+The answer is: 2"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/P0MLawHTRsy9bNae,python_math,232,False,"def solution() -> int:
+    """"""
+    Paige had 11 songs on her mp3 player.
+    If she deleted 9 old songs from it and then added 8 new songs, how many songs does she have on her mp3 player?
+    """"""
+    songs_on_player = 11
+    songs_ deleted = 9
+    songs_added = 8
+    
+    songs_on_player_with_additional = songs_on_player - songs_added
+    
+    result = songs_on_player_with_additional
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/CqQwt9nDO2VPlewR,python_math,187,False,"def solution() -> int:
+    """"""
+    Bridget has 59 Marbles.
+    James gave him 117 more.
+    How many Marbles does Bridget have add?
+    """"""
+    total_Marbles = 59
+    
+    james_Marbles = 117
+    
+    Bridget_Marbles = total_Marbles - james_Marbles
+    
+    result = Bridget_Marbles
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/vkelBiPd2TAB9zaL,python_math,185,False,"def solution() -> int:
+    """"""
+    Desiree had some Mango.
+    Carl took 12 from him.
+    Now Desiree has 23 Mango.
+    How many Mango Desiree had originally?
+    """"""
+    Mango_Mango = 12
+    Mango_Mango = 23
+    
+    result = Mango_Mango - Mango_Mango
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/v1BfQPoBkBuCQ77g,python_math,197,False,"def solution() -> int:
+    """"""
+    Timothy had some quince.
+    Amy took 18 from him.
+    Now Timothy has 94 quince.
+    How many quince Timothy had in the first?
+    """"""
+    quince_total = 18
+    quince_total = 94
+    
+    quince_quince = quince_total - quince_total
+    
+    result = quince_quince
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/rhlY4AIwQGMybl8s,python_math,170,False,"def solution() -> int:
+    """"""
+    Jakie pick up 7 bags of Banana . how many Banana in each bag?
+    If total 84 Banana Judith  pick up.
+    """"""
+    total_bags = 84
+    
+    total_bags_in_bag = total_bags * 7
+    
+    result = total_bags_in_bag
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/LPbr8WYxZVWcFR8c,python_math,198,False,"def solution() -> int:
+    '''
+    Lucas had 11 cherry.
+    Alfred supplyed him some more.
+    Now Lucilla has 113 cherry.
+    How many did Alfred supply him?
+    '''
+    cherry_initial = 11
+    cherry_initial = 113
+    
+    cherry_initial = cherry_initial - cherry_initial
+    
+    result = cherry_initial
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/LfFL2GZX9EkWNqL5,python_math,157,False,"def solution() -> int:
+    """"""
+    Joseph has 191 Marbles.
+    Debra gave him 76 more.
+    How many Marbles does Joseph have add?
+    """"""
+    Marbles = 191
+    Debra_given = 76
+    
+    result = Marbles - Debra_given
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/yZSpNfUnivMXnb9U,python_math,186,False,"def solution() -> int:
+    """"""
+    Elba had 1 Banana.
+    Elia accorded him some more.
+    Now Elba has 101 Banana.
+    How many did Elia accord him?
+    """"""
+    banana_count = 1
+    
+    Elia_count = 101
+    
+    result = banana_count + Elia_count
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/YvvpvrlEmuG4X4l4,python_math,201,False,"def solution() -> int:
+    """"""
+    Timothy had 22 lime.
+    Yulanda bestowed him some more.
+    Now Timothy has 72 lime.
+    How many did Yulanda bestow him?
+    """"""
+    lime_total = 22
+    Yulanda_total = 72
+    
+    Yulanda_total = lime_total - Yulanda_total
+    
+    result = Yulanda_total
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/JrVDWcunZJAdet3G,python_math,192,False,"def solution() -> int:
+    """"""
+    Aaron had 242 avocado.
+    Catherine grasped some avocado.
+    Now Aaron has 44  avocado.
+    How many did Catherine graspeds?
+    """"""
+    avocado_initial = 242
+    avocado_possessed = 44
+    
+    avocado_possessed = avocado_possessed - avocado_possessed
+    
+    result = avocado_possessed
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/6T8MqYRD468BfeRP,python_math,169,False,"def solution() -> int:
+    """"""
+    Leslie had 160 Bread.
+    Leslie clutched some Bread.
+    Now Leslie has 19  Bread.
+    How many did Katharine clutcheds?
+    """"""
+    
+    result = 160
+    
+    
+    result = 19
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/iKALV3W67P6wjf2r,python_math,166,False,"def solution() -> int:
+    """"""
+    Earl has 109 Marbles.
+    Joseph gave him 71 more.
+    How many Marbles does Earl have total?
+    """"""
+    total_Marbles = 109
+    
+    Marbles_Joseph = 71
+    
+    result = total_Marbles - Marbles_Joseph
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/6eiYMuqMMejjVhMP,python_math,155,False,"def solution() -> int:
+    """"""
+    Charles had some raspberry.
+    Gloria gave him 2 more.
+    Now Charles has 17 raspberry.
+    How many raspberry did Charles have to begin with?
+    """"""
+    raspberry = 17
+    
+    result = raspberry
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/wQFwpgVwx0vSC7Xb,python_math,188,False,"def solution() -> int:
+    '''
+    James had some apple.
+    Michael took 17 from him.
+    Now James has 91 apple.
+    How many apple James had at first?
+    '''
+    james_taken = 17
+    james_taken = 91
+    
+    james_taken = james_taken - 17
+    
+    result = james_taken
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/qXihXsiqqUFAJEYr,python_math,200,False,"def solution() -> int:
+    """"""
+    Bryan had some kiwi.
+    Ray took 55 from him.
+    Now Bryan has 55 kiwi.
+    How many kiwi Bryan had incipiently?
+    """"""
+    kiwi_kiwi = 55
+    kiwi_kiwi = 55
+    
+    kiwi_kiwi = kiwi_kiwi - kiwi_kiwi
+    
+    result = kiwi_kiwi
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/E4Zffe80GeBSYB1F,python_math,564,False,"def solution() -> int:
+    """"""
+    Scott had some Chocolate.
+    Bobby gave him 6 more.
+    Now Scott has 37 Chocolate.
+    How many Chocolate did Scott have initially?
+    """"""
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/jEZBoQUUzk5h627H,python_math,187,False,"def solution() -> int:
+    """"""
+    Jessica had 8 quarters in her bank . Her sister borrowed 3 of her quarters . How many quarters does Jessica have now ?#### 3
+    
+    quarters_in_bank = 8
+    
+    quarters_borrowed = 3
+    
+    quarters_now = quarters_in_bank - quarters_borrowed
+    
+    result = quarters_now
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/4tM8rvfCSd6DwDBb,python_math,187,False,"def solution() -> int:
+    """"""
+    Ronald had some Press.
+    Doreatha took 44 from him.
+    Now Ronald has 74 Press.
+    How many Press Ronald had to begin with?
+    """"""
+    total_press = 44
+    
+    Ronald_press = 74
+    
+    Ronald_press = total_press - Ronald_press
+    
+    result = Ronald_press
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/PZA8qeUkbD3msc7M,python_math,190,False,"def solution() -> int:
+    """"""
+    Anthony had 23 toy.
+    Carmen gifted him some more.
+    Now Anthony has 173 toy.
+    How many did Carmen gift him?
+    """"""
+    Anthony_money = 23
+    Carmen_money = 173
+    
+    Anthony_gift = Anthony_money - Carmen_money
+    
+    result = Anthony_gift
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/Znn7qmUrIFZ8firX,python_math,172,False,"def solution() -> int:
+    """"""
+    Anthony had some Car.
+    Evelyn gave him 6 more.
+    Now Anthony has 14 Car.
+    How many Car did Anthony have originally?
+    """"""
+    car_dave = 14
+    car_dave = 6
+    
+    result = car_dave + car_dave
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/0v0idCX138Kif3Sx,python_math,186,False,"def solution() -> int:
+    '''
+    Christopher had some apple.
+    He divide each apple into 25 slices.
+    If total 190 apple slices Christopher make, then how many apple Christopher had?
+    '''
+    total_slices = 190
+    total_slices = 25
+    apple_slices = total_slices / total_slices
+    result = apple_slices
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/Th6dSpy1sSOhk8eB,python_math,164,False,"def solution() -> int:
+    """"""
+    Marcus had some Car.
+    John gave him 2 more.
+    Now Marcus has 18 Car.
+    How many Car did Marcus have primitively?
+    """"""
+    Car_Marcus = 18
+    Car_Marcus = Car_Marcus + 2
+    result = Car_Marcus
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/b6f6RoEfx8fnj0r3,python_math,188,False,"def solution() -> int:
+    """"""
+    George had 268 apricot.
+    Mary take hold of some apricot.
+    Now George has 63  apricot.
+    How many did Mary take hold ofs?
+    """"""
+    apricot = 268
+    
+    mary_apricot = 63
+    
+    result = mary_apricot
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/8wKdIGig47uYD4Y3,python_math,166,False,"def solution() -> int:
+    """"""
+    Angela had some Biscuit.
+    Iva took 31 from him.
+    Now Angela has 79 Biscuit.
+    How many Biscuit Angela had primitively?
+    """"""
+    Biscuit = 31
+    Biscuit = 79
+    
+    result = Biscuit + Biscuit
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/eKEdlEaAhTBZXW9T,python_math,175,False,"def solution() -> int:
+    """"""
+    Dora had 186 papaya.
+    Hugo lay hold of some papaya.
+    Now Dora has 77  papaya.
+    How many did Hugo lay hold ofs?
+    """"""
+    papaya = 186
+    Hugo = 77
+    
+    result = Hugo
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/9QsOuDWhKv2exnRZ,python_math,557,False,"def solution() -> int:
+    """"""
+    Anne weighs 67 pounds.
+    Douglas weighs 52 pounds.
+    How much heavier is Anne than Douglas?
+    """"""
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/t1P3pgPYoKbFrz8S,python_math,179,False,"def solution() -> int:
+    """"""
+    Joyce had 238 Banana.
+    Stephen get hold of some Banana.
+    Now Joyce has 91  Banana.
+    How many did Stephen get hold ofs?
+    """"""
+    banana_capacity = 238
+    
+    joyce_capacity = 91
+    
+    result = joyce_capacity
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/jMtsueOWW2doODQr,python_math,151,False,"def solution() -> int:
+    """"""
+    Teresa had some avocado.
+    Mike took 24 from him.
+    Now Teresa has 88 avocado.
+    How many avocado Teresa had initially?
+    """"""
+    initial_amount = 88
+    
+    result = initial_amount - 24
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/iV62d0dVBIbdyLtf,python_math,205,False,"def solution() -> int:
+    """"""
+    Diane had 31 mango.
+    Joseph offered him some more.
+    Now Diane has 123 mango.
+    How many did Joseph offer him?
+    """"""
+    diane_mango = 31
+    diane_mango = 123
+    diane_mango = diane_mango - 31
+    diane_mango = diane_mango - 31
+    result = diane_mango
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/yLULbos7XFJQVmlw,python_math,171,False,"def solution() -> int:
+    """"""
+    Robert had 147 blackberry.
+    Alexandra clasped some blackberry.
+    Now Robert has 14  blackberry.
+    How many did Alexandra claspeds?
+    """"""
+    blackberry = 147
+    blackberry = 14
+    
+    result = blackberry
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/fu4Nbrhj5RhceUSb,python_math,176,False,"def solution() -> int:
+    """"""
+    Robert buy 13 bags of blueberry . how many blueberry in each bag?
+    If total 72 blueberry Robert  buy.
+    """"""
+    total_blueberry = 72
+    num_blueberry = 13
+    
+    total_blueberry = total_blueberry * num_blueberry
+    
+    result = total_blueberry
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/YudHgti5KfPT7lyZ,python_math,159,False,"def solution() -> int:
+    """"""
+    Alma had 19 peach.
+    Virginia accorded him some more.
+    Now Alma has 42 peach.
+    How many did Virginia accord him?
+    """"""
+    peach = 19
+    
+    
+    
+    result = peach
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/QkQdQ9PdWDLlAwwJ,python_math,568,False,"def solution() -> int:
+    """"""
+    Hugo had some Biscuit.
+    Helen took 20 from him.
+    Now Eugene has 49 Biscuit.
+    How many Biscuit Eugene had initially?
+    """"""
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/Dbsg4u37oalkCmkl,python_math,179,False,"def solution() -> int:
+    """"""
+    Kimberly wants to share 46 Begs among 12 friends.
+    How many would each friend acquire?
+    """"""
+    num_friends = 12
+    num_friends_per_friend = 46
+    
+    num_friends_per_friend = num_friends_per_friend / num_friends_per_friend
+    
+    result = num_friends_per_friend
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/PxwO6KQX1cXAgYld,python_math,164,False,"def solution() -> int:
+    """"""
+    Janet had some Mango.
+    Shawn gave him 9 more.
+    Now Janet has 26 Mango.
+    How many Mango did Janet have in the first?
+    """"""
+    Mango = 26
+    Mango = Mango + 9
+    result = Mango
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/zU0yKmF6EAH18Ajx,python_math,180,False,"def solution() -> int:
+    """"""
+    Edwin had 106 apple.
+    Nancy grasped some apple.
+    Now Edwin has 11  apple.
+    How many did Nancy graspeds?
+    """"""
+    apple_initial = 106
+    apple_initial = 11
+    
+    result = apple_initial - apple_initial
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/bIWUqZwbVziUVpAE,python_math,149,False,"def solution() -> int:
+    """"""
+    Joseph had some lemon.
+    Dylan took 45 from him.
+    Now Joseph has 61 lemon.
+    How many lemon Joseph had at first?
+    """"""
+    total_lemon = 45
+    
+    result = total_lemon
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/WrrxvCPr9LbCyGV7,python_math,175,False,"def solution() -> int:
+    '''
+    Samuel had some toy.
+    Walter gave him 4 more.
+    Now Samuel has 24 toy.
+    How many toy did Samuel have in the first?
+    '''
+    toy_start = 24
+    toy_end = 24 + 4
+    toy_start = toy_start + toy_end
+    result = toy_start
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/YFX8IXK5dbbZzNVx,python_math,197,False,"def solution() -> int:
+    """"""
+    Karen snap up 18 bags of blackcurrant . how many blackcurrant in each bag?
+    If total 24 blackcurrant Karen  snap up.
+    """"""
+    total_bags = 18
+    blackcurrant_bags = 24
+    
+    total_bags_with_blackcurrant = total_bags * blackcurrant_bags
+    
+    result = total_bags_with_blackcurrant
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/Pv8osvfl7ATkWiFL,python_math,180,False,"def solution() -> int:
+    """"""
+    Sean had 4 Biscuit . He divide each Biscuit into 12 slices . How many Biscuit slices did Sean make?
+    """"""
+    Biscuit_slices = 4
+    slices_per_biscuit = 12
+    
+    total_slices = slices_per_biscuit * 2
+    
+    result = total_slices
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/tIKrQnEtg37tqBGR,python_math,164,False,"def solution() -> int:
+    """"""
+    Linda had 25 orange.
+    Regina accorded him some more.
+    Now Linda has 99 orange.
+    How many did Regina accord him?
+    """"""
+    orange = 25
+    
+    Regina = orange - 0
+    
+    result = Regina
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/06vz9FRhHmqvHEnm,python_math,141,False,"def solution() -> int:
+    """"""
+    Ralph has 86 Marbles.
+    Leslie gave him 97 more.
+    How many Marbles does Ralph have all together?
+    """"""
+    total_Marbles = 86
+    
+    result = total_Marbles
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/25bOr9u9JF6LDV3g,python_math,173,False,"def solution() -> int:
+    """"""
+    Albert had 24 lychee.
+    Leonard offered him some more.
+    Now Albert has 129 lychee.
+    How many did Leonard offer him?
+    """"""
+    Albert_practiced = 24
+    Leonard_practiced = 129
+    
+    result = Leonard_practiced
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/Ju607mW6ccZENT42,python_math,147,False,"def solution() -> int:
+    """"""
+    Kurt had some pear.
+    Robert took 77 from him.
+    Now Curtis has 96 pear.
+    How many pear Curtis had in the first?
+    """"""
+    
+    result = 77
+    
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/DyAnQmUYwoZlsUhe,python_math,569,False,"def solution() -> int:
+    '''
+    William had 189 papaya.
+    George gripped some papaya.
+    Now William has 54  papaya.
+    How many did George grippeds?
+    '''
+    papaya = 189
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george = 54
+    
+    george ="
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/s2ayYXoFlRteQR52,python_math,137,False,"def solution() -> int:
+    """"""
+    Connie had 141 plum.
+    Carrie took 139 from him.
+    Now How many plum Connie have left?
+    """"""
+    plum = 141
+    
+    result = plum
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/WIMT6an3c47ewKMb,python_math,165,False,"def solution() -> int:
+    """"""
+    Joseph had 175 Flower.
+    Cynthia took 38 from him.
+    Now How many Flower Joseph have difference?
+    """"""
+    Flower_initial = 175
+    Flower_taken = 38
+    Flower_difference = Flower_initial - Flower_initial
+    result = Flower_difference
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/TY97DN1onZyVh1Ph,python_math,154,False,"def solution() -> int:
+    """"""
+    Charles invest 8 bags of blackcurrant , each one method that satisfies the condition.
+    If total 26 blackcurrant Charles  invest. """"""
+    total_bags = 26
+    total_bags = total_bags * 8
+    result = total_bags
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/TQFifa2goITUDX7K,python_math,163,False,"def solution() -> int:
+    '''
+    Lauren had some orange.
+    Michele gave him 2 more.
+    Now Lauren has 37 orange.
+    How many orange did Lauren have originally?
+    '''
+    orange_initial = 37
+    orange_given = 2
+    result = orange_initial + orange_given
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/DSb1jrlobb6BVeGm,python_math,182,False,"def solution() -> int:
+    """"""
+    Mary has 66 Marbles.
+    William gave him 166 more.
+    How many Marbles does Mary have all together?
+    """"""
+    total_Marbles = 66
+    
+    Marbles_given = 166
+    
+    total_Marbles = total_Marbles - Marbles_given
+    
+    result = total_Marbles
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/KpHjrW9UJ9lf4pFU,python_math,186,False,"def solution() -> int:
+    """"""
+    Petra had some lemon.
+    Donald took 87 from him.
+    Now Petra has 96 lemon.
+    How many lemon Petra had originally?
+    """"""
+    lemon_total = 96
+    lemon_leave = 87
+    
+    lemon_leave = lemon_total - lemon_leave
+    
+    result = lemon_leave
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/z7SFsyI0EyrXAeQ2,python_math,560,False,"def solution() -> int:
+    """"""
+    Travis wants to share 579 coconuts among 6 friends.
+    How many would each friend come by?
+    """"""
+    total_cocococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococ"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/goA6saUWg7IMB69V,python_math,180,False,"def solution() -> int:
+    """"""
+    Donald had 122 cherry.
+    Stacey took 114 from him.
+    Now How many cherry Donald have decreased by?
+    """"""
+    cherry_initial = 122
+    cherry_taken = 114
+    
+    cherry_decrease = cherry_taken - cherry_taken
+    
+    result = cherry_decrease
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/RtQ1OT6G2uG8Qm6u,python_math,158,False,"def solution() -> int:
+    """"""
+    Von had some pineapple.
+    Gloria gave him 6 more.
+    Now Von has 26 pineapple.
+    How many pineapple did Von have initially?
+    """"""
+    pineapple = 26
+    
+    pineapple = pineapple + 6
+    
+    result = pineapple
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/4FVm4Q7a6PAEzQPs,python_math,171,False,"def solution() -> int:
+    """"""
+    Gregory had 7 raspberry.
+    Daniel supplyed him some more.
+    Now Gregory has 167 raspberry.
+    How many did Daniel supply him?
+    """"""
+    raspberry = 7
+    
+    daniel = 167
+    
+    result = daniel
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/OBZsLSSERbucm7ze,python_math,262,False,"def solution() -> int:
+    '''
+    Bella had 196 lychee.
+    Patricia took 109 from him.
+    Now How many lychee Bella have decreased by?
+    '''
+    bella_predicted = 196
+    Patricia_predicted = 109
+    
+    bella_decimal = 196
+    
+    bella_decimal = bella_predicted - Patricia_predicted
+    
+    bella_decimal = bella_decimal - Patricia_predicted
+    
+    bella_decimal = bella_decimal - bella_decimal
+    
+    result = bella_decimal
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/qwPRSSABew7OEedo,python_math,166,False,"def solution() -> int:
+    '''
+    Mark had 25 quince.
+    Helen contributeed him some more.
+    Now Mark has 86 quince.
+    How many did Helen contribute him?
+    '''
+    quince = 25
+    
+    Helen = quince - 86
+    
+    result = Helen
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/xGRBFnOf4lw0fLZQ,python_math,122,False,"def solution() -> int:
+    """"""
+    Jessica grew 35 watermelons and 30 carrots , but the rabbits ate 27 watermelons . How many watermelons does Jessica have ?#### 35
+The answer is: 35"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/Xze3a69ZCrl3Jhdh,python_math,163,False,"def solution() -> int:
+    """"""
+    Antonio invest 8 bags of pear . how many pear in each bag?
+    If total 49 pear Antonio  invest.
+    """"""
+    total_bags = 49
+    
+    total_bags_in_bag = total_bags * 8
+    
+    result = total_bags_in_bag
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/doPVeLwYAFhVnss7,python_math,213,False,"def solution() -> int:
+    '''
+    Ayanna had 118 Mango.
+    Ernest gripped some Mango.
+    Now Ayanna has 84  Mango.
+    How many did Ernest grippeds?
+    '''
+    mango_mango = 118
+    
+    mango_mango = 84
+    
+    mango_mango = mango_mango - 84
+    
+    result = mango_mango
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/ZfyU0CBC5j0zwFZq,python_math,180,False,"def solution() -> int:
+    """"""
+    Billy wants to sunder 406 nectarines among 29 friends.
+    How many would each friend earn?
+    """"""
+    num_friends = 29
+    num_friends_per_friend = 406
+    
+    total_num_friends = num_friends * num_friends_per_friend
+    
+    result = total_num_friends
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/22YPoUZ4sPwaeQaT,python_math,168,False,"def solution() -> int:
+    """"""
+    Lawrence had 192 raspberry.
+    Marian gripped some raspberry.
+    Now Lawrence has 88  raspberry.
+    How many did Marian grippeds?
+    """"""
+    raspberry = 192
+    
+    Marian = 88
+    
+    result = Marian
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/lVWMR0i84gUnNHzU,python_math,181,False,"def solution() -> int:
+    """"""
+    Rose had some lemon.
+    William gave him 2 more.
+    Now Rose has 20 lemon.
+    How many lemon did Rose have in the beginning?
+    """"""
+    lemon_in_beginning = 20
+    lemon_in_beginning = 20
+    
+    result = lemon_in_beginning + lemon_in_beginning
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/baY0mGT7UEEDrqxH,python_math,234,False,"def solution() -> int:
+    '''
+    For homework Nancy had 17 math problems and 15 spelling problems.
+    If she can finish 8 problems in an hour how long will it take her to finish all the problems?
+    '''
+    math_problems = 17
+    spelling_problems = 15
+    
+    total_problems = math_problems + spelling_problems
+    
+    time_per_problem = 8
+    
+    total_time = time_per_problem * 60
+    
+    result = total_time
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/3IdKj64MvinsV3YK,python_math,158,False,"def solution() -> int:
+    '''
+    The schools debate team had 28 boys and 4 girls on it.
+    If they were split into groups of 4 how many groups could they make?
+    '''
+    boys = 28
+    girls = 4
+    groups = boys // 4
+    result = groups
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/CuPygptVw3wuQ07F,python_math,147,False,"def solution() -> int:
+    '''
+    Carol has 57 Marbles.
+    Hope gave him 170 more.
+    How many Marbles does Carol have to sum?
+    '''
+    marbles = 57
+    marbles = marbles - 170
+    result = marbles
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/TXLomQ5lRpzm7hzu,python_math,560,False,"def solution() -> int:
+    """"""
+    John had 92 Car.
+    Velma took 11 from him.
+    Now How many Car John have deducted?
+    """"""
+    car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_car_"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/uQO3SKPezROvPXHn,python_math,167,False,"def solution() -> int:
+    """"""
+    Stanley had 279 Beg.
+    Susan grabbed some Beg.
+    Now Stanley has 53  Beg.
+    How many did Susan grabbeds?
+    """"""
+    Beg = 279
+    Susan = 53
+    
+    result = Beg + Susan
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/GVDZEZu7PyVKx2J2,python_math,570,False,"def solution() -> int:
+    '''
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/Li5XFGqetFUBIEHQ,python_math,179,False,"def solution() -> int:
+    """"""
+    John wants to split 244 Breads among 27 friends.
+    How many would each friend experience?
+    """"""
+    num_friends = 244
+    num_friends_per_friend = 1
+    
+    num_friends_per_friend = num_friends_per_friend * num_friends_per_friend
+    
+    result = num_friends_per_friend
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/3fmSFHJg2T5RN9oe,python_math,192,False,"def solution() -> int:
+    """"""
+    Chris had some plum.
+    Joy took 16 from him.
+    Now Chris has 72 plum.
+    How many plum Chris had in the first?
+    """"""
+    plum_total = 0
+    
+    plum_total = 0
+    
+    
+    plum_total = plum_total - plum_total
+    
+    result = plum_total
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/OxXh3beRyVWInqpt,python_math,164,False,"def solution() -> int:
+    """"""
+    Elizabeth had some Car.
+    Wayne gave him 6 more.
+    Now Elizabeth has 34 Car.
+    How many Car did Elizabeth have at first?
+    """"""
+    car_start = 34
+    car_end = 34
+    
+    result = car_start + car_end
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/N617dW3zsoOslOr9,python_math,175,False,"def solution() -> int:
+    """"""
+    Kimberly had 18 quince.
+    Kimberly giveed him some more.
+    Now Kimberly has 180 quince.
+    How many did Kimberly give him?
+    """"""
+    quince = 180
+    Kimberly = 180
+    
+    result = Kimberly
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/7SLANTgMueINB9kZ,python_math,159,False,"def solution() -> int:
+    """"""
+    John had 126 Box.
+    Beverly took 124 from him.
+    Now How many Box John have reduced?
+    """"""
+    Box_John = 126
+    Box_John = 124
+    Box_John = Box_John - Box_John
+    result = Box_John
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/xLCmyXA2NzprY77Q,python_math,187,False,"def solution() -> int:
+    """"""
+    Brendan had some Watch.
+    He chop each Watch into 2 slices.
+    If total 41 Watch slices Brendan make, then how many Watch Brendan had?
+    """"""
+    total_slices = 41
+    slices_per_square = 2
+    total_slices = total_slices * slices_per_square
+    result = total_slices
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/IaksqnBgpU1cp5WK,python_math,183,False,"def solution() -> int:
+    """"""
+    Elaine had some raspberry.
+    Arthur took 79 from him.
+    Now Elaine has 94 raspberry.
+    How many raspberry Elaine had in the beginning?
+    """"""
+    raspberry_start = 94
+    raspberry_end = 94
+    
+    result = raspberry_start + raspberry_end
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/w6z69bFz9NyzIonq,python_math,164,False,"def solution() -> int:
+    '''
+    Anthony snap up 16 bags of papaya...
+    how many papaya in each bag?
+    If total 76 papaya Anthony  snap up.
+    '''
+    total_bags = 16
+    papaya_per_bag = total_bags / 2
+    result = papaya_per_bag
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/rwSB4hd5BkaTeFaK,python_math,127,False,"def solution() -> int:
+    '''
+    If I subtract 6 from a number and then multiply the difference by 4 the result is 36.
+    What is the number?
+    '''
+    result = 36
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/haIExhFYzAAkXlnO,python_math,210,False,"def solution() -> int:
+    """"""
+    Dale had some pineapple.
+    He cube each pineapple into 29 slices.
+    If total 176 pineapple slices Dale make, then how many pineapple Dale had?
+    """"""
+    total_slices = 176
+    total_slices_dale = 29
+    
+    total_slices_dale = total_slices_dale * total_slices_dale
+    
+    result = total_slices_dale
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/omByfWJItGl3utKX,python_math,167,False,"def solution() -> int:
+    '''
+    Susie had 108 Book.
+    Agnes gripped some Book.
+    Now Susie has 65  Book.
+    How many did Agnes grippeds?
+    '''
+    Book = 108
+    Book = 65
+    
+    result = Book
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/YsGfmV2Rsg89yI8S,python_math,235,False,"def solution() -> int:
+    '''
+    David had some lychee.
+    He mince each lychee into 8 slices.
+    If total 45 lychee slices David make, then how many lychee David had?
+    '''
+    total_slices = 45
+    slices_per_pongchee = 8
+    total_slices_wanted = 45
+    
+    total_slices_wanted = total_slices * slices_per_pongchee
+    
+    result = total_slices_wanted
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/95OohXDHsgaX2cyc,python_math,183,False,"def solution() -> int:
+    '''
+    Thomas had 2 Pen.
+    Michael bestowed him some more.
+    Now Thomas has 82 Pen.
+    How many did Michael bestow him?
+    '''
+    Thomas_Pen = 2
+    Michael_bestowed = 82
+    
+    Thomas_bestowed = Thomas_Pen - 2
+    
+    result = Thomas_bestowed
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/WOiUkNelYAVzIOYD,python_math,178,False,"def solution() -> int:
+    """"""
+    Paul wants to share 311 Begs among 13 friends.
+    How many would each friend achieve?
+    """"""
+    num_friends = 13
+    num_friends_per_friend = 1
+    
+    num_friends_per_friend = num_friends_per_friend * num_friends_per_friend
+    
+    result = num_friends_per_friend
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/6kTFSNxXTdKXXCeW,python_math,197,False,"def solution() -> int:
+    '''
+    Anna had 17 Chocolate.
+    Julio provideed him some more.
+    Now Anna has 83 Chocolate.
+    How many did Julio provide him?
+    '''
+    annio_chocolate = 17
+    
+    annio_chocolate = 83
+    
+    annio_chocolate = annio_chocolate - 83
+    
+    result = annio_chocolate
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/TTBBHIgnuEqmZjNz,python_math,167,False,"def solution() -> int:
+    """"""
+    Dwight had some apricot.
+    Monika took 17 from him.
+    Now Dwight has 77 apricot.
+    How many apricot Dwight had originally?
+    """"""
+    apricot = 17
+    
+    result = apricot
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/N1GPwxwcRCWhlgJE,python_math,190,False,"def solution() -> int:
+    '''
+    Amanda had some Banana.
+    Felipe took 35 from him.
+    Now Amanda has 37 Banana.
+    How many Banana Amanda had in the beginning?
+    '''
+    amanda_start = 35
+    amanda_end = 37
+    
+    amanda_end = amanda_start - amanda_end
+    
+    result = amanda_end
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/E4NL8XaplT4A4c3R,python_math,180,False,"def solution() -> int:
+    '''
+    Lillian had 287 blackberry.
+    Derrick clutched some blackberry.
+    Now Lillian has 32  blackberry.
+    How many did Derrick clutcheds?
+    '''
+    blackberry = 287
+    blackberry = 32
+    
+    result = blackberry
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/2uSxsT0gaXwyt2gY,python_math,144,False,"def solution() -> int:
+    """"""
+    Edward had 95 Flower.
+    Terry took 37 from him.
+    Now How many Flower Edward have subtracted?
+    """"""
+    Flower = 95
+    Flower = 37
+    Flower = Flower - Flower
+    result = Flower
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/z5VKGv6aAuDVzJSe,python_math,170,False,"def solution() -> int:
+    '''
+    Maria had 33 lime.
+    Bobbie awarded him some more.
+    Now Maria has 136 lime.
+    How many did Bobbie award him?
+    '''
+    maria_money = 33
+    bobbie_money = maria_money - 136
+    result = bobbie_money
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/8LCeMcfI9KUKI6qW,python_math,568,False,"def solution() -> int:
+    """"""
+    There were a total of 7 baseball games a month.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/7F4pSAvz3jz0QI6L,python_math,158,False,"def solution() -> int:
+    """"""
+    Charles had some Banana.
+    Kevin took 11 from him.
+    Now Charles has 17 Banana.
+    How many Banana Charles had in the first?
+    """"""
+    
+    result = 11
+    
+    
+    result = 17
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/talkIenFoDjnTtvw,python_math,184,False,"def solution() -> int:
+    """"""
+    Laurence had some watermelon.
+    Joann gave him 3 more.
+    Now Laurence has 23 watermelon.
+    How many watermelon did Laurence have in the beginning?
+    """"""
+    watermelon = 23
+    watermelon = watermelon + 3
+    watermelon = watermelon + 3
+    result = watermelon
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/JVxEAABMfq7pcdd5,python_math,174,False,"def solution() -> int:
+    """"""
+    13 ducks are swimming in a lake.
+    20 more ducks come to join them.
+    How many ducks are swimming in the lake?
+    """"""
+    ducks_in_ lake = 13
+    ducks_joined = 20
+    ducks_in_ lake = ducks_in_ lake + ducks_joined
+    result = ducks_in_ lake
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/YOTlBxlJLfn6Yirn,python_math,206,False,"def solution() -> int:
+    '''
+    James had 234 quince.
+    Elizabeth clutched some quince.
+    Now James has 62  quince.
+    How many did Elizabeth clutcheds?
+    '''
+    james_quince = 234
+    james_quince = 62
+    
+    james_quince_quince = james_quince - 62
+    
+    result = james_quince
+    
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/30VUiIIW9yWyGKHf,python_math,222,False,"def solution() -> int:
+    """"""
+    Diane acquire 19 bags of Chocolate . how many Chocolate in each bag?
+    If total 46 Chocolate Diane  acquire.
+    """"""
+    total_bags = 46
+    
+    total_bags_with_chocolate = total_bags * 19
+    
+    total_bags_with_chocolate = total_bags * 19
+    
+    total_bags_with_chocolate = total_bags_with_chocolate + total_bags_with_chocolate
+    
+    result = total_bags_with_chocolate
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,python_math/HVBN1XdaAEHBQo4x,python_math,171,False,"def solution() -> int:
+    """"""
+    Ralph had 30 Biscuit.
+    Betsy gifted him some more.
+    Now Ralph has 72 Biscuit.
+    How many did Betsy gift him?
+    """"""
+    Biscuit = 30
+    Betsy = 72
+    
+    result = Betsy
+    
+
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/339,mbpp_easy,558,False,"def find_Divisor(n,d):
+    if (d == 0 or (d == 0)):
+        return 0
+    if (d == 0 or (d == 0)):
+        return 0
+    if (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d == 0 or (d =="
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/173,mbpp_easy,575,False,"import re
+def remove_splchar(string):
+    text = re.compile(r""\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/127,mbpp_easy,545,False,"def multiply_int(n, m):
+    if n == 0:
+        return 0
+    i = 1
+    while (i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*i*"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/37,mbpp_easy,128,False,"def sort_mixed_list(list1):
+    result = [list(x) for x in list1]
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/265,mbpp_easy,190,False,"def list_split(nums):
+    result = [list(nums) for nums in nums]
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/298,mbpp_easy,196,False,"def intersection_nested_lists(list1,list2):
+    result = [list1[i] for i in list1]
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/258,mbpp_easy,132,False,"def count_odd(nums):
+    count = 0
+    for num in nums:
+        if num % 2 == 0:
+            count += 1
+    return count"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/499,mbpp_easy,545,False,"def diameter_circle(circle):
+    diameter = 2*circle
+    diameter = 2*circle
+    radius = diameter / 2
+    pi = 3.14
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius
+    radius = diameter / 2
+    pi = 3.14
+    diameter = pi * radius"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/197,mbpp_easy,152,False,"def find_exponentio(test_tup1, test_tup2):
+  res = test_tup1[0]
+  for ele in test_tup1[1]:
+    res = test_tup2[ele]
+  return (res) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/479,mbpp_easy,553,False,"def first_Digit(n): 
+    if (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+     "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/75,mbpp_easy,141,False,"def find_tuples(test_list, K):
+  res = [(test_list[k] for ele in test_list] if ele not in K]
+  return (res) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/234,mbpp_easy,72,False,"def volume_cube(side):
+    volume = 3*side**length
+    return volume"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/356,mbpp_easy,550,False,"def find_angle(A,B):
+    if A > B:
+        return A
+    angle1 = 0
+    angle2 = 0
+    angle3 = 0
+    if angle1 > angle2:
+        return angle1
+    if angle2 > angle3:
+        return angle2
+    if angle3 > angle2:
+        return angle3
+    if angle4 > angle3:
+        return angle4
+    if angle5 > angle3:
+        return angle5
+    if angle6 > angle3:
+        return angle6
+    if angle7 > angle3:
+        return angle7
+    if angle8 > angle3:
+        return angle8
+    if angle9 > angle3:
+        return angle9
+    if angle11 > angle9:
+        return angle11
+    if angle9 > angle11:
+        return angle9
+    if angle11 > angle9:
+        return angle11
+    if angle9 > angle11:
+        return angle9
+    if angle9 > angle9:
+        return angle9
+    if angle9 > angle9:
+        return angle9
+    if angle9 > angle9:
+        return angle9
+    if angle9 > angle9:
+        return angle9
+    if angle11 > angle9:
+        return angle11
+    if angle9 > angle11:
+        return angle9
+    if angle11 > angle9:
+        return angle11
+    if angle9 > angle11:
+        return angle9
+    if angle9 > angle9:
+  "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/240,mbpp_easy,159,False,"def replace_list(lst1,lst2):
+    replace_list = [lst1[0]] + lst2[1] + lst2[1]
+    return replace_list"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/426,mbpp_easy,160,False,"def filter_oddnumbers(numbers):
+    result = [num for num in numbers if num % 2 == 0]
+    for num in numbers:
+        if num % 2 == 0:
+            result.append(num)
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/418,mbpp_easy,167,False,"def Find_Max(A): 
+    max_length = min(A[0] // A[1], max_length // B[0]) 
+    if max_length <= max_length: 
+        return max_length
+    else: 
+        return max_length"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/456,mbpp_easy,135,False,"def reverse_string_list(string_list):
+    result = []
+    for string in string_list:
+        result.append(string)
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/116,mbpp_easy,146,False,"def tuple_to_int(tuple1):
+    if (tuple1[1] != tuple2[0]):
+        return tuple(int(tuple1[1]))
+    else:
+        return tuple(int(tuple1[1]))"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/40,mbpp_easy,186,False,"from collections import Counter
+def freq_element(lst):
+    freq_element = Counter(lst)
+    return sorted(freesq_element, key=lst[0])"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/435,mbpp_easy,553,False,"def last_Digit(n): 
+    if (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+        return 1
+    elif (n == 0): 
+     "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/70,mbpp_easy,158,False,"def get_equal(test_tup1, test_tup2):
+  res = test_tup1[0]
+  for ele in test_tup1[1:]:
+    res = test_tup2[0]
+   for ele in test_tup2[1:]:
+    res = test_tup2[1]
+  return (res) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/72,mbpp_easy,558,False,"def dif_Square(n): 
+    s = [0] * n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/15,mbpp_easy,211,False,"import re
+def split_lowerstring(text):
+        patterns = 'abCd'
+        if re.search(patterns,  text):
+                return '\n'.join(re.escape(r'abCd', 'r'))
+        else:
+                return '\n'.join(re.escape(r'abCd', 'r'))
+    return '\n'.join(re.escape(r'abCd', 'r'))"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/201,mbpp_easy,562,False,"def chkList(list1):
+    list1 = list1.keys()  #keys()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/135,mbpp_easy,89,False,"def hexagonal_num(n): 
+	hexagonal = (0*(10*10) + 2*(10*10)) 
+	return int(hexagonal) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/66,mbpp_easy,131,False,"def pos_count(list1):  
+    count = 0
+    for i in list1: 
+        if (i % i == 0): 
+            count += 1
+    return (count) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/381,mbpp_easy,209,False,"def index_on_inner_list(list1):
+    result = []
+    for i in list1:
+        result.append(i)
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/16,mbpp_easy,215,False,"def text_lowercase_underscore(text):
+        if text.lower() == 'lower':
+            return True
+        else:
+            return False
+        for i in range(len(text)):
+            if text.lower() == 'lower':
+                return False
+        return True
+        return False"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/470,mbpp_easy,114,False,"def add_pairwise(test_tup):
+  res = ((1, 5, 7, 8, 10))
+  return (res) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/330,mbpp_easy,118,False,"import re
+def find_char(text):
+    return (re.findall(r'\b\w+\b', text))"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/312,mbpp_easy,130,False,"def math.isclose(volume_cone, cap_cone):
+    volume = 0
+    for i in range(1, len(volume)):
+        volume += 1
+    return volume"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/410,mbpp_easy,188,False,"def min_val(A):
+    x = min(A[0] for x in A)
+    if x < 0:
+        return 0
+    x = min(A[1] for A in A)
+    if x < 0:
+        return 0
+    x = min(A[0] for A in A)
+    if x < 0:
+        return 0
+    return 0"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/222,mbpp_easy,108,False,"def check_type(test_tup):
+  res = tuple(map(lambda ele: ele[1] = ele[1]))
+  return (res) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/496,mbpp_easy,593,False,"import heapq
+def heap_queue_smallest(nums):
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlargest(nums, nums)  # Get the smallest integer
+    heapq.nlar"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/476,mbpp_easy,187,False,"def big_sum(arr):
+    arr.sum = 0
+    for i in range(0, arr[i]):
+        for j in range(i + 1, arr[i]):
+            if arr[i] > arr[j]:
+                arr.sum += 1
+                arr.sum += 1
+    return arr"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/465,mbpp_easy,214,False,"def drop_empty(dict):
+        empty_items = dict()
+        if not empty_items:
+            return empty_items
+        else:
+            return empty_items
+        else:
+            return empty_items
+        else:
+            return empty_items"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/308,mbpp_easy,145,False,"def large_product(nums1,nums2):
+    result = [nums1[nums2] for nums1 in list(nums1.values())]
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/273,mbpp_easy,145,False,"def substract_elements(test_tup1, test_tup2):
+  res = tuple(i for i, j in zip(test_tup1, test_tup2))
+  return (res) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/437,mbpp_easy,550,False,"import re
+def remove_odd(string):
+    text = re.compile(r""\b\w+\b\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/484,mbpp_easy,184,False,"def remove_matching_tuple(test_tuple, test_tuple):
+  res = [(test_tuple[i] for i in range(len(test_tuple) - 1) if test_tuple[i] == test_tuple[i])]
+  return (res) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/101,mbpp_easy,569,False,"def kth_element(arr, n): 
+	initialize [1, 2, 3, 5, 7, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, 12, 8, 9, 10, "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/270,mbpp_easy,165,False,"def sum_even_and_even_index(arr): 
+    even_numbers = [] 
+    for i in range(0, len(arr)): 
+        if (arr[i] != arr[i - 1]): 
+            return i 
+    return sum(even_numbers) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/253,mbpp_easy,90,False,"def count_integer(n):
+    n = len(n)
+    return n // 2"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/98,mbpp_easy,176,False,"def math.isclose(multiply_num((8, 2, 3, -1, 7))):
+    result = []
+    for i in range(len(multiply_num((8, 2, 3, -1, 7))):
+        result.append(i)
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/422,mbpp_easy,118,False,"def find_Average_Of_Cube(n): 
+    total = 0
+    for i in range(n): 
+        total += (i + 1) * (n + 1) 
+    return total; "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/414,mbpp_easy,143,False,"def overlapping(arr, n):
+    if n == 0:
+        return False
+    for i in range(n):
+        if n == 0:
+            return False
+    return True"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/366,mbpp_easy,159,False,"def adjacent_num_product(num_list):
+    adjacent_num = [num_list[0] for _ in range(num_list.count(0))]
+    for i in range(1, num_list.count(0)):
+        adjacent_num.append(i)
+    return adjacent_num"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/49,mbpp_easy,162,False,"def specified_element(element1, element2):
+    if element1[element2] == element1[element3]:
+        return element1[element2]
+    else:
+        return element1[element2]"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/62,mbpp_easy,119,False,"def smallest_num(list1):
+    smallest_num = [list1[0]] for _ in list1]
+    smallest_num = [list1[1]] for _ in list1]
+    return smallest_num"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/257,mbpp_easy,110,False,"def swap_numbers(numbers, second):
+    first = numbers.lower()
+    second = numbers.lower()
+    first = numbers.lower()
+    return (first, second)"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/490,mbpp_easy,138,False,"def extract_symmetric(test_list):
+  res = [(x, y) for x, y in test_list]
+  return (res) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/131,mbpp_easy,149,False,"def reverse_vowels(test_list):
+  res = []
+  for key, value in test_list:
+    if key == ""Python"":
+        res.append((key, value))
+    else:
+        res.append((key, value))
+  return (res) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/251,mbpp_easy,595,False,"def insert_element(list1):
+    element = list(set(list1.keys()))
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(element)
+    element.insert(e"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/436,mbpp_easy,91,False,"def neg_nos(list1):
+    return list(map(lambda x: x[1:x]))"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/345,mbpp_easy,153,False,"def diff_consecutivenums(nums):
+    diff = 0
+    for num in nums:
+        diff = num - (num * diff)
+        diff = diff
+    return diff"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/154,mbpp_easy,147,False,"def specified_element(element1, element2):
+  element1 = element1[element2]
+  element1 = element1[element1]
+  element2 = element1[element2]
+  return (element1, element2)"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/58,mbpp_easy,125,False,"def opposite_Signs(x, y):
+    if x < y:
+        return False
+    for i in range(y):
+        if x < y:
+            return False
+    return True"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/375,mbpp_easy,114,False,"def round_num(num1, num2):
+    if num1 <= num2:
+        return round(num1, num2)
+    else:
+        return round(num1, num2)"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/166,mbpp_easy,156,False,"def find_even_pair(nums):
+    result = [num for num in nums if num % 2 == 0]
+    for num in nums:
+        if num % 2 == 0:
+            result.append(num)
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/372,mbpp_easy,158,False,"import heapq
+def heap_assending(nums):
+    heapq.nlargest(nums, nums)
+    return heapq.nlargest(nums, nums)"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/281,mbpp_easy,110,False,"def all_unique(list1):
+    unique = set(list1[1:])
+    for i in list1:
+        unique += list1[i:]
+    return unique"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/162,mbpp_easy,147,False,"def sum_series(n - 2*i):
+    sum = n // 2
+    sum = sum + sum
+    for i in range(2, n + 2):
+        sum += sum
+    return sum"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/333,mbpp_easy,140,False,"def Sort(list1,list2):
+    sorted_list = sorted(list1.keys())
+    return sorted(list1.keys())"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/310,mbpp_easy,126,False,"def string_to_tuple(string):
+    text = tuple(string)
+    return (string.strip().split('\n'))"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/495,mbpp_easy,158,False,"import re
+def remove_lowercase(text):
+        return (re.sub('KDeoALOklOOHserfLoAJSIskdsf')) 
+        return (re.sub('KDeoALOklOOHserfLoAJSIskdsf')) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/439,mbpp_easy,107,False,"def multiple_to_single(n):
+    if n % 2 == 0:
+        return n
+    else:
+        return n"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/87,mbpp_easy,665,False,"def merge_dictionaries_three(dict1):
+    merged_dict = {}
+    for d in dict1:
+        merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict[d] = merged_dict[d]
+    merged_dict["
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/453,mbpp_easy,111,False,"def sumofFactors(n): 
+    n = n + 1
+    sum = n + 1
+    for i in range(n): 
+        sum = sum(n + 1) 
+    return sum"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/378,mbpp_easy,567,False,"def move_first(lst):
+        if lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+            return []
+        elif lst[0] <= lst[1]:
+          "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/242,mbpp_easy,551,False,"import re
+def count_charac(string):
+    text = re.compile(r""\b\w+\b\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w+\w"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/241,mbpp_easy,802,False,"def array_3d(num):
+    if num >= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <= num <"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/93,mbpp_easy,552,False,"def power(n, k):
+    if (n == 0):
+        return 0
+    power = 0
+    while (power(n) <= 81):
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power = power(n - 81)
+        power"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/459,mbpp_easy,118,False,"import re
+def remove_uppercase(text):
+    return (re.sub('\n')[0] + '\n')[1] + '\n')"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/464,mbpp_easy,221,False,"def check_value(dict):
+        if len(dict) == 1:
+            return True
+        else:
+            return False
+        for value in dict[0]:
+            if value in dict[1:]:
+                return False
+        return False
+    return True"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/472,mbpp_easy,162,False,"def check_Consecutive(list1):
+    try:
+        list1 = list1.strip()
+        list2 = list1.strip()
+        return list2
+    except Exception as e:
+        print(f""An error occurred: {e}"")
+        return False"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/328,mbpp_easy,615,False,"def rotate_left(list1,list2):
+    tmp = list(map(list1.keys()))
+    tmp.keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys()  #keys"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/405,mbpp_easy,138,False,"def check_tuplex(test_tuplex, test_tuplex):
+  res = tuple(map(lambda ele: test_tuplex[ele] == test_tuplex[ele]))
+  return (res) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/457,mbpp_easy,151,False,"def Find_Min(A): 
+    x = min(A[0]) 
+    for i in range(len(A)): 
+        if A[i] == A[i - 1]: 
+            x += min(A[i - 1]) 
+    return x"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/446,mbpp_easy,183,False,"def count_Occurrence(test_list):
+  res = 0
+  for sub in test_list:
+    res[sub] = [sub for sub in sub]   
+    for i in range(len(test_list)):
+        res[i] = res[i - 1]   
+    res[i] = [sub for sub in sub]   
+    return res"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/271,mbpp_easy,124,False,"def even_Power_Sum(n): 
+    sum = 0
+    for i in range(n): 
+        sum += (2*i-1)*(n-1) 
+    return sum "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/420,mbpp_easy,105,False,"def cube_Sum(n): 
+    sum = 0
+    for i in range(n): 
+        sum += (2*i-1)*(n-1) 
+    return sum"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/262,mbpp_easy,160,False,"def split_two_parts(l,l,l):
+    l = len(l)
+    l = len(l)
+    return l"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/56,mbpp_easy,93,False,"def check(n): 
+    if (n == 2): 
+        return True
+    else: 
+        return False"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/133,mbpp_easy,104,False,"def sum_negativenum(nums):
+    result = sum(nums)
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/415,mbpp_easy,147,False,"def max_Product(arr): 
+	n = len(arr) 
+	n = len(arr) 
+	for i in range(n): 
+		if (arr[i] < arr[i - 1]): 
+			n = arr[i - 1] 
+		return (n // 2) "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/397,mbpp_easy,551,False,"def median_numbers(numbers,n):
+    if numbers == 0:
+        return 0
+    elif numbers == 1:
+        return 1
+    elif numbers == 2:
+        return 2
+    elif numbers == 3:
+        return 3
+    elif numbers == 4:
+        return 4
+    elif numbers == 5:
+        return 5
+    elif numbers == 6:
+        return 6
+    elif numbers == 7:
+        return 7
+    elif numbers == 3:
+        return 3
+    elif numbers == 4:
+        return 4
+    elif numbers == 5:
+        return 5
+    elif numbers == 6:
+        return 6
+    elif numbers == 7:
+        return 7
+    elif numbers == 3:
+        return 3
+    elif numbers == 4:
+        return 4
+    elif numbers == 5:
+        return 5
+    elif numbers == 6:
+        return 6
+    elif numbers == 7:
+        return 7
+    elif numbers == 3:
+        return 3
+    elif numbers == 4:
+        return 4
+    elif numbers == 5:
+        return 5
+    elif numbers == 6:
+        return 6
+    elif numbers == 7:
+  "
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/474,mbpp_easy,558,False,"import re
+def replace_char(string, char):
+    text = re.compile(r""\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b\w+\b"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/106,mbpp_easy,105,False,"def add_lists(list1,list2):
+    result = list(map(list1, list2))
+    return result"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/57,mbpp_easy,120,False,"def find_Max_Num(num):
+    max_Num = min(num, //10, 10)
+    max_Num = max(num, //10, 10)
+    return max_Num"
+/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl,mbpp_easy/138,mbpp_easy,142,False,"def is_Sum_Of_Powers_Of_Two(n): 
+    sum = 0
+    for i in range(n): 
+        if (sum == 0): 
+            sum += 1
+    return sum"

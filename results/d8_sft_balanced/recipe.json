@@ -1,0 +1,6 @@
+{
+  "tag": "d8_sft_balanced",
+  "sft_steps": 400,
+  "sft_init_lr_frac": 0.2,
+  "sft_mixture": "gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1"
+}

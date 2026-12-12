@@ -1,0 +1,19 @@
+{
+  "status": "planned upper bound, not measured",
+  "flops_per_token": 301991184,
+  "pretrain_tokens": 524288000,
+  "sft_tokens_upper_bound": 26214400,
+  "pretrain_flops": 158330353876992000,
+  "sft_flops_upper_bound": 7916517693849600,
+  "rl_flops": 0,
+  "data_flops": 0,
+  "total_flops_upper_bound": 166246871570841600,
+  "fraction_of_budget_upper_bound": 0.0554156238569472,
+  "note": "SFT may stop before its step cap if its mixture is exhausted."
+}
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/local.json --num-workers 2
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.tok_train
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 8 --head-dim 128 --max-seq-len 1024
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=8 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:0.2,finemath:0.5,codeparrot:0.3 --num-iterations=4000 --batch-size=128 --device-batch-size=2 --model-tag=d8_local_candidate --sample-every=-1 --eval-every=500 --eval-tokens=32768 --save-every=1000 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d8_local_candidate --mixture=gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1 --num-iterations=200 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1 --eval-tokens=32768 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d8_local_candidate --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_candidate/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_candidate/validation_outputs.jsonl' --batch-size 4 --device-type=mps

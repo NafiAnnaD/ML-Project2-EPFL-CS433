@@ -1,0 +1,6 @@
+{
+  "tag": "d8_sft_low_lr_long",
+  "sft_steps": 400,
+  "sft_init_lr_frac": 0.2,
+  "sft_mixture": "gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1"
+}

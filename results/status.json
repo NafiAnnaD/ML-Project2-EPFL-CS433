@@ -1,0 +1,28 @@
+{
+  "project_complete": false,
+  "pending": [
+    "local pilot experiments",
+    "selection on complete validation",
+    "local final training and packaging",
+    "empirical report in course template",
+    "team repository submission tag"
+  ],
+  "verified": {
+    "unit_tests": 8,
+    "official_protected_files_unchanged": 23,
+    "d12_flops_check": "passed after documented dense-prefill correction",
+    "end_to_end_smoke": "passed",
+    "packaging_same_40_problems": "identical records",
+    "partial_smoke_score": 0.025,
+    "final_model_score": null,
+    "d8_flops_check": "passed"
+  },
+  "hardware": {
+    "cuda": false,
+    "mps": true,
+    "chip": "Apple M5",
+    "unified_memory_gb": 16
+  },
+  "report": "four-page working draft, not final empirical report",
+  "current_execution": "Local study launched: preparing fixed tokenizer data, then four d8 pilots and selected final model."
+}

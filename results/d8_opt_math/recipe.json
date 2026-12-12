@@ -1,0 +1,9 @@
+{
+  "stage": "sft",
+  "tag": "d8_opt_math",
+  "parent": "d8_local_final",
+  "parent_step": 4000,
+  "steps": 600,
+  "lr": 0.2,
+  "mixture": "gsm8k:32,mbpp:64,tinygsm:0.5,metamathqa:1.5,magicoder:0.5,smoltalk:0.1"
+}

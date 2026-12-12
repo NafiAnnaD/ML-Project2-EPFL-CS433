@@ -1,0 +1,13 @@
+{
+  "score": 0.1581122448979592,
+  "budget": {
+    "budget_flops": 3e+18,
+    "pretrain_flops": 1.58330353876992e+17,
+    "sft_flops": 1.58330353876992e+16,
+    "rl_flops": 0.0,
+    "total_flops": 1.741633892646912e+17,
+    "fraction_of_budget": 0.0580544630882304,
+    "within_budget": true,
+    "data_flops": 0.0
+  }
+}

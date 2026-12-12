@@ -1,0 +1,18 @@
+{
+  "selected": "d8_sft_balanced",
+  "candidates": [
+    {
+      "tag": "d8_sft_balanced",
+      "score": 0.1581122448979592
+    },
+    {
+      "tag": "d8_balanced_short_200",
+      "score": 0.09030612244897959
+    },
+    {
+      "tag": "d8_balanced_short_100",
+      "score": 0.02010204081632653
+    }
+  ],
+  "note": "Exploratory validation selection; original models retained."
+}

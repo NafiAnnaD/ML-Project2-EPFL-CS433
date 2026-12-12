@@ -1,0 +1,34 @@
+{
+  "team": "Team identity not supplied",
+  "sources": [
+    {
+      "name": "fineweb",
+      "how_used": "Pretraining: token sampling weight 1; official deduplication and decontamination."
+    },
+    {
+      "name": "gsm8k",
+      "how_used": "SFT: 8 passes over the built source, subject to the global step cap."
+    },
+    {
+      "name": "mbpp",
+      "how_used": "SFT: 16 passes over the built source, subject to the global step cap."
+    },
+    {
+      "name": "tinygsm",
+      "how_used": "SFT: 1 passes over the built source, subject to the global step cap."
+    },
+    {
+      "name": "metamathqa",
+      "how_used": "SFT: 0.5 passes over the built source, subject to the global step cap."
+    },
+    {
+      "name": "magicoder",
+      "how_used": "SFT: 1 passes over the built source, subject to the global step cap."
+    },
+    {
+      "name": "smoltalk",
+      "how_used": "SFT: 0.1 passes over the built source, subject to the global step cap."
+    }
+  ],
+  "notes": "Trained from random initialization. Official fixed FineWeb tokenizer; catalog data only. No generated training data or neural data selection (C_data=0). Official deduplication, decontamination and splits. No RL. Exact recipe and execution metadata accompany results. FineWeb is also used for the fixed tokenizer, even when absent from a training mixture."
+}

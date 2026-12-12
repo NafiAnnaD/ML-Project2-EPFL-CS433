@@ -1,0 +1,29 @@
+=== pretrain source 'fineweb': {'registry': 'fineweb', 'num_shards': 4}
+[fineweb] already built (fingerprint 3ffcc40e161c), skipping
+=== pretrain source 'finemath': {'registry': 'finemath', 'num_shards': 2}
+[finemath] already built (fingerprint 1565decb4b7c), skipping
+=== pretrain source 'codeparrot': {'registry': 'codeparrot', 'num_shards': 2}
+[codeparrot] already built (fingerprint feb119a1e14e), skipping
+=== sft source 'gsm8k': {'registry': 'gsm8k'}
+[gsm8k] already built (fingerprint 041b5f20507a), skipping
+=== sft source 'mbpp': {'registry': 'mbpp'}
+[mbpp] already built (fingerprint b141a30b4cec), skipping
+=== sft source 'tinygsm': {'registry': 'tinygsm', 'max_docs': 200000}
+[tinygsm] already built (fingerprint 8f93a52d8759), skipping
+=== sft source 'metamathqa': {'registry': 'metamathqa'}
+[metamathqa] already built (fingerprint 1fdb072cdec5), skipping
+=== sft source 'magicoder': {'registry': 'magicoder'}
+[magicoder] already built (fingerprint bd343186f6f0), skipping
+=== sft source 'smoltalk': {'registry': 'smoltalk', 'max_docs': 46000}
+[smoltalk] already built (fingerprint 68317451f44f), skipping
+
+Summary:
+  pretrain            fineweb: train 4,182,360 | val 2,000 | duplicates 4,070 | contaminated 0 | fingerprint 3ffcc40e161c
+  pretrain           finemath: train 207,359 | val 2,000 | duplicates 0 | contaminated 1 | fingerprint 1565decb4b7c
+  pretrain         codeparrot: train 95,957 | val 2,000 | duplicates 577 | contaminated 0 | fingerprint feb119a1e14e
+       sft              gsm8k: train 7,100 | val 373 | duplicates 0 | contaminated 0 | fingerprint 041b5f20507a
+       sft               mbpp: train 446 | val 23 | duplicates 0 | contaminated 5 | fingerprint b141a30b4cec
+       sft            tinygsm: train 200,000 | val 500 | duplicates 17,197 | contaminated 1 | fingerprint 8f93a52d8759
+       sft         metamathqa: train 233,209 | val 500 | duplicates 6,291 | contaminated 0 | fingerprint 1fdb072cdec5
+       sft          magicoder: train 37,784 | val 500 | duplicates 0 | contaminated 0 | fingerprint bd343186f6f0
+       sft           smoltalk: train 46,000 | val 500 | duplicates 129 | contaminated 5 | fingerprint 68317451f44f

@@ -1,0 +1,25 @@
+{
+  "sampling": "300 training examples per source, reservoir sample with Python Random(42), official tokenizer, cap 1026; not validation examples",
+  "counts": {
+    "gsm8k": {
+      "over_1024": 0,
+      "at_most_512": 300
+    },
+    "mbpp": {
+      "over_1024": 0,
+      "at_most_512": 300
+    },
+    "tinygsm": {
+      "over_1024": 0,
+      "at_most_512": 298
+    },
+    "metamathqa": {
+      "over_1024": 0,
+      "at_most_512": 296
+    },
+    "magicoder": {
+      "over_1024": 22,
+      "at_most_512": 57
+    }
+  }
+}

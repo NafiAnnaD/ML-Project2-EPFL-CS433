@@ -1,0 +1,21 @@
+{
+  "tag": "d8_local_final",
+  "data_config": "configs/data/local.json",
+  "depth": 8,
+  "head_dim": 128,
+  "sequence_length": 1024,
+  "batch_size": 128,
+  "pretrain_steps": 4000,
+  "sft_steps": 200,
+  "pretrain_mixture": {
+    "fineweb": 1.0
+  },
+  "sft_mixture": "gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1",
+  "sft_init_lr_frac": 0.8,
+  "status": "Recipe selected by complete local pilot validation",
+  "eval_tokens": 32768,
+  "eval_every": 500,
+  "save_every": 1000,
+  "evaluation_batch_size": 4,
+  "data_workers": 2
+}

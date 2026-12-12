@@ -1,0 +1,13 @@
+test_all_recipes_have_valid_budget (test_project.ProjectTests) ... ok
+test_ddp_separator_and_fixed_tokenizer (test_project.ProjectTests) ... ok
+test_incomplete_suite_has_no_final_score (test_project.ProjectTests) ... ok
+test_invalid_distributed_batch_rejected (test_project.ProjectTests) ... ok
+test_mps_commands_bound_inference_memory (test_project.ProjectTests) ... ok
+test_overbudget_rejected (test_project.ProjectTests) ... ok
+test_paired_bootstrap_identity_and_improvement (test_project.ProjectTests) ... ok
+test_protected_sources_match_original_zip (test_project.ProjectTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.714s
+
+OK

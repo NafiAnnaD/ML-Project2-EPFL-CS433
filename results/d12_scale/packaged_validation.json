@@ -1,0 +1,55 @@
+{
+  "model": "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d12_scale/submission/policy",
+  "config": {
+    "num_samples": 1,
+    "temperature": 0.0,
+    "top_k": 50,
+    "max_new_tokens": 512,
+    "math_aggregation": "first",
+    "code_selection": "first"
+  },
+  "suite": "data/val",
+  "summary": {
+    "subsets": {
+      "code/mbpp_easy": {
+        "n": 91,
+        "accuracy": 0.0
+      },
+      "code/python_math": {
+        "n": 200,
+        "accuracy": 0.405
+      },
+      "math/arithmetic": {
+        "n": 200,
+        "accuracy": 0.13
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "accuracy": 0.10204081632653061
+      }
+    },
+    "families": {
+      "code": 0.2025,
+      "math": 0.11602040816326531
+    },
+    "final_score": 0.15926020408163266,
+    "num_problems": 638,
+    "inference_tokens_per_problem": {
+      "mean": 197.82601880877743,
+      "max": 802,
+      "allowance": 16384,
+      "over_allowance": 0
+    },
+    "inference_flops_per_problem": 44689778155.86207
+  },
+  "budget": {
+    "budget_flops": 3e+18,
+    "pretrain_flops": 8.11442450202624e+17,
+    "sft_flops": 4.05721225101312e+16,
+    "rl_flops": 0.0,
+    "total_flops": 8.520145727127552e+17,
+    "fraction_of_budget": 0.2840048575709184,
+    "within_budget": true,
+    "data_flops": 0.0
+  }
+}

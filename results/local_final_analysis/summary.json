@@ -1,0 +1,35 @@
+{
+  "runs": {
+    "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl": {
+      "full_validation": true,
+      "final_score": 0.11045133437990581,
+      "subsets": {
+        "math/arithmetic": {
+          "n": 200,
+          "correct": 10,
+          "accuracy": 0.05
+        },
+        "math/gsm8k_easy": {
+          "n": 147,
+          "correct": 6,
+          "accuracy": 0.04081632653061224
+        },
+        "code/python_math": {
+          "n": 200,
+          "correct": 68,
+          "accuracy": 0.34
+        },
+        "code/mbpp_easy": {
+          "n": 91,
+          "correct": 1,
+          "accuracy": 0.01098901098901099
+        }
+      },
+      "mean_tokens": 272.0658307210031,
+      "over_allowance": 0,
+      "empty_outputs": 0
+    }
+  },
+  "reference": "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl",
+  "paired_comparisons": {}
+}

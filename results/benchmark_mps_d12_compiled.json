@@ -1,0 +1,77 @@
+{
+  "diagnostic_only": true,
+  "depth": 12,
+  "sequence_length": 1024,
+  "microbatch": 2,
+  "rows": [
+    {
+      "step": 0,
+      "seconds": 10.794819500064477,
+      "forward_backward_seconds": 10.026476958068088,
+      "loss": 10.397200584411621,
+      "allocated_gb": 2.04159232,
+      "driver_gb": 5.431476224
+    },
+    {
+      "step": 1,
+      "seconds": 0.5499838329851627,
+      "forward_backward_seconds": 0.28493733308278024,
+      "loss": 12.89169692993164,
+      "allocated_gb": 2.04159232,
+      "driver_gb": 5.431476224
+    },
+    {
+      "step": 2,
+      "seconds": 0.5390955421607941,
+      "forward_backward_seconds": 0.2820867500267923,
+      "loss": 8.691556930541992,
+      "allocated_gb": 2.04159232,
+      "driver_gb": 5.431476224
+    },
+    {
+      "step": 3,
+      "seconds": 0.5454265419393778,
+      "forward_backward_seconds": 0.2800180839840323,
+      "loss": 12.857093811035156,
+      "allocated_gb": 2.04159232,
+      "driver_gb": 5.431476224
+    },
+    {
+      "step": 4,
+      "seconds": 0.5434554580133408,
+      "forward_backward_seconds": 0.2816458330489695,
+      "loss": 10.731998443603516,
+      "allocated_gb": 2.04159232,
+      "driver_gb": 5.431476224
+    },
+    {
+      "step": 5,
+      "seconds": 0.6304518328979611,
+      "forward_backward_seconds": 0.2958047918509692,
+      "loss": 7.878435134887695,
+      "allocated_gb": 2.04159232,
+      "driver_gb": 5.431476224
+    },
+    {
+      "step": 6,
+      "seconds": 0.5542378749232739,
+      "forward_backward_seconds": 0.2915072499308735,
+      "loss": 7.09744930267334,
+      "allocated_gb": 2.04159232,
+      "driver_gb": 5.431476224
+    },
+    {
+      "step": 7,
+      "seconds": 0.5790108749642968,
+      "forward_backward_seconds": 0.2981392501387745,
+      "loss": 5.449218273162842,
+      "allocated_gb": 2.04159232,
+      "driver_gb": 5.431476224
+    }
+  ],
+  "tokens_per_second_including_optimizer": 3723.7458215526312,
+  "forward_backward_tokens_per_second": 7187.54533792528,
+  "flops_per_token": 773851824,
+  "estimated_hours_for_3e18_forward_backward": 149.82364070916148,
+  "note": "Short synchronized benchmark. No checkpoint retained. Sustained thermal performance, data loading and evaluation may be slower."
+}

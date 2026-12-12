@@ -2,7 +2,12 @@
 __pycache__/
 *.pyc
 wandb/
-results/
+results/**/*.pt
+results/**/*.pth
+results/**/*.safetensors
+results/**/*.pkl
+results/**/*.lock
+results/**/*process*.json
 submission*/
 .env
 .DS_Store

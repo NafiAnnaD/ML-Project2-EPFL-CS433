@@ -1,0 +1,21 @@
+{
+  "status": "planned upper bound, not measured",
+  "flops_per_token": 773851824,
+  "pretrain_tokens": 3565158400,
+  "sft_tokens_upper_bound": 183500800,
+  "pretrain_flops": 2758904330688921600,
+  "sft_flops_upper_bound": 142002428785459200,
+  "rl_flops": 0,
+  "data_flops": 0,
+  "total_flops_upper_bound": 2900906759474380800,
+  "fraction_of_budget_upper_bound": 0.9669689198247936,
+  "note": "SFT may stop before its step cap if its mixture is exhausted."
+}
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/experiment.json
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.tok_train
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 12 --head-dim 128 --max-seq-len 1024
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=12 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:0.2,finemath:0.5,codeparrot:0.3 --num-iterations=6800 --batch-size=512 --device-batch-size=16 --model-tag=d12_domain_final --sample-every=-1
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d12_domain_final --mixture=gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1 --num-iterations=350 --batch-size=512 --device-batch-size=16 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d12_domain_final --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d12_domain_final/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d12_domain_final/validation_outputs.jsonl'
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.make_submission --model sft:d12_domain_final --runner runs/experiment.sh --data-card '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d12_domain_final/data_card_narrative.json' --out '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d12_domain_final/submission'
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --submission '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d12_domain_final/submission' --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d12_domain_final/packaged_validation.json'

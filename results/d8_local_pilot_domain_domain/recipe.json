@@ -1,0 +1,23 @@
+{
+  "tag": "d8_local_pilot_domain_domain",
+  "data_config": "configs/data/local.json",
+  "depth": 8,
+  "head_dim": 128,
+  "sequence_length": 1024,
+  "batch_size": 128,
+  "pretrain_steps": 300,
+  "sft_steps": 80,
+  "pretrain_mixture": {
+    "fineweb": 0.2,
+    "finemath": 0.5,
+    "codeparrot": 0.3
+  },
+  "sft_mixture": "gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1",
+  "sft_init_lr_frac": 0.8,
+  "status": "Local pilot, planned, not yet measured",
+  "eval_tokens": 32768,
+  "eval_every": 500,
+  "save_every": -1,
+  "evaluation_batch_size": 4,
+  "data_workers": 2
+}
