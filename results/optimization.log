@@ -1,0 +1,237 @@
+{"status": "packaging_reference", "best": "d8_sft_balanced"}
+scripts.make_submission --model sft:d8_sft_balanced --runner runs/reproduce_d8_sft_balanced.sh --data-card configs/data_cards/d8_sft_balanced.json --out '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/optimization/packages/d8_sft_balanced/submission'
+scripts.evaluate --submission '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/optimization/packages/d8_sft_balanced/submission' --device-type=mps --batch-size=4 --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/optimization/packages/d8_sft_balanced/validation.json'
+{"status": "training", "variant": "d8_opt_long", "stage": "sft", "steps": 800, "best": "d8_sft_balanced"}
+scripts.chat_sft --source=base --model-tag=d8_local_final --model-step=4000 --output-tag=d8_opt_long --num-iterations=800 --mixture=gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1 --init-lr-frac=0.2 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --eval-tokens=32768 --val-every=-1 --save-every=-1 --device-type=mps
+{"status": "evaluating", "variant": "d8_opt_long", "best": "d8_sft_balanced"}
+scripts.evaluate --model sft:d8_opt_long --device-type=mps --batch-size=4 --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_long/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_long/validation_outputs.jsonl'
+{"status": "training", "variant": "d8_opt_lr", "stage": "sft", "steps": 400, "best": "d8_sft_balanced"}
+scripts.chat_sft --source=base --model-tag=d8_local_final --model-step=4000 --output-tag=d8_opt_lr --num-iterations=400 --mixture=gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1 --init-lr-frac=0.4 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --eval-tokens=32768 --val-every=-1 --save-every=-1 --device-type=mps
+{"status": "evaluating", "variant": "d8_opt_lr", "best": "d8_sft_balanced"}
+scripts.evaluate --model sft:d8_opt_lr --device-type=mps --batch-size=4 --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_lr/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_lr/validation_outputs.jsonl'
+{"status": "training", "variant": "d8_opt_math", "stage": "sft", "steps": 600, "best": "d8_sft_balanced"}
+scripts.chat_sft --source=base --model-tag=d8_local_final --model-step=4000 --output-tag=d8_opt_math --num-iterations=600 --mixture=gsm8k:32,mbpp:64,tinygsm:0.5,metamathqa:1.5,magicoder:0.5,smoltalk:0.1 --init-lr-frac=0.2 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --eval-tokens=32768 --val-every=-1 --save-every=-1 --device-type=mps
+{"status": "evaluating", "variant": "d8_opt_math", "best": "d8_sft_balanced"}
+scripts.evaluate --model sft:d8_opt_math --device-type=mps --batch-size=4 --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_math/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_math/validation_outputs.jsonl'
+{"status": "training", "variant": "d8_opt_code", "stage": "sft", "steps": 600, "best": "d8_sft_balanced"}
+scripts.chat_sft --source=base --model-tag=d8_local_final --model-step=4000 --output-tag=d8_opt_code --num-iterations=600 --mixture=gsm8k:24,mbpp:128,tinygsm:1,metamathqa:1,magicoder:1.5,smoltalk:0.1 --init-lr-frac=0.2 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --eval-tokens=32768 --val-every=-1 --save-every=-1 --device-type=mps
+{"status": "evaluating", "variant": "d8_opt_code", "best": "d8_sft_balanced"}
+scripts.evaluate --model sft:d8_opt_code --device-type=mps --batch-size=4 --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_code/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_code/validation_outputs.jsonl'
+{"status": "training", "variant": "d8_opt_domain_base", "stage": "pretrain", "steps": 800, "best": "d8_sft_balanced"}
+scripts.base_train --init-from=d8_local_final:4000 --model-tag=d8_opt_domain_base --num-iterations=800 --mixture=fineweb:0.2,finemath:0.5,codeparrot:0.3 --batch-size=128 --device-batch-size=2 --sample-every=-1 --eval-every=400 --eval-tokens=32768 --save-every=-1 --device-type=mps
+{"status": "training", "variant": "d8_opt_domain_balanced", "stage": "sft", "steps": 600, "best": "d8_sft_balanced"}
+scripts.chat_sft --source=base --model-tag=d8_opt_domain_base --model-step=800 --output-tag=d8_opt_domain_balanced --num-iterations=600 --mixture=gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1 --init-lr-frac=0.2 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --eval-tokens=32768 --val-every=-1 --save-every=-1 --device-type=mps
+{"status": "evaluating", "variant": "d8_opt_domain_balanced", "best": "d8_sft_balanced"}
+scripts.evaluate --model sft:d8_opt_domain_balanced --device-type=mps --batch-size=4 --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_domain_balanced/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_domain_balanced/validation_outputs.jsonl'
+{"status": "training", "variant": "d8_opt_domain_code", "stage": "sft", "steps": 600, "best": "d8_sft_balanced"}
+scripts.chat_sft --source=base --model-tag=d8_opt_domain_base --model-step=800 --output-tag=d8_opt_domain_code --num-iterations=600 --mixture=gsm8k:24,mbpp:128,tinygsm:1,metamathqa:1,magicoder:1.5,smoltalk:0.1 --init-lr-frac=0.2 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --eval-tokens=32768 --val-every=-1 --save-every=-1 --device-type=mps
+{"status": "evaluating", "variant": "d8_opt_domain_code", "best": "d8_sft_balanced"}
+scripts.evaluate --model sft:d8_opt_domain_code --device-type=mps --batch-size=4 --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_domain_code/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_domain_code/validation_outputs.jsonl'
+{"status": "analyzing", "best": "d8_sft_balanced"}
+{
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_sft_balanced/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.1581122448979592,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 48,
+        "accuracy": 0.24
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 18,
+        "accuracy": 0.12244897959183673
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 54,
+        "accuracy": 0.27
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 0,
+        "accuracy": 0
+      }
+    },
+    "mean_tokens": 185.88244514106583,
+    "over_allowance": 0,
+    "empty_outputs": 0
+  },
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_long/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.14891156462585034,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 14,
+        "accuracy": 0.07
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 17,
+        "accuracy": 0.11564625850340136
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 82,
+        "accuracy": 0.41
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 0,
+        "accuracy": 0
+      }
+    },
+    "mean_tokens": 228.2539184952978,
+    "over_allowance": 0,
+    "empty_outputs": 0
+  },
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_lr/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.1522108843537415,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 28,
+        "accuracy": 0.14
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 16,
+        "accuracy": 0.10884353741496598
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 72,
+        "accuracy": 0.36
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 0,
+        "accuracy": 0
+      }
+    },
+    "mean_tokens": 208.2131661442006,
+    "over_allowance": 0,
+    "empty_outputs": 0
+  },
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_math/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.10600470957613814,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 18,
+        "accuracy": 0.09
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 15,
+        "accuracy": 0.10204081632653061
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 42,
+        "accuracy": 0.21
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 2,
+        "accuracy": 0.02197802197802198
+      }
+    },
+    "mean_tokens": 204.81347962382446,
+    "over_allowance": 0,
+    "empty_outputs": 0
+  },
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_code/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.12225470957613815,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 8,
+        "accuracy": 0.04
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 15,
+        "accuracy": 0.10204081632653061
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 65,
+        "accuracy": 0.325
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 2,
+        "accuracy": 0.02197802197802198
+      }
+    },
+    "mean_tokens": 229.4655172413793,
+    "over_allowance": 0,
+    "empty_outputs": 0
+  },
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_domain_balanced/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.1283601517530089,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 15,
+        "accuracy": 0.075
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 23,
+        "accuracy": 0.1564625850340136
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 52,
+        "accuracy": 0.26
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 2,
+        "accuracy": 0.02197802197802198
+      }
+    },
+    "mean_tokens": 180.07993730407523,
+    "over_allowance": 0,
+    "empty_outputs": 0
+  },
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_opt_domain_code/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.14731292517006803,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 18,
+        "accuracy": 0.09
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 19,
+        "accuracy": 0.1292517006802721
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 74,
+        "accuracy": 0.37
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 0,
+        "accuracy": 0
+      }
+    },
+    "mean_tokens": 194.84326018808778,
+    "over_allowance": 0,
+    "empty_outputs": 0
+  }
+}
+{"status": "packaging_best", "best": "d8_sft_balanced"}
+{"status": "complete", "best": "d8_sft_balanced", "score": 0.1581122448979592, "submission": "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/optimization/packages/d8_sft_balanced/submission"}

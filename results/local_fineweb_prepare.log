@@ -1,0 +1,11 @@
+=== pretrain source 'fineweb': {'registry': 'fineweb', 'num_shards': 4}
+Downloaded 00001.parquet
+Downloaded 00003.parquet
+[fineweb] part 1/4: 1,048,417 unique documents, 0 contaminated
+[fineweb] part 2/4: 1,045,932 unique documents, 0 contaminated
+[fineweb] part 3/4: 1,045,326 unique documents, 0 contaminated
+[fineweb] part 4/4: 1,044,685 unique documents, 0 contaminated
+[fineweb] built: {'raw': 4188430, 'empty': 0, 'filtered': 0, 'duplicates': 4070, 'contaminated': 0, 'train': 4182360, 'val': 2000} -> /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/artifacts/local/data/fineweb (fingerprint 3ffcc40e161c)
+
+Summary:
+  pretrain            fineweb: train 4,182,360 | val 2,000 | duplicates 4,070 | contaminated 0 | fingerprint 3ffcc40e161c

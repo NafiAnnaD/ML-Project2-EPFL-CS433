@@ -1,0 +1,9 @@
+{
+  "stage": "sft",
+  "tag": "d8_opt_domain_balanced",
+  "parent": "d8_opt_domain_base",
+  "parent_step": 800,
+  "steps": 600,
+  "lr": 0.2,
+  "mixture": "gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1"
+}

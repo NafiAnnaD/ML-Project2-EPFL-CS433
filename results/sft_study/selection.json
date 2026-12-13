@@ -1,0 +1,148 @@
+{
+  "rule": "Highest complete validation score; ties use lower lineage FLOPs. Reference retained as a candidate.",
+  "candidates": [
+    {
+      "tag": "d8_local_final",
+      "score": 0.11045133437990581,
+      "budget": {
+        "budget_flops": 3e+18,
+        "pretrain_flops": 1.58330353876992e+17,
+        "sft_flops": 7916517693849600.0,
+        "rl_flops": 0.0,
+        "total_flops": 1.662468715708416e+17,
+        "fraction_of_budget": 0.0554156238569472,
+        "within_budget": true,
+        "data_flops": 0.0
+      }
+    },
+    {
+      "tag": "d8_sft_low_lr",
+      "score": 0.08780612244897959,
+      "budget": {
+        "budget_flops": 3e+18,
+        "pretrain_flops": 1.58330353876992e+17,
+        "sft_flops": 7916517693849600.0,
+        "rl_flops": 0.0,
+        "total_flops": 1.662468715708416e+17,
+        "fraction_of_budget": 0.0554156238569472,
+        "within_budget": true,
+        "data_flops": 0.0
+      },
+      "subsets": {
+        "code/mbpp_easy": {
+          "n": 91,
+          "accuracy": 0.0
+        },
+        "code/python_math": {
+          "n": 200,
+          "accuracy": 0.205
+        },
+        "math/arithmetic": {
+          "n": 200,
+          "accuracy": 0.085
+        },
+        "math/gsm8k_easy": {
+          "n": 147,
+          "accuracy": 0.061224489795918366
+        }
+      }
+    },
+    {
+      "tag": "d8_sft_low_lr_long",
+      "score": 0.09440476190476191,
+      "budget": {
+        "budget_flops": 3e+18,
+        "pretrain_flops": 1.58330353876992e+17,
+        "sft_flops": 1.58330353876992e+16,
+        "rl_flops": 0.0,
+        "total_flops": 1.741633892646912e+17,
+        "fraction_of_budget": 0.0580544630882304,
+        "within_budget": true,
+        "data_flops": 0.0
+      },
+      "subsets": {
+        "code/mbpp_easy": {
+          "n": 91,
+          "accuracy": 0.0
+        },
+        "code/python_math": {
+          "n": 200,
+          "accuracy": 0.265
+        },
+        "math/arithmetic": {
+          "n": 200,
+          "accuracy": 0.065
+        },
+        "math/gsm8k_easy": {
+          "n": 147,
+          "accuracy": 0.047619047619047616
+        }
+      }
+    },
+    {
+      "tag": "d8_sft_balanced",
+      "score": 0.1581122448979592,
+      "budget": {
+        "budget_flops": 3e+18,
+        "pretrain_flops": 1.58330353876992e+17,
+        "sft_flops": 1.58330353876992e+16,
+        "rl_flops": 0.0,
+        "total_flops": 1.741633892646912e+17,
+        "fraction_of_budget": 0.0580544630882304,
+        "within_budget": true,
+        "data_flops": 0.0
+      },
+      "subsets": {
+        "code/mbpp_easy": {
+          "n": 91,
+          "accuracy": 0.0
+        },
+        "code/python_math": {
+          "n": 200,
+          "accuracy": 0.27
+        },
+        "math/arithmetic": {
+          "n": 200,
+          "accuracy": 0.24
+        },
+        "math/gsm8k_easy": {
+          "n": 147,
+          "accuracy": 0.12244897959183673
+        }
+      }
+    }
+  ],
+  "selected": {
+    "tag": "d8_sft_balanced",
+    "score": 0.1581122448979592,
+    "budget": {
+      "budget_flops": 3e+18,
+      "pretrain_flops": 1.58330353876992e+17,
+      "sft_flops": 1.58330353876992e+16,
+      "rl_flops": 0.0,
+      "total_flops": 1.741633892646912e+17,
+      "fraction_of_budget": 0.0580544630882304,
+      "within_budget": true,
+      "data_flops": 0.0
+    },
+    "subsets": {
+      "code/mbpp_easy": {
+        "n": 91,
+        "accuracy": 0.0
+      },
+      "code/python_math": {
+        "n": 200,
+        "accuracy": 0.27
+      },
+      "math/arithmetic": {
+        "n": 200,
+        "accuracy": 0.24
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "accuracy": 0.12244897959183673
+      }
+    }
+  },
+  "note": "Selection on validation is exploratory; uncertainty does not include repeated model selection or seed variation. Original submission is unchanged."
+}

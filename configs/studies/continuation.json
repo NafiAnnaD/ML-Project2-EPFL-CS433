@@ -1,0 +1,31 @@
+{
+  "parent": "sft:d8_sft_balanced:400",
+  "reference": "sft:d8_sft_balanced:400",
+  "variants": [
+    {
+      "tag": "d8_cont_control",
+      "sft_steps": 100,
+      "sft_init_lr_frac": 0.05,
+      "sft_mixture": "gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1"
+    },
+    {
+      "tag": "d8_cont_simple",
+      "sft_steps": 100,
+      "sft_init_lr_frac": 0.05,
+      "sft_mixture": "gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder_simple:6.64392474,smoltalk:0.1"
+    },
+    {
+      "tag": "d8_cont_code",
+      "sft_steps": 100,
+      "sft_init_lr_frac": 0.05,
+      "sft_mixture": "gsm8k:24,mbpp:128,tinygsm:0.5,metamathqa:1,magicoder_simple:13.28784948,smoltalk:0.1"
+    }
+  ],
+  "optimizer": "reset for every branch; warmup ratio 0.05",
+  "matching": {
+    "original_magicoder_train": 37784,
+    "selected_train": 5687,
+    "repeats": 6.64392474063654,
+    "note": "Approximately match number of conversations, not number of supervised tokens. Same global step/token cap; actual ledger reported."
+  }
+}

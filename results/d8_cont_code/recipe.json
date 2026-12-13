@@ -1,0 +1,6 @@
+{
+  "tag": "d8_cont_code",
+  "sft_steps": 100,
+  "sft_init_lr_frac": 0.05,
+  "sft_mixture": "gsm8k:24,mbpp:128,tinygsm:0.5,metamathqa:1,magicoder_simple:13.28784948,smoltalk:0.1"
+}

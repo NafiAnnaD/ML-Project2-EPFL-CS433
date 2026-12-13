@@ -1,0 +1,14 @@
+[
+  "scripts.base_train",
+  "--init-from=d8_local_final:4000",
+  "--model-tag=d8_opt_domain_base",
+  "--num-iterations=800",
+  "--mixture=fineweb:0.2,finemath:0.5,codeparrot:0.3",
+  "--batch-size=128",
+  "--device-batch-size=2",
+  "--sample-every=-1",
+  "--eval-every=400",
+  "--eval-tokens=32768",
+  "--save-every=-1",
+  "--device-type=mps"
+]

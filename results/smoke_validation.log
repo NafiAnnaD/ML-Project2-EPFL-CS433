@@ -1,0 +1,25 @@
+2026-11-27 20:41:53,578 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-11-27 20:41:53,578 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/artifacts/smoke/chatsft_checkpoints/smoke with step 40
+2026-11-27 20:41:53,597 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 256, 'vocab_size': 8192, 'n_layer': 4, 'n_head': 4, 'n_kv_head': 4, 'n_embd': 256, 'window_pattern': 'L'}
+Autodetected device type: mps
+Model: sft:smoke | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 40 problems from data/val
+================================================================================
+              code/mbpp_easy:   0.00%  (n=7)
+            code/python_math:   0.00%  (n=14)
+             math/arithmetic:   0.00%  (n=9)
+             math/gsm8k_easy:  10.00%  (n=10)
+                 family code:   0.00%
+                 family math:   5.00%
+                 FINAL SCORE:   2.50
+--------------------------------------------------------------------------------
+      inference tokens: mean 198 / max 256 per problem (allowance 16,384; inference FLOPs, not charged: 2.17e+09 per problem)
+            C_pretrain: 1.417e+13 FLOPs (  0.00% of budget)
+                 C_SFT: 5.669e+12 FLOPs (  0.00% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 1.984e+13 FLOPs (  0.00% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 6s
+Wrote results/smoke_validation.json
+Wrote results/smoke_outputs.jsonl

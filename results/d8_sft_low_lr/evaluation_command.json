@@ -1,0 +1,13 @@
+[
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python",
+  "-m",
+  "scripts.evaluate",
+  "--model",
+  "sft:d8_sft_low_lr",
+  "--device-type=mps",
+  "--batch-size=4",
+  "--output",
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_sft_low_lr/validation.json",
+  "--save-outputs",
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_sft_low_lr/validation_outputs.jsonl"
+]

@@ -1,0 +1,153 @@
+{
+  "runs": {
+    "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_sft_balanced/validation_outputs.jsonl": {
+      "full_validation": true,
+      "final_score": 0.1581122448979592,
+      "subsets": {
+        "math/arithmetic": {
+          "n": 200,
+          "correct": 48,
+          "accuracy": 0.24
+        },
+        "math/gsm8k_easy": {
+          "n": 147,
+          "correct": 18,
+          "accuracy": 0.12244897959183673
+        },
+        "code/python_math": {
+          "n": 200,
+          "correct": 54,
+          "accuracy": 0.27
+        },
+        "code/mbpp_easy": {
+          "n": 91,
+          "correct": 0,
+          "accuracy": 0
+        }
+      },
+      "mean_tokens": 185.88244514106583,
+      "over_allowance": 0,
+      "empty_outputs": 0
+    },
+    "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_cont_control/validation_outputs.jsonl": {
+      "full_validation": true,
+      "final_score": 0.13575680272108845,
+      "subsets": {
+        "math/arithmetic": {
+          "n": 200,
+          "correct": 46,
+          "accuracy": 0.23
+        },
+        "math/gsm8k_easy": {
+          "n": 147,
+          "correct": 10,
+          "accuracy": 0.06802721088435375
+        },
+        "code/python_math": {
+          "n": 200,
+          "correct": 49,
+          "accuracy": 0.245
+        },
+        "code/mbpp_easy": {
+          "n": 91,
+          "correct": 0,
+          "accuracy": 0
+        }
+      },
+      "mean_tokens": 189.47335423197492,
+      "over_allowance": 0,
+      "empty_outputs": 0
+    },
+    "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_cont_simple/validation_outputs.jsonl": {
+      "full_validation": true,
+      "final_score": 0.14051020408163267,
+      "subsets": {
+        "math/arithmetic": {
+          "n": 200,
+          "correct": 36,
+          "accuracy": 0.18
+        },
+        "math/gsm8k_easy": {
+          "n": 147,
+          "correct": 15,
+          "accuracy": 0.10204081632653061
+        },
+        "code/python_math": {
+          "n": 200,
+          "correct": 56,
+          "accuracy": 0.28
+        },
+        "code/mbpp_easy": {
+          "n": 91,
+          "correct": 0,
+          "accuracy": 0
+        }
+      },
+      "mean_tokens": 187.66927899686522,
+      "over_allowance": 0,
+      "empty_outputs": 0
+    },
+    "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_cont_code/validation_outputs.jsonl": {
+      "full_validation": true,
+      "final_score": 0.14585884353741496,
+      "subsets": {
+        "math/arithmetic": {
+          "n": 200,
+          "correct": 50,
+          "accuracy": 0.25
+        },
+        "math/gsm8k_easy": {
+          "n": 147,
+          "correct": 13,
+          "accuracy": 0.08843537414965986
+        },
+        "code/python_math": {
+          "n": 200,
+          "correct": 49,
+          "accuracy": 0.245
+        },
+        "code/mbpp_easy": {
+          "n": 91,
+          "correct": 0,
+          "accuracy": 0
+        }
+      },
+      "mean_tokens": 183.19122257053291,
+      "over_allowance": 0,
+      "empty_outputs": 0
+    }
+  },
+  "reference": "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_sft_balanced/validation_outputs.jsonl",
+  "paired_comparisons": {
+    "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_cont_control/validation_outputs.jsonl": {
+      "delta_right_minus_left": -0.022355442176870747,
+      "ci95": [
+        -0.049200680272108846,
+        0.0036479591836734693
+      ],
+      "draws": 2000,
+      "seed": 1337,
+      "note": "Problem-sampling uncertainty conditional on these trained models; not training-seed uncertainty."
+    },
+    "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_cont_simple/validation_outputs.jsonl": {
+      "delta_right_minus_left": -0.01760204081632653,
+      "ci95": [
+        -0.04270408163265306,
+        0.007151360544217687
+      ],
+      "draws": 2000,
+      "seed": 1337,
+      "note": "Problem-sampling uncertainty conditional on these trained models; not training-seed uncertainty."
+    },
+    "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_cont_code/validation_outputs.jsonl": {
+      "delta_right_minus_left": -0.012253401360544218,
+      "ci95": [
+        -0.03725340136054422,
+        0.01364795918367347
+      ],
+      "draws": 2000,
+      "seed": 1337,
+      "note": "Problem-sampling uncertainty conditional on these trained models; not training-seed uncertainty."
+    }
+  }
+}

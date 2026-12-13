@@ -1,0 +1,18 @@
+{
+  "tag": "d12_pilot_domain_domain",
+  "data_config": "configs/data/experiment.json",
+  "depth": 12,
+  "head_dim": 128,
+  "sequence_length": 1024,
+  "batch_size": 512,
+  "pretrain_steps": 600,
+  "sft_steps": 200,
+  "pretrain_mixture": {
+    "fineweb": 0.2,
+    "finemath": 0.5,
+    "codeparrot": 0.3
+  },
+  "sft_mixture": "gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1",
+  "sft_init_lr_frac": 0.8,
+  "status": "Planned pilot; no measured performance yet."
+}

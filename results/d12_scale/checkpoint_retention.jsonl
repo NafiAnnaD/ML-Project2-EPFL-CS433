@@ -1,0 +1,16 @@
+{"kept_step": 500, "removed_rolling_files": []}
+{"kept_step": 1000, "removed_rolling_files": ["meta_000500.json", "optim_000500_rank0.pt", "model_000500.pt"]}
+{"kept_step": 1500, "removed_rolling_files": ["meta_001000.json", "model_001000.pt", "optim_001000_rank0.pt"]}
+{"kept_step": 2000, "removed_rolling_files": ["model_001500.pt", "meta_001500.json", "optim_001500_rank0.pt"]}
+{"kept_step": 2500, "removed_rolling_files": ["optim_002000_rank0.pt", "meta_002000.json", "model_002000.pt"]}
+{"kept_step": 3000, "removed_rolling_files": ["meta_002500.json", "model_002500.pt", "optim_002500_rank0.pt"]}
+{"kept_step": 3500, "removed_rolling_files": ["optim_003000_rank0.pt", "model_003000.pt", "meta_003000.json"]}
+{"kept_step": 4000, "removed_rolling_files": ["meta_003500.json", "model_003500.pt", "optim_003500_rank0.pt"]}
+{"kept_step": 4500, "removed_rolling_files": ["meta_004000.json", "model_004000.pt", "optim_004000_rank0.pt"]}
+{"kept_step": 5000, "removed_rolling_files": ["model_004500.pt", "meta_004500.json", "optim_004500_rank0.pt"]}
+{"kept_step": 5500, "removed_rolling_files": ["meta_005000.json", "optim_005000_rank0.pt", "model_005000.pt"]}
+{"kept_step": 6000, "removed_rolling_files": ["model_005500.pt", "optim_005500_rank0.pt", "meta_005500.json"]}
+{"kept_step": 6500, "removed_rolling_files": ["meta_006000.json", "optim_006000_rank0.pt", "model_006000.pt"]}
+{"kept_step": 7000, "removed_rolling_files": ["optim_006500_rank0.pt", "model_006500.pt", "meta_006500.json"]}
+{"kept_step": 7500, "removed_rolling_files": ["meta_007000.json", "model_007000.pt", "optim_007000_rank0.pt"]}
+{"kept_step": 8000, "removed_rolling_files": ["model_007500.pt", "optim_007500_rank0.pt", "meta_007500.json"]}

@@ -1,0 +1,34 @@
+{
+  "team": "Team identity not fully supplied; confirmed member: Nafi Dram\u00e9",
+  "sources": [
+    {
+      "name": "fineweb",
+      "how_used": "pretraining weight 1.0"
+    },
+    {
+      "name": "gsm8k",
+      "how_used": "SFT source repeats 24"
+    },
+    {
+      "name": "mbpp",
+      "how_used": "SFT source repeats 64"
+    },
+    {
+      "name": "tinygsm",
+      "how_used": "SFT source repeats 0.5"
+    },
+    {
+      "name": "metamathqa",
+      "how_used": "SFT source repeats 1"
+    },
+    {
+      "name": "magicoder",
+      "how_used": "SFT source repeats 1"
+    },
+    {
+      "name": "smoltalk",
+      "how_used": "SFT source repeats 0.1"
+    }
+  ],
+  "notes": "Catalog data only, official fixed tokenizer and preparation, no synthetic data, no neural selection (C_data=0), no RL. Exact parent lineage is in the experiment runner. Selected on released validation; original model retained."
+}

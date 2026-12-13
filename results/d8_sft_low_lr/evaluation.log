@@ -1,0 +1,36 @@
+2026-11-29 00:32:56,052 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-11-29 00:32:56,052 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/artifacts/local/chatsft_checkpoints/d8_sft_low_lr with step 200
+2026-11-29 00:32:56,181 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 8, 'n_head': 4, 'n_kv_head': 4, 'n_embd': 512, 'window_pattern': 'L'}
+Model: sft:d8_sft_low_lr | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [52/638] running accuracy 7.69% | 132s
+  [100/638] running accuracy 6.00% | 259s
+  [152/638] running accuracy 9.21% | 410s
+  [200/638] running accuracy 8.50% | 536s
+  [252/638] running accuracy 8.33% | 623s
+  [300/638] running accuracy 7.33% | 728s
+  [352/638] running accuracy 7.67% | 787s
+  [400/638] running accuracy 8.75% | 830s
+  [452/638] running accuracy 10.18% | 872s
+  [500/638] running accuracy 11.80% | 914s
+  [552/638] running accuracy 12.14% | 962s
+  [600/638] running accuracy 11.17% | 1039s
+================================================================================
+              code/mbpp_easy:   0.00%  (n=91)
+            code/python_math:  20.50%  (n=200)
+             math/arithmetic:   8.50%  (n=200)
+             math/gsm8k_easy:   6.12%  (n=147)
+                 family code:  10.25%
+                 family math:   7.31%
+                 FINAL SCORE:   8.78
+--------------------------------------------------------------------------------
+      inference tokens: mean 283 / max 640 per problem (allowance 16,384; inference FLOPs, not charged: 2.47e+10 per problem)
+            C_pretrain: 1.583e+17 FLOPs (  5.28% of budget)
+                 C_SFT: 7.917e+15 FLOPs (  0.26% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 1.662e+17 FLOPs (  5.54% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 1120s
+Wrote /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_sft_low_lr/validation.json
+Wrote /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_sft_low_lr/validation_outputs.jsonl

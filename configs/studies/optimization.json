@@ -1,0 +1,69 @@
+{
+  "reference": "d8_sft_balanced",
+  "reference_step": 400,
+  "policy": "All evaluations use the full official validation suite. Keep the original and incumbent. Select highest score, then lower lineage FLOPs. No training on evaluation examples.",
+  "runs": [
+    {
+      "stage": "sft",
+      "tag": "d8_opt_long",
+      "parent": "d8_local_final",
+      "parent_step": 4000,
+      "steps": 800,
+      "lr": 0.2,
+      "mixture": "gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1"
+    },
+    {
+      "stage": "sft",
+      "tag": "d8_opt_lr",
+      "parent": "d8_local_final",
+      "parent_step": 4000,
+      "steps": 400,
+      "lr": 0.4,
+      "mixture": "gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1"
+    },
+    {
+      "stage": "sft",
+      "tag": "d8_opt_math",
+      "parent": "d8_local_final",
+      "parent_step": 4000,
+      "steps": 600,
+      "lr": 0.2,
+      "mixture": "gsm8k:32,mbpp:64,tinygsm:0.5,metamathqa:1.5,magicoder:0.5,smoltalk:0.1"
+    },
+    {
+      "stage": "sft",
+      "tag": "d8_opt_code",
+      "parent": "d8_local_final",
+      "parent_step": 4000,
+      "steps": 600,
+      "lr": 0.2,
+      "mixture": "gsm8k:24,mbpp:128,tinygsm:1,metamathqa:1,magicoder:1.5,smoltalk:0.1"
+    },
+    {
+      "stage": "pretrain",
+      "tag": "d8_opt_domain_base",
+      "parent": "d8_local_final",
+      "parent_step": 4000,
+      "steps": 800,
+      "mixture": "fineweb:0.2,finemath:0.5,codeparrot:0.3"
+    },
+    {
+      "stage": "sft",
+      "tag": "d8_opt_domain_balanced",
+      "parent": "d8_opt_domain_base",
+      "parent_step": 800,
+      "steps": 600,
+      "lr": 0.2,
+      "mixture": "gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1"
+    },
+    {
+      "stage": "sft",
+      "tag": "d8_opt_domain_code",
+      "parent": "d8_opt_domain_base",
+      "parent_step": 800,
+      "steps": 600,
+      "lr": 0.2,
+      "mixture": "gsm8k:24,mbpp:128,tinygsm:1,metamathqa:1,magicoder:1.5,smoltalk:0.1"
+    }
+  ]
+}

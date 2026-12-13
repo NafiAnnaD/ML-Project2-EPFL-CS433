@@ -1,0 +1,8 @@
+{
+  "stage": "pretrain",
+  "tag": "d8_opt_domain_base",
+  "parent": "d8_local_final",
+  "parent_step": 4000,
+  "steps": 800,
+  "mixture": "fineweb:0.2,finemath:0.5,codeparrot:0.3"
+}

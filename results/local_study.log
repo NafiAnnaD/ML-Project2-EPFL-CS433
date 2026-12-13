@@ -1,0 +1,319 @@
+Checked 77 packages in 9ms
+{"status": "waiting_for_initial_data_preparation", "pid": 73701, "updated_at_utc": "2026-11-27T22:43:05Z"}
+{"status": "running_pilot", "recipe": "configs/experiments/local_pilot_web_base.json", "updated_at_utc": "2026-11-27T23:06:26Z"}
+{
+  "status": "planned upper bound, not measured",
+  "flops_per_token": 301991184,
+  "pretrain_tokens": 39321600,
+  "sft_tokens_upper_bound": 10485760,
+  "pretrain_flops": 11874776540774400,
+  "sft_flops_upper_bound": 3166607077539840,
+  "rl_flops": 0,
+  "data_flops": 0,
+  "total_flops_upper_bound": 15041383618314240,
+  "fraction_of_budget_upper_bound": 0.00501379453943808,
+  "note": "SFT may stop before its step cap if its mixture is exhausted."
+}
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/local.json --num-workers 2
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.tok_train
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 8 --head-dim 128 --max-seq-len 1024
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=8 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:1.0 --num-iterations=300 --batch-size=128 --device-batch-size=2 --model-tag=d8_local_pilot_web_base --sample-every=-1 --eval-every=500 --eval-tokens=32768 --save-every=-1 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d8_local_pilot_web_base --mixture=gsm8k:4,mbpp:8,tinygsm:0.105,smoltalk:1 --num-iterations=80 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1 --eval-tokens=32768 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d8_local_pilot_web_base --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_base/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_base/validation_outputs.jsonl' --batch-size 4 --device-type=mps
+Starting stage 1/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/local.json --num-workers 2
+Completed stage 1/6
+Starting stage 2/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.tok_train
+Completed stage 2/6
+Starting stage 3/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 8 --head-dim 128 --max-seq-len 1024
+Completed stage 3/6
+Starting stage 4/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=8 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:1.0 --num-iterations=300 --batch-size=128 --device-batch-size=2 --model-tag=d8_local_pilot_web_base --sample-every=-1 --eval-every=500 --eval-tokens=32768 --save-every=-1 --device-type=mps
+Completed stage 4/6
+Starting stage 5/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d8_local_pilot_web_base --mixture=gsm8k:4,mbpp:8,tinygsm:0.105,smoltalk:1 --num-iterations=80 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1 --eval-tokens=32768 --device-type=mps
+Completed stage 5/6
+Starting stage 6/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d8_local_pilot_web_base --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_base/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_base/validation_outputs.jsonl' --batch-size 4 --device-type=mps
+Completed stage 6/6
+Finished: /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_base
+{"status": "running_pilot", "recipe": "configs/experiments/local_pilot_web_domain.json", "updated_at_utc": "2026-11-28T00:59:47Z"}
+{
+  "status": "planned upper bound, not measured",
+  "flops_per_token": 301991184,
+  "pretrain_tokens": 39321600,
+  "sft_tokens_upper_bound": 10485760,
+  "pretrain_flops": 11874776540774400,
+  "sft_flops_upper_bound": 3166607077539840,
+  "rl_flops": 0,
+  "data_flops": 0,
+  "total_flops_upper_bound": 15041383618314240,
+  "fraction_of_budget_upper_bound": 0.00501379453943808,
+  "note": "SFT may stop before its step cap if its mixture is exhausted."
+}
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/local.json --num-workers 2
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.tok_train
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 8 --head-dim 128 --max-seq-len 1024
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=8 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:1.0 --num-iterations=300 --batch-size=128 --device-batch-size=2 --model-tag=d8_local_pilot_web_domain --sample-every=-1 --eval-every=500 --eval-tokens=32768 --save-every=-1 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d8_local_pilot_web_domain --mixture=gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1 --num-iterations=80 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1 --eval-tokens=32768 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d8_local_pilot_web_domain --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_domain/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_domain/validation_outputs.jsonl' --batch-size 4 --device-type=mps
+Starting stage 1/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/local.json --num-workers 2
+Completed stage 1/6
+Reusing verified official tokenizer from this cache
+Starting stage 3/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 8 --head-dim 128 --max-seq-len 1024
+Completed stage 3/6
+Starting stage 4/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=8 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:1.0 --num-iterations=300 --batch-size=128 --device-batch-size=2 --model-tag=d8_local_pilot_web_domain --sample-every=-1 --eval-every=500 --eval-tokens=32768 --save-every=-1 --device-type=mps
+Completed stage 4/6
+Starting stage 5/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d8_local_pilot_web_domain --mixture=gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1 --num-iterations=80 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1 --eval-tokens=32768 --device-type=mps
+Completed stage 5/6
+Starting stage 6/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d8_local_pilot_web_domain --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_domain/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_domain/validation_outputs.jsonl' --batch-size 4 --device-type=mps
+Completed stage 6/6
+Finished: /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_domain
+{"status": "running_pilot", "recipe": "configs/experiments/local_pilot_domain_base.json", "updated_at_utc": "2026-11-28T02:26:34Z"}
+{
+  "status": "planned upper bound, not measured",
+  "flops_per_token": 301991184,
+  "pretrain_tokens": 39321600,
+  "sft_tokens_upper_bound": 10485760,
+  "pretrain_flops": 11874776540774400,
+  "sft_flops_upper_bound": 3166607077539840,
+  "rl_flops": 0,
+  "data_flops": 0,
+  "total_flops_upper_bound": 15041383618314240,
+  "fraction_of_budget_upper_bound": 0.00501379453943808,
+  "note": "SFT may stop before its step cap if its mixture is exhausted."
+}
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/local.json --num-workers 2
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.tok_train
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 8 --head-dim 128 --max-seq-len 1024
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=8 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:0.2,finemath:0.5,codeparrot:0.3 --num-iterations=300 --batch-size=128 --device-batch-size=2 --model-tag=d8_local_pilot_domain_base --sample-every=-1 --eval-every=500 --eval-tokens=32768 --save-every=-1 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d8_local_pilot_domain_base --mixture=gsm8k:4,mbpp:8,tinygsm:0.105,smoltalk:1 --num-iterations=80 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1 --eval-tokens=32768 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d8_local_pilot_domain_base --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_base/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_base/validation_outputs.jsonl' --batch-size 4 --device-type=mps
+Starting stage 1/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/local.json --num-workers 2
+Completed stage 1/6
+Reusing verified official tokenizer from this cache
+Starting stage 3/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 8 --head-dim 128 --max-seq-len 1024
+Completed stage 3/6
+Starting stage 4/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=8 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:0.2,finemath:0.5,codeparrot:0.3 --num-iterations=300 --batch-size=128 --device-batch-size=2 --model-tag=d8_local_pilot_domain_base --sample-every=-1 --eval-every=500 --eval-tokens=32768 --save-every=-1 --device-type=mps
+Completed stage 4/6
+Starting stage 5/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d8_local_pilot_domain_base --mixture=gsm8k:4,mbpp:8,tinygsm:0.105,smoltalk:1 --num-iterations=80 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1 --eval-tokens=32768 --device-type=mps
+Completed stage 5/6
+Starting stage 6/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d8_local_pilot_domain_base --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_base/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_base/validation_outputs.jsonl' --batch-size 4 --device-type=mps
+Completed stage 6/6
+Finished: /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_base
+{"status": "running_pilot", "recipe": "configs/experiments/local_pilot_domain_domain.json", "updated_at_utc": "2026-11-28T03:53:26Z"}
+{
+  "status": "planned upper bound, not measured",
+  "flops_per_token": 301991184,
+  "pretrain_tokens": 39321600,
+  "sft_tokens_upper_bound": 10485760,
+  "pretrain_flops": 11874776540774400,
+  "sft_flops_upper_bound": 3166607077539840,
+  "rl_flops": 0,
+  "data_flops": 0,
+  "total_flops_upper_bound": 15041383618314240,
+  "fraction_of_budget_upper_bound": 0.00501379453943808,
+  "note": "SFT may stop before its step cap if its mixture is exhausted."
+}
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/local.json --num-workers 2
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.tok_train
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 8 --head-dim 128 --max-seq-len 1024
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=8 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:0.2,finemath:0.5,codeparrot:0.3 --num-iterations=300 --batch-size=128 --device-batch-size=2 --model-tag=d8_local_pilot_domain_domain --sample-every=-1 --eval-every=500 --eval-tokens=32768 --save-every=-1 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d8_local_pilot_domain_domain --mixture=gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1 --num-iterations=80 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1 --eval-tokens=32768 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d8_local_pilot_domain_domain --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_domain/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_domain/validation_outputs.jsonl' --batch-size 4 --device-type=mps
+Starting stage 1/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/local.json --num-workers 2
+Completed stage 1/6
+Reusing verified official tokenizer from this cache
+Starting stage 3/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 8 --head-dim 128 --max-seq-len 1024
+Completed stage 3/6
+Starting stage 4/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=8 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:0.2,finemath:0.5,codeparrot:0.3 --num-iterations=300 --batch-size=128 --device-batch-size=2 --model-tag=d8_local_pilot_domain_domain --sample-every=-1 --eval-every=500 --eval-tokens=32768 --save-every=-1 --device-type=mps
+Completed stage 4/6
+Starting stage 5/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d8_local_pilot_domain_domain --mixture=gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1 --num-iterations=80 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1 --eval-tokens=32768 --device-type=mps
+Completed stage 5/6
+Starting stage 6/6: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d8_local_pilot_domain_domain --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_domain/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_domain/validation_outputs.jsonl' --batch-size 4 --device-type=mps
+Completed stage 6/6
+Finished: /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_domain
+{
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_base/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.00885204081632653,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 3,
+        "accuracy": 0.015
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 3,
+        "accuracy": 0.02040816326530612
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 0,
+        "accuracy": 0
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 0,
+        "accuracy": 0
+      }
+    },
+    "mean_tokens": 439.56112852664575,
+    "over_allowance": 0,
+    "empty_outputs": 0
+  },
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_web_domain/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.03645408163265306,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 13,
+        "accuracy": 0.065
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 6,
+        "accuracy": 0.04081632653061224
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 8,
+        "accuracy": 0.04
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 0,
+        "accuracy": 0
+      }
+    },
+    "mean_tokens": 383.0015673981191,
+    "over_allowance": 0,
+    "empty_outputs": 0
+  },
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_base/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.027849293563579278,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 15,
+        "accuracy": 0.075
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 3,
+        "accuracy": 0.02040816326530612
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 1,
+        "accuracy": 0.005
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 1,
+        "accuracy": 0.01098901098901099
+      }
+    },
+    "mean_tokens": 399.6489028213166,
+    "over_allowance": 0,
+    "empty_outputs": 0
+  },
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_pilot_domain_domain/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.03260204081632653,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 6,
+        "accuracy": 0.03
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 3,
+        "accuracy": 0.02040816326530612
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 16,
+        "accuracy": 0.08
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 0,
+        "accuracy": 0
+      }
+    },
+    "mean_tokens": 306.0689655172414,
+    "over_allowance": 0,
+    "empty_outputs": 3
+  }
+}
+{"status": "running_final", "selection": {"recipe": "configs/experiments/local_pilot_web_domain.json", "score": 0.03645408163265306, "flops": 1.504138361831424e+16}, "updated_at_utc": "2026-11-28T05:19:25Z"}
+{
+  "status": "planned upper bound, not measured",
+  "flops_per_token": 301991184,
+  "pretrain_tokens": 524288000,
+  "sft_tokens_upper_bound": 26214400,
+  "pretrain_flops": 158330353876992000,
+  "sft_flops_upper_bound": 7916517693849600,
+  "rl_flops": 0,
+  "data_flops": 0,
+  "total_flops_upper_bound": 166246871570841600,
+  "fraction_of_budget_upper_bound": 0.0554156238569472,
+  "note": "SFT may stop before its step cap if its mixture is exhausted."
+}
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/local.json --num-workers 2
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.tok_train
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 8 --head-dim 128 --max-seq-len 1024
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=8 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:1.0 --num-iterations=4000 --batch-size=128 --device-batch-size=2 --model-tag=d8_local_final --sample-every=-1 --eval-every=500 --eval-tokens=32768 --save-every=1000 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d8_local_final --mixture=gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1 --num-iterations=200 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1 --eval-tokens=32768 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d8_local_final --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl' --batch-size 4 --device-type=mps
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.make_submission --model sft:d8_local_final --runner runs/experiment.sh --data-card '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/data_card_narrative.json' --out '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/submission'
+'/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --submission '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/submission' --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/packaged_validation.json' --batch-size 4 --device-type=mps
+Starting stage 1/8: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.prepare_data --config configs/data/local.json --num-workers 2
+Completed stage 1/8
+Reusing verified official tokenizer from this cache
+Starting stage 3/8: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.check_flops --depth 8 --head-dim 128 --max-seq-len 1024
+Completed stage 3/8
+Starting stage 4/8: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.base_train --depth=8 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:1.0 --num-iterations=4000 --batch-size=128 --device-batch-size=2 --model-tag=d8_local_final --sample-every=-1 --eval-every=500 --eval-tokens=32768 --save-every=1000 --device-type=mps
+Completed stage 4/8
+Starting stage 5/8: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.chat_sft --model-tag=d8_local_final --mixture=gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1 --num-iterations=200 --batch-size=128 --device-batch-size=2 --max-seq-len=1024 --init-lr-frac=0.8 --val-every=-1 --save-every=-1 --eval-tokens=32768 --device-type=mps
+Completed stage 5/8
+Starting stage 6/8: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --model sft:d8_local_final --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation.json' --save-outputs '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl' --batch-size 4 --device-type=mps
+Completed stage 6/8
+Starting stage 7/8: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.make_submission --model sft:d8_local_final --runner runs/experiment.sh --data-card '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/data_card_narrative.json' --out '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/submission'
+Completed stage 7/8
+Starting stage 8/8: '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python' -m scripts.evaluate --submission '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/submission' --output '/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/packaged_validation.json' --batch-size 4 --device-type=mps
+Completed stage 8/8
+Finished: /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final
+{
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/validation_outputs.jsonl": {
+    "full_validation": true,
+    "final_score": 0.11045133437990581,
+    "subsets": {
+      "math/arithmetic": {
+        "n": 200,
+        "correct": 10,
+        "accuracy": 0.05
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "correct": 6,
+        "accuracy": 0.04081632653061224
+      },
+      "code/python_math": {
+        "n": 200,
+        "correct": 68,
+        "accuracy": 0.34
+      },
+      "code/mbpp_easy": {
+        "n": 91,
+        "correct": 1,
+        "accuracy": 0.01098901098901099
+      }
+    },
+    "mean_tokens": 272.0658307210031,
+    "over_allowance": 0,
+    "empty_outputs": 0
+  }
+}
+{"status": "training_and_packaging_complete", "submission": "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/results/d8_local_final/submission", "report": "Empirical analysis and final course-template report still require completion", "updated_at_utc": "2026-11-28T19:09:26Z"}

@@ -1,0 +1,30 @@
+{
+  "rule": "maximum complete validation score, then minimum actual compute",
+  "candidates": [
+    {
+      "recipe": "configs/experiments/local_pilot_web_base.json",
+      "score": 0.00885204081632653,
+      "flops": 1.504138361831424e+16
+    },
+    {
+      "recipe": "configs/experiments/local_pilot_web_domain.json",
+      "score": 0.03645408163265306,
+      "flops": 1.504138361831424e+16
+    },
+    {
+      "recipe": "configs/experiments/local_pilot_domain_base.json",
+      "score": 0.027849293563579278,
+      "flops": 1.504138361831424e+16
+    },
+    {
+      "recipe": "configs/experiments/local_pilot_domain_domain.json",
+      "score": 0.03260204081632653,
+      "flops": 1.504138361831424e+16
+    }
+  ],
+  "selected": {
+    "recipe": "configs/experiments/local_pilot_web_domain.json",
+    "score": 0.03645408163265306,
+    "flops": 1.504138361831424e+16
+  }
+}

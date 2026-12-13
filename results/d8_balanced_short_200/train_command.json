@@ -1,0 +1,19 @@
+[
+  "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python",
+  "-m",
+  "scripts.chat_sft",
+  "--source=base",
+  "--model-tag=d8_local_final",
+  "--model-step=4000",
+  "--output-tag=d8_balanced_short_200",
+  "--num-iterations=200",
+  "--mixture=gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1",
+  "--init-lr-frac=0.2",
+  "--batch-size=128",
+  "--device-batch-size=2",
+  "--max-seq-len=1024",
+  "--eval-tokens=32768",
+  "--val-every=-1",
+  "--save-every=-1",
+  "--device-type=mps"
+]

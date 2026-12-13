@@ -1,0 +1,35 @@
+{
+  "runs": {
+    "results/smoke_outputs.jsonl": {
+      "full_validation": false,
+      "final_score": null,
+      "subsets": {
+        "math/arithmetic": {
+          "n": 9,
+          "correct": 0,
+          "accuracy": 0
+        },
+        "math/gsm8k_easy": {
+          "n": 10,
+          "correct": 1,
+          "accuracy": 0.1
+        },
+        "code/python_math": {
+          "n": 14,
+          "correct": 0,
+          "accuracy": 0
+        },
+        "code/mbpp_easy": {
+          "n": 7,
+          "correct": 0,
+          "accuracy": 0
+        }
+      },
+      "mean_tokens": 197.6,
+      "over_allowance": 0,
+      "empty_outputs": 0
+    }
+  },
+  "reference": "results/smoke_outputs.jsonl",
+  "paired_comparisons": {}
+}

@@ -1,0 +1,61 @@
+{
+  "diagnostic_only": true,
+  "depth": 8,
+  "sequence_length": 1024,
+  "microbatch": 2,
+  "rows": [
+    {
+      "step": 0,
+      "seconds": 5.556199250044301,
+      "forward_backward_seconds": 2.362821500049904,
+      "loss": 10.39703369140625,
+      "allocated_gb": 1.04450816,
+      "driver_gb": 3.745447936
+    },
+    {
+      "step": 1,
+      "seconds": 0.4454770421143621,
+      "forward_backward_seconds": 0.3723907091189176,
+      "loss": 12.405926704406738,
+      "allocated_gb": 1.04450816,
+      "driver_gb": 4.81918976
+    },
+    {
+      "step": 2,
+      "seconds": 0.39536974998191,
+      "forward_backward_seconds": 0.3249359999317676,
+      "loss": 9.220372200012207,
+      "allocated_gb": 1.04450816,
+      "driver_gb": 4.81918976
+    },
+    {
+      "step": 3,
+      "seconds": 0.39436033298261464,
+      "forward_backward_seconds": 0.32200591708533466,
+      "loss": 12.198027610778809,
+      "allocated_gb": 1.04450816,
+      "driver_gb": 4.81918976
+    },
+    {
+      "step": 4,
+      "seconds": 0.3994448750745505,
+      "forward_backward_seconds": 0.32525258394889534,
+      "loss": 7.978052616119385,
+      "allocated_gb": 1.04450816,
+      "driver_gb": 4.81918976
+    },
+    {
+      "step": 5,
+      "seconds": 0.39392941701225936,
+      "forward_backward_seconds": 0.3216257090680301,
+      "loss": 10.155557632446289,
+      "allocated_gb": 1.04450816,
+      "driver_gb": 4.81918976
+    }
+  ],
+  "tokens_per_second_including_optimizer": 5179.961289637626,
+  "forward_backward_tokens_per_second": 6302.779625618749,
+  "flops_per_token": 301991184,
+  "estimated_hours_for_3e18_forward_backward": 437.81674383990014,
+  "note": "Short synchronized benchmark. No checkpoint retained. Sustained thermal performance, data loading and evaluation may be slower."
+}

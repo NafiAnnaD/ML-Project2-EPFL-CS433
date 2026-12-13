@@ -1,0 +1,9 @@
+{
+  "reason": "User requested starting short SFT now",
+  "resume_step": 2000,
+  "previous_status": {
+    "updated_at": "2026-12-02T10:22:14.840343+00:00",
+    "status": "failed_or_interrupted",
+    "error": "CalledProcessError(-15, ['/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python', '-m', 'scripts.base_train', '--depth=12', '--head-dim=128', '--max-seq-len=1024', '--window-pattern=L', '--mixture=fineweb:1.0', '--num-iterations=8000', '--batch-size=128', '--device-batch-size=2', '--model-tag=d12_scale', '--eval-every=1000', '--eval-tokens=32768', '--sample-every=-1', '--save-every=500', '--device-type=mps'])"
+  }
+}

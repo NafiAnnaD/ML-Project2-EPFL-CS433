@@ -1,0 +1,6 @@
+=== sft source 'magicoder_simple': {'registry': 'magicoder', 'filter': 'project.data_filters:simple_python', 'data_flops': 0, 'notes': 'Deterministic token length and AST selection; all text remains unchanged. Same official deduplication/decontamination and split.'}
+[magicoder_simple] part 1/1: 5,986 unique documents, 0 contaminated
+[magicoder_simple] built: {'raw': 38284, 'empty': 0, 'filtered': 32298, 'duplicates': 0, 'contaminated': 0, 'train': 5687, 'val': 299} -> /Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/artifacts/local/data/sft/magicoder_simple (fingerprint b94deb2c3175)
+
+Summary:
+       sft   magicoder_simple: train 5,687 | val 299 | duplicates 0 | contaminated 0 | fingerprint b94deb2c3175

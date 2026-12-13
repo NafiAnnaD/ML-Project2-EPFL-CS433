@@ -1,0 +1,15 @@
+{"status": "pretraining", "steps": 8000, "resume_from": 0}
+scripts.base_train --depth=12 --head-dim=128 --max-seq-len=1024 --window-pattern=L --mixture=fineweb:1.0 --num-iterations=8000 --batch-size=128 --device-batch-size=2 --model-tag=d12_scale --eval-every=1000 --eval-tokens=32768 --sample-every=-1 --save-every=500 --device-type=mps
+{"status": "failed_or_interrupted", "error": "CalledProcessError(-15, ['/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python', '-m', 'scripts.base_train', '--depth=12', '--head-dim=128', '--max-seq-len=1024', '--window-pattern=L', '--mixture=fineweb:1.0', '--num-iterations=8000', '--batch-size=128', '--device-batch-size=2', '--model-tag=d12_scale', '--eval-every=1000', '--eval-tokens=32768', '--sample-every=-1', '--save-every=500', '--device-type=mps'])"}
+Traceback (most recent call last):
+  File "/Users/marie/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Users/marie/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/project/scale_study.py", line 156, in <module>
+    try:main()
+  File "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/project/scale_study.py", line 123, in main
+    run(pre,OUT/'pretraining.log',rolling=folder)
+  File "/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/project/scale_study.py", line 61, in run
+    if proc.wait()!=0:raise subprocess.CalledProcessError(proc.returncode,proc.args)
+subprocess.CalledProcessError: Command '['/Users/marie/Documents/ChatGPT/Machine Learning/CS433-project-build-your-own-llm-main/.venv/bin/python', '-m', 'scripts.base_train', '--depth=12', '--head-dim=128', '--max-seq-len=1024', '--window-pattern=L', '--mixture=fineweb:1.0', '--num-iterations=8000', '--batch-size=128', '--device-batch-size=2', '--model-tag=d12_scale', '--eval-every=1000', '--eval-tokens=32768', '--sample-every=-1', '--save-every=500', '--device-type=mps']' died with <Signals.SIGTERM: 15>.

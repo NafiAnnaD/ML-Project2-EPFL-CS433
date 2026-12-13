@@ -1,0 +1,11 @@
+{
+  "comment": "Selection only: existing Magicoder conversations, <=512 official tokenizer tokens, first Python block parses, <=40 nonempty code lines and a top-level function. No mutation or generated data.",
+  "sft": {
+    "magicoder_simple": {
+      "registry": "magicoder",
+      "filter": "project.data_filters:simple_python",
+      "data_flops": 0,
+      "notes": "Deterministic token length and AST selection; all text remains unchanged. Same official deduplication/decontamination and split."
+    }
+  }
+}

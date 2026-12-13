@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "arithmetic": {
+      "wrong_with_extracted_number": 190,
+      "correct": 10
+    },
+    "gsm8k_easy": {
+      "correct": 6,
+      "no_extracted_number": 1,
+      "wrong_with_extracted_number": 140
+    },
+    "python_math": {
+      "wrong_but_parses": 121,
+      "correct": 68,
+      "syntax_error": 11
+    },
+    "mbpp_easy": {
+      "syntax_error": 27,
+      "wrong_but_parses": 63,
+      "correct": 1
+    }
+  },
+  "note": "Static syntax check only: parseable code can still have format, signature, runtime or logic errors."
+}
