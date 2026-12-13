@@ -1,17 +1,17 @@
 #!/bin/bash
 # Reproduce the balanced depth-8 model (validation score 15.81 on Marie's Mac)
-# on one H100 of Kuma, to check that cluster and Mac results are comparable.
+# on one L40S of Kuma, to check that cluster and Mac results are comparable.
 # Same recipe as runs/reproduce_d8_sft_balanced.sh; only the per-device batch
 # changes (32 instead of 2), which keeps the same total batch of 128 sequences
 # through fewer gradient-accumulation steps.
 #
-#   sbatch slurm/d8_balanced_h100.sbatch
+#   sbatch slurm/d8_balanced_l40s.sbatch
 #   squeue -u $USER                      # job state
 #   tail -f slurm-<jobid>.out            # live log
 #
 #SBATCH --job-name=d8_balanced
 #SBATCH --account=cs-433
-#SBATCH --qos=academic
+#SBATCH --qos=academic            # course QOS: L40S only (h100 denies it), max 4 GPUs per user, 3 days
 #SBATCH --partition=l40s
 #SBATCH --gpus=1
 #SBATCH --cpus-per-task=16

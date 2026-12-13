@@ -36,6 +36,7 @@ from tasks.eval_suite import load_suite, format_summary
 from tasks.registry import build_sft_mixture, mixture_sources
 from nanochat.datapipe import fingerprints
 import random
+import numpy as np
 from dataclasses import asdict
 
 # -----------------------------------------------------------------------------
@@ -74,6 +75,7 @@ parser.add_argument("--val-suite", type=str, default="data/val", help="validatio
 parser.add_argument("--save-every", type=int, default=-1, help="save a checkpoint every N steps (-1 = only at the end)")
 # Data mixture
 parser.add_argument("--mixture", type=str, default="gsm8k:4,mbpp:8,tinygsm:1,smoltalk:1", help="SFT mixture over built SFT sources, see tasks/registry.py")
+parser.add_argument("--data-seed", type=int, default=42, help="seed of the order of SFT conversations (42 = the default order of TaskMixture)")
 args = parser.parse_args()
 user_config = vars(args).copy()
 # -----------------------------------------------------------------------------
@@ -174,6 +176,13 @@ for group in optimizer.param_groups:
 
 # SFT data mixture and DataLoader
 train_dataset, val_dataset, mixture_desc = build_sft_mixture(args.mixture)
+if args.data_seed != 42:
+    # Reshuffle the training conversations: with a step budget smaller than one pass,
+    # the seed changes which conversations are seen and in which order.
+    _order = list(range(train_dataset.num_conversations))
+    random.Random(args.data_seed).shuffle(_order)
+    train_dataset.order = np.array(_order, dtype=np.int64)
+    print0(f"SFT data order: seed {args.data_seed}")
 print0(f"Training mixture: {len(train_dataset):,} rows: {mixture_desc}")
 print0(f"Held-out val mixture (for val bpb): {len(val_dataset):,} rows")
 
