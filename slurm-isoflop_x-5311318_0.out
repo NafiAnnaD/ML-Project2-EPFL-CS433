@@ -1,0 +1,77 @@
+depth=6 steps=3416 pretrain_flops=7.5e16 tag=iso_7.5e16_d6
+               measured    estimated rel. error
+train        1.7153e+11   1.7153e+11      0.00%
+prefill      5.7177e+10   5.7177e+10      0.00%
+decode       5.1128e+07   5.1128e+07      0.00%
+OK: estimates match the measured FLOPs
+2026-12-13 15:09:20,192 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+
+                                                       █████                █████
+                                                      ░░███                ░░███
+     ████████    ██████   ████████    ██████   ██████  ░███████    ██████  ███████
+    ░░███░░███  ░░░░░███ ░░███░░███  ███░░███ ███░░███ ░███░░███  ░░░░░███░░░███░
+     ░███ ░███   ███████  ░███ ░███ ░███ ░███░███ ░░░  ░███ ░███   ███████  ░███
+     ░███ ░███  ███░░███  ░███ ░███ ░███ ░███░███  ███ ░███ ░███  ███░░███  ░███ ███
+     ████ █████░░████████ ████ █████░░██████ ░░██████  ████ █████░░███████  ░░█████
+    ░░░░ ░░░░░  ░░░░░░░░ ░░░░ ░░░░░  ░░░░░░   ░░░░░░  ░░░░ ░░░░░  ░░░░░░░░   ░░░░░
+    
+Autodetected device type: cuda
+GPU: NVIDIA L40S | Peak FLOPS (BF16): 3.62e+14
+COMPUTE_DTYPE: torch.bfloat16 (auto-detected: CUDA SM 89 (bf16 supported))
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+WARNING: Flash Attention 3 not available, using PyTorch SDPA fallback
+WARNING: Training will be less efficient without FA3
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Vocab size: 32,768
+Model config:
+{
+  "sequence_len": 1024,
+  "vocab_size": 32768,
+  "n_layer": 6,
+  "n_head": 3,
+  "n_kv_head": 3,
+  "n_embd": 384,
+  "window_pattern": "L"
+}
+Parameter counts:
+wte                     : 12,582,912
+value_embeds            : 37,748,736
+lm_head                 : 12,582,912
+transformer_matrices    : 10,616,940
+scalars                 : 38
+total                   : 73,531,538
+Estimated FLOPs per token: 1.675108e+08
+Scaling LRs by 0.5000 for batch size 131,072 (reference: 524,288)
+Scaling weight decay from 0.280000 to 0.664406 for depth 6
+Scaling the LR for the AdamW parameters ∝1/√(384/768) = 1.414214
+Data mixture (token proportions): fineweb=1.000
+Number of iterations: 3,416 steps of 128 sequences x 1,024 tokens
+Total number of training tokens: 447,741,952
+Tokens : Scaling params ratio: 19.30
+Total training FLOPs estimate: 7.500162e+16
+Compute budget: this run 2.5% of B=3.0e+18, parent checkpoint(s) 0.0%
+Tokens / micro-batch / rank: 32 x 1024 = 32,768
+Tokens / micro-batch: 32,768
+Total batch size 131,072 => gradient accumulation steps: 4
+Step 00000 | Validation bpb: 3.312442
+Step 00250 | Validation bpb: 1.474764
+Step 00500 | Validation bpb: 1.369964
+Step 00750 | Validation bpb: 1.331639
+Step 01000 | Validation bpb: 1.312200
+Step 01250 | Validation bpb: 1.295684
+Step 01500 | Validation bpb: 1.275832
+Step 01750 | Validation bpb: 1.258048
+Step 02000 | Validation bpb: 1.242494
+Step 02250 | Validation bpb: 1.227986
+Step 02500 | Validation bpb: 1.212824
+Step 02750 | Validation bpb: 1.199738
+Step 03000 | Validation bpb: 1.187340
+Step 03250 | Validation bpb: 1.177317
+2026-12-13 15:24:01,011 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /scratch/ndrame/nanochat/base_checkpoints/iso_7.5e16_d6/model_003416.pt
+2026-12-13 15:24:01,014 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /scratch/ndrame/nanochat/base_checkpoints/iso_7.5e16_d6/meta_003416.json
+2026-12-13 15:24:01,235 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /scratch/ndrame/nanochat/base_checkpoints/iso_7.5e16_d6/optim_003416_rank0.pt
+Step 03416 | Validation bpb: 1.172643
+Peak memory usage: 5585.00MiB
+Total training time: 13.49m
+Training FLOPs of this run: 7.500e+16 | cumulative incl. parents: 7.500e+16 (2.5% of budget)
+Minimum validation bpb: 1.172643

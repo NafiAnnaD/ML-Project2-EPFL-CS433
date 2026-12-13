@@ -1,0 +1,61 @@
+Preparing worktree (detached HEAD a9f52bf)
+HEAD is now at a9f52bf Merge course starter code
+               measured    estimated rel. error
+train        3.0924e+11   3.0924e+11      0.00%
+prefill      1.0308e+11   9.4498e+10     -8.33%
+decode       9.2292e+07   9.2292e+07      0.00%
+MISMATCH: fix the estimate_* methods in nanochat/gpt.py (tolerance 5%)
+Step 00200 | Validation bpb: 0.6812
+Peak memory usage: 8216.46MiB
+Total training time: 1.17m
+Minimum validation bpb: 0.6812
+Training FLOPs of this run: 7.917e+15 | cumulative incl. parents: 1.662e+17
+                 FINAL SCORE:  16.66
+Step 00200 | Validation bpb: 0.6739
+Peak memory usage: 8216.46MiB
+Total training time: 1.18m
+Minimum validation bpb: 0.6739
+Training FLOPs of this run: 7.917e+15 | cumulative incl. parents: 1.662e+17
+                 FINAL SCORE:  10.64
+Step 00200 | Validation bpb: 0.6713
+Peak memory usage: 8216.46MiB
+Total training time: 1.18m
+Minimum validation bpb: 0.6713
+Training FLOPs of this run: 7.917e+15 | cumulative incl. parents: 1.662e+17
+                 FINAL SCORE:   9.69
+Step 00200 | Validation bpb: 0.6823
+Peak memory usage: 8216.46MiB
+Total training time: 1.18m
+Minimum validation bpb: 0.6823
+Training FLOPs of this run: 7.917e+15 | cumulative incl. parents: 1.662e+17
+                 FINAL SCORE:  11.35
+Step 00200 | Validation bpb: 0.6763
+Peak memory usage: 8216.46MiB
+Total training time: 1.18m
+Minimum validation bpb: 0.6763
+Training FLOPs of this run: 7.917e+15 | cumulative incl. parents: 1.662e+17
+                 FINAL SCORE:  11.00
+Step 00400 | Validation bpb: 0.6271
+Peak memory usage: 8216.46MiB
+Total training time: 2.42m
+Minimum validation bpb: 0.6271
+Training FLOPs of this run: 1.583e+16 | cumulative incl. parents: 1.742e+17
+                 FINAL SCORE:  11.55
+Step 00400 | Validation bpb: 0.6324
+Peak memory usage: 8216.46MiB
+Total training time: 2.43m
+Minimum validation bpb: 0.6324
+Training FLOPs of this run: 1.583e+16 | cumulative incl. parents: 1.742e+17
+                 FINAL SCORE:  12.66
+Step 00400 | Validation bpb: 0.6281
+Peak memory usage: 8216.46MiB
+Total training time: 2.42m
+Minimum validation bpb: 0.6281
+Training FLOPs of this run: 1.583e+16 | cumulative incl. parents: 1.742e+17
+                 FINAL SCORE:  13.64
+Step 00400 | Validation bpb: 0.6308
+Peak memory usage: 8216.46MiB
+Total training time: 2.43m
+Minimum validation bpb: 0.6308
+Training FLOPs of this run: 1.583e+16 | cumulative incl. parents: 1.742e+17
+                 FINAL SCORE:  11.77
