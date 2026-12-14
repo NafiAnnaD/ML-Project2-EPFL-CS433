@@ -1,0 +1,34 @@
+2026-12-14 11:14:57,864 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-14 11:14:57,867 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /scratch/ndrame/final_cache/chatsft_checkpoints/d16_final_s3 with step 400
+2026-12-14 11:14:58,548 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 16, 'n_head': 8, 'n_kv_head': 8, 'n_embd': 1024, 'window_pattern': 'L'}
+Model: sft:d16_final_s3 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [64/638] running accuracy 3.12% | 8s
+  [128/638] running accuracy 5.47% | 15s
+  [192/638] running accuracy 6.77% | 23s
+  [256/638] running accuracy 6.25% | 29s
+  [320/638] running accuracy 7.81% | 36s
+  [384/638] running accuracy 10.94% | 42s
+  [448/638] running accuracy 13.84% | 49s
+  [512/638] running accuracy 16.02% | 57s
+  [576/638] running accuracy 16.15% | 65s
+  [638/638] running accuracy 14.73% | 72s
+================================================================================
+              code/mbpp_easy:   1.10%  (n=91)
+            code/python_math:  31.00%  (n=200)
+             math/arithmetic:   6.50%  (n=200)
+             math/gsm8k_easy:  12.24%  (n=147)
+                 family code:  16.05%
+                 family math:   9.37%
+                 FINAL SCORE:  12.71
+--------------------------------------------------------------------------------
+      inference tokens: mean 184 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 8.81e+10 per problem)
+            C_pretrain: 2.601e+18 FLOPs ( 86.69% of budget)
+                 C_SFT: 8.444e+16 FLOPs (  2.81% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 2.685e+18 FLOPs ( 89.51% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 72s
+Wrote results/d16_sft_seeds/d16_final_s3/validation.json
+Wrote results/d16_sft_seeds/d16_final_s3/validation_outputs.jsonl
