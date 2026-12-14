@@ -1,0 +1,28 @@
+2026-12-13 11:21:04,193 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-13 11:21:04,193 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /scratch/ndrame/nanochat/chatsft_checkpoints/d8_first_s42 with step 200
+2026-12-13 11:21:04,422 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 8, 'n_head': 4, 'n_kv_head': 4, 'n_embd': 512, 'window_pattern': 'L'}
+Autodetected device type: cuda
+Model: sft:d8_first_s42 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [256/638] running accuracy 14.84% | 11s
+  [512/638] running accuracy 21.68% | 21s
+  [638/638] running accuracy 20.06% | 47s
+================================================================================
+              code/mbpp_easy:   2.20%  (n=91)
+            code/python_math:  42.00%  (n=200)
+             math/arithmetic:  17.00%  (n=200)
+             math/gsm8k_easy:   5.44%  (n=147)
+                 family code:  22.10%
+                 family math:  11.22%
+                 FINAL SCORE:  16.66
+--------------------------------------------------------------------------------
+      inference tokens: mean 225 / max 617 per problem (allowance 16,384; inference FLOPs, not charged: 1.95e+10 per problem)
+            C_pretrain: 1.583e+17 FLOPs (  5.28% of budget)
+                 C_SFT: 7.917e+15 FLOPs (  0.26% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 1.662e+17 FLOPs (  5.54% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 47s
+Wrote results/cluster_seeds/d8_first_s42/validation.json
+Wrote results/cluster_seeds/d8_first_s42/validation_outputs.jsonl

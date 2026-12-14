@@ -1,0 +1,55 @@
+{
+  "model": "sft:iso_7.5e17_d16_sft",
+  "config": {
+    "num_samples": 1,
+    "temperature": 0.0,
+    "top_k": 50,
+    "max_new_tokens": 512,
+    "math_aggregation": "first",
+    "code_selection": "first"
+  },
+  "suite": "data/val",
+  "summary": {
+    "subsets": {
+      "code/mbpp_easy": {
+        "n": 91,
+        "accuracy": 0.03296703296703297
+      },
+      "code/python_math": {
+        "n": 200,
+        "accuracy": 0.37
+      },
+      "math/arithmetic": {
+        "n": 200,
+        "accuracy": 0.15
+      },
+      "math/gsm8k_easy": {
+        "n": 147,
+        "accuracy": 0.07482993197278912
+      }
+    },
+    "families": {
+      "code": 0.20148351648351648,
+      "math": 0.11241496598639455
+    },
+    "final_score": 0.15694924123495552,
+    "num_problems": 638,
+    "inference_tokens_per_problem": {
+      "mean": 203.8244514106583,
+      "max": 802,
+      "allowance": 16384,
+      "over_allowance": 0
+    },
+    "inference_flops_per_problem": 97918238160.85266
+  },
+  "budget": {
+    "budget_flops": 3e+18,
+    "pretrain_flops": 7.500626571904942e+17,
+    "sft_flops": 8.44427421548544e+16,
+    "rl_flops": 0.0,
+    "total_flops": 8.345053993453486e+17,
+    "fraction_of_budget": 0.27816846644844956,
+    "within_budget": true,
+    "data_flops": 0.0
+  }
+}

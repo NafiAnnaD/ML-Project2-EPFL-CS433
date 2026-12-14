@@ -1,0 +1,84 @@
+depth=14 steps=5021 pretrain_flops=7.5e17 tag=iso_7.5e17_d14
+               measured    estimated rel. error
+train        1.1669e+12   1.1669e+12      0.00%
+prefill      3.8896e+11   3.8896e+11      0.00%
+decode       3.5421e+08   3.5421e+08      0.00%
+OK: estimates match the measured FLOPs
+2026-12-13 16:19:58,532 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+
+                                                       █████                █████
+                                                      ░░███                ░░███
+     ████████    ██████   ████████    ██████   ██████  ░███████    ██████  ███████
+    ░░███░░███  ░░░░░███ ░░███░░███  ███░░███ ███░░███ ░███░░███  ░░░░░███░░░███░
+     ░███ ░███   ███████  ░███ ░███ ░███ ░███░███ ░░░  ░███ ░███   ███████  ░███
+     ░███ ░███  ███░░███  ░███ ░███ ░███ ░███░███  ███ ░███ ░███  ███░░███  ░███ ███
+     ████ █████░░████████ ████ █████░░██████ ░░██████  ████ █████░░███████  ░░█████
+    ░░░░ ░░░░░  ░░░░░░░░ ░░░░ ░░░░░  ░░░░░░   ░░░░░░  ░░░░ ░░░░░  ░░░░░░░░   ░░░░░
+    
+Autodetected device type: cuda
+GPU: NVIDIA L40S | Peak FLOPS (BF16): 3.62e+14
+COMPUTE_DTYPE: torch.bfloat16 (auto-detected: CUDA SM 89 (bf16 supported))
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+WARNING: Flash Attention 3 not available, using PyTorch SDPA fallback
+WARNING: Training will be less efficient without FA3
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Vocab size: 32,768
+Model config:
+{
+  "sequence_len": 1024,
+  "vocab_size": 32768,
+  "n_layer": 14,
+  "n_head": 7,
+  "n_kv_head": 7,
+  "n_embd": 896,
+  "window_pattern": "L"
+}
+Parameter counts:
+wte                     : 29,360,128
+value_embeds            : 205,520,896
+lm_head                 : 29,360,128
+transformer_matrices    : 134,873,676
+scalars                 : 54
+total                   : 399,114,882
+Estimated FLOPs per token: 1.139544e+09
+Scaling LRs by 0.5000 for batch size 131,072 (reference: 524,288)
+Scaling weight decay from 0.280000 to 0.093855 for depth 14
+Scaling the LR for the AdamW parameters ∝1/√(896/768) = 0.925820
+Data mixture (token proportions): fineweb=1.000
+Number of iterations: 5,021 steps of 128 sequences x 1,024 tokens
+Total number of training tokens: 658,112,512
+Tokens : Scaling params ratio: 4.01
+Total training FLOPs estimate: 7.499479e+17
+Compute budget: this run 25.0% of B=3.0e+18, parent checkpoint(s) 0.0%
+Tokens / micro-batch / rank: 16 x 1024 = 16,384
+Tokens / micro-batch: 16,384
+Total batch size 131,072 => gradient accumulation steps: 8
+Step 00000 | Validation bpb: 3.312513
+Step 00250 | Validation bpb: 1.439248
+Step 00500 | Validation bpb: 1.289105
+Step 00750 | Validation bpb: 1.232770
+Step 01000 | Validation bpb: 1.202220
+Step 01250 | Validation bpb: 1.181645
+Step 01500 | Validation bpb: 1.165872
+Step 01750 | Validation bpb: 1.152712
+Step 02000 | Validation bpb: 1.137903
+Step 02250 | Validation bpb: 1.123261
+Step 02500 | Validation bpb: 1.109668
+Step 02750 | Validation bpb: 1.097714
+Step 03000 | Validation bpb: 1.087309
+Step 03250 | Validation bpb: 1.077612
+Step 03500 | Validation bpb: 1.068675
+Step 03750 | Validation bpb: 1.060044
+Step 04000 | Validation bpb: 1.052213
+Step 04250 | Validation bpb: 1.045326
+Step 04500 | Validation bpb: 1.039413
+Step 04750 | Validation bpb: 1.034201
+2026-12-13 18:10:14,332 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /scratch/ndrame/nanochat/base_checkpoints/iso_7.5e17_d14/model_005021.pt
+2026-12-13 18:10:14,334 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /scratch/ndrame/nanochat/base_checkpoints/iso_7.5e17_d14/meta_005021.json
+2026-12-13 18:10:15,216 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /scratch/ndrame/nanochat/base_checkpoints/iso_7.5e17_d14/optim_005021_rank0.pt
+Step 05000 | Validation bpb: 1.030394
+Step 05021 | Validation bpb: 1.030205
+Peak memory usage: 12571.24MiB
+Total training time: 107.76m
+Training FLOPs of this run: 7.499e+17 | cumulative incl. parents: 7.499e+17 (25.0% of budget)
+Minimum validation bpb: 1.030205

@@ -1,21 +1,21 @@
 {
-  "tag": "d8_local_final",
+  "tag": "d16_final",
   "data_config": "configs/data/local.json",
-  "depth": 8,
+  "depth": 16,
   "head_dim": 128,
   "sequence_length": 1024,
   "batch_size": 128,
-  "pretrain_steps": 4000,
-  "sft_steps": 200,
+  "pretrain_steps": 12320,
+  "sft_steps": 400,
   "pretrain_mixture": {
     "fineweb": 1.0
   },
-  "sft_mixture": "gsm8k:8,mbpp:16,tinygsm:1,metamathqa:0.5,magicoder:1,smoltalk:0.1",
-  "sft_init_lr_frac": 0.8,
-  "status": "Recipe selected by complete local pilot validation",
-  "eval_tokens": 32768,
+  "sft_mixture": "gsm8k:24,mbpp:64,tinygsm:0.5,metamathqa:1,magicoder:1,smoltalk:0.1",
+  "sft_init_lr_frac": 0.2,
+  "status": "Depth chosen by the isoFLOP study (loss-optimal size extrapolated to 2.6e18 pretraining FLOPs); balanced SFT recipe",
+  "eval_tokens": 1048576,
   "eval_every": 500,
-  "save_every": 1000,
-  "evaluation_batch_size": 4,
-  "data_workers": 2
+  "save_every": 2000,
+  "evaluation_batch_size": 64,
+  "data_workers": 8
 }

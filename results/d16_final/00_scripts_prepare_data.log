@@ -1,0 +1,60 @@
+=== pretrain source 'fineweb': {'registry': 'fineweb', 'num_shards': 4}
+Downloaded 00001.parquet
+Downloaded 00000.parquet
+Downloaded 00002.parquet
+Downloaded 00003.parquet
+[fineweb] part 1/4: 1,048,417 unique documents, 0 contaminated
+[fineweb] part 2/4: 1,045,932 unique documents, 0 contaminated
+[fineweb] part 3/4: 1,045,326 unique documents, 0 contaminated
+[fineweb] part 4/4: 1,044,685 unique documents, 0 contaminated
+[fineweb] built: {'raw': 4188430, 'empty': 0, 'filtered': 0, 'duplicates': 4070, 'contaminated': 0, 'train': 4182360, 'val': 2000} -> /scratch/ndrame/final_cache/data/fineweb (fingerprint 3ffcc40e161c)
+=== pretrain source 'finemath': {'registry': 'finemath', 'num_shards': 2}
+Downloaded 00000.parquet
+[finemath] part 1/2: 104,680 unique documents, 0 contaminated
+[finemath] part 2/2: 104,680 unique documents, 1 contaminated
+[finemath] built: {'raw': 209360, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 1, 'train': 207359, 'val': 2000} -> /scratch/ndrame/final_cache/data/finemath (fingerprint 1565decb4b7c)
+=== pretrain source 'codeparrot': {'registry': 'codeparrot', 'num_shards': 2}
+Downloaded 00000.parquet
+[codeparrot] part 1/2: 49,796 unique documents, 0 contaminated
+[codeparrot] part 2/2: 48,161 unique documents, 0 contaminated
+[codeparrot] built: {'raw': 98534, 'empty': 0, 'filtered': 0, 'duplicates': 577, 'contaminated': 0, 'train': 95957, 'val': 2000} -> /scratch/ndrame/final_cache/data/codeparrot (fingerprint feb119a1e14e)
+=== sft source 'gsm8k': {'registry': 'gsm8k'}
+Downloading https://huggingface.co/api/datasets/openai/gsm8k/parquet/main/train/0.parquet ...
+[gsm8k] part 1/1: 7,473 unique documents, 0 contaminated
+[gsm8k] built: {'raw': 7473, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 0, 'train': 7100, 'val': 373} -> /scratch/ndrame/final_cache/data/sft/gsm8k (fingerprint 041b5f20507a)
+=== sft source 'mbpp': {'registry': 'mbpp'}
+Downloading https://huggingface.co/api/datasets/google-research-datasets/mbpp/parquet/full/train/0.parquet ...
+Downloading https://huggingface.co/api/datasets/google-research-datasets/mbpp/parquet/full/prompt/0.parquet ...
+Downloading https://huggingface.co/api/datasets/google-research-datasets/mbpp/parquet/full/validation/0.parquet ...
+[mbpp] part 1/1: 474 unique documents, 5 contaminated
+[mbpp] built: {'raw': 474, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 5, 'train': 446, 'val': 23} -> /scratch/ndrame/final_cache/data/sft/mbpp (fingerprint b141a30b4cec)
+=== sft source 'tinygsm': {'registry': 'tinygsm', 'max_docs': 200000}
+Downloading https://huggingface.co/api/datasets/TinyGSM/TinyGSM/parquet/default/train/0.parquet ...
+[tinygsm] part 1/1: 679,633 unique documents, 1 contaminated
+[tinygsm] built: {'raw': 696830, 'empty': 0, 'filtered': 0, 'duplicates': 17197, 'contaminated': 1, 'train': 200000, 'val': 500} -> /scratch/ndrame/final_cache/data/sft/tinygsm (fingerprint 8f93a52d8759)
+=== sft source 'metamathqa': {'registry': 'metamathqa'}
+Downloading https://huggingface.co/api/datasets/meta-math/MetaMathQA/parquet/default/train/0.parquet ...
+[metamathqa] part 1/1: 233,709 unique documents, 0 contaminated
+[metamathqa] built: {'raw': 240000, 'empty': 0, 'filtered': 0, 'duplicates': 6291, 'contaminated': 0, 'train': 233209, 'val': 500} -> /scratch/ndrame/final_cache/data/sft/metamathqa (fingerprint 1fdb072cdec5)
+=== sft source 'magicoder': {'registry': 'magicoder'}
+Downloading https://huggingface.co/api/datasets/ise-uiuc/Magicoder-OSS-Instruct-75K/parquet/default/train/0.parquet ...
+[magicoder] part 1/1: 38,284 unique documents, 0 contaminated
+[magicoder] built: {'raw': 38284, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 0, 'train': 37784, 'val': 500} -> /scratch/ndrame/final_cache/data/sft/magicoder (fingerprint bd343186f6f0)
+=== sft source 'smoltalk': {'registry': 'smoltalk', 'max_docs': 46000}
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/0.parquet ...
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/1.parquet ...
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/2.parquet ...
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/3.parquet ...
+[smoltalk] part 1/1: 460,212 unique documents, 5 contaminated
+[smoltalk] built: {'raw': 460341, 'empty': 0, 'filtered': 0, 'duplicates': 129, 'contaminated': 5, 'train': 46000, 'val': 500} -> /scratch/ndrame/final_cache/data/sft/smoltalk (fingerprint 68317451f44f)
+
+Summary:
+  pretrain            fineweb: train 4,182,360 | val 2,000 | duplicates 4,070 | contaminated 0 | fingerprint 3ffcc40e161c
+  pretrain           finemath: train 207,359 | val 2,000 | duplicates 0 | contaminated 1 | fingerprint 1565decb4b7c
+  pretrain         codeparrot: train 95,957 | val 2,000 | duplicates 577 | contaminated 0 | fingerprint feb119a1e14e
+       sft              gsm8k: train 7,100 | val 373 | duplicates 0 | contaminated 0 | fingerprint 041b5f20507a
+       sft               mbpp: train 446 | val 23 | duplicates 0 | contaminated 5 | fingerprint b141a30b4cec
+       sft            tinygsm: train 200,000 | val 500 | duplicates 17,197 | contaminated 1 | fingerprint 8f93a52d8759
+       sft         metamathqa: train 233,209 | val 500 | duplicates 6,291 | contaminated 0 | fingerprint 1fdb072cdec5
+       sft          magicoder: train 37,784 | val 500 | duplicates 0 | contaminated 0 | fingerprint bd343186f6f0
+       sft           smoltalk: train 46,000 | val 500 | duplicates 129 | contaminated 5 | fingerprint 68317451f44f

@@ -1,0 +1,6 @@
+Step 00400 | Validation bpb: 0.4261
+Peak memory usage: 16272.98MiB
+Total training time: 10.91m
+Minimum validation bpb: 0.4261
+Training FLOPs of this run: 8.444e+16 | cumulative incl. parents: 2.685e+18
+                 FINAL SCORE:  17.16
