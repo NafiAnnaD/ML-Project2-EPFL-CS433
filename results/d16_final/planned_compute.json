@@ -1,0 +1,13 @@
+{
+  "status": "planned upper bound, not measured",
+  "flops_per_token": 1610617488,
+  "pretrain_tokens": 1614807040,
+  "sft_tokens_upper_bound": 52428800,
+  "pretrain_flops": 2600836458369515520,
+  "sft_flops_upper_bound": 84442742154854400,
+  "rl_flops": 0,
+  "data_flops": 0,
+  "total_flops_upper_bound": 2685279200524369920,
+  "fraction_of_budget_upper_bound": 0.8950930668414566,
+  "note": "SFT may stop before its step cap if its mixture is exhausted."
+}

@@ -1,0 +1,17 @@
+WARNING runner: runs/experiment.sh does not call scripts.prepare_data. It must rebuild the model from scratch: data, tokenizer, every training stage, and packaging.
+WARNING runner: runs/experiment.sh does not call scripts.base_train. It must rebuild the model from scratch: data, tokenizer, every training stage, and packaging.
+WARNING runner: runs/experiment.sh does not call scripts.make_submission. It must rebuild the model from scratch: data, tokenizer, every training stage, and packaging.
+[policy] /scratch/ndrame/final_cache/chatsft_checkpoints/d16_final step 400: 2 ledger stages, 2.685e+18 training FLOPs
+    - base_train: 2.601e+18 FLOPs (d16_final, step 12320)
+    -        sft: 8.444e+16 FLOPs (d16_final, step 400)
+Data: 7 sources in the lineage, C_data = 0.000e+00 FLOPs (see data_manifest.json)
+Budget (inference is fixed and not charged):
+            C_pretrain: 2.601e+18 FLOPs ( 86.69% of budget)
+                 C_SFT: 8.444e+16 FLOPs (  2.81% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 2.685e+18 FLOPs ( 89.51% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+
+Submission written to /home/ndrame/ML-Project2-EPFL-CS433/results/d16_final/submission. Next, dry-run it on the validation suite (score + budget):
+    python -m scripts.evaluate --submission /home/ndrame/ML-Project2-EPFL-CS433/results/d16_final/submission
