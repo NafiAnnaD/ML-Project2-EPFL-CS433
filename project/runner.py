@@ -96,13 +96,14 @@ def commands(c, nproc, microbatch, out, package, device=None):
 def data_card(c):
     sources = [{'name': n, 'how_used': f'Pretraining: token sampling weight {w:g}; official deduplication and decontamination.'}
                for n,w in c['pretrain_mixture'].items()]
-    sources += [{'name': p.split(':')[0], 'how_used': f'SFT: {p.split(":")[1]} passes over the built source, subject to the global step cap.'}
+    sources += [{'name': p.split(':')[0], 'how_used': f'SFT: mixture multiplier {p.split(":")[1]} before shuffling and applying the global step cap.'}
                 for p in c['sft_mixture'].split(',')]
-    return {'team': os.environ.get('TEAM_NAME', 'Team identity not supplied'), 'sources': sources,
+    return {'team': os.environ.get('TEAM_NAME', 'Marie Berbichashvili, Nafi Anna Drame'), 'sources': sources,
             'notes': 'Trained from random initialization. Official fixed FineWeb tokenizer; catalog data only. '
-                     'No generated training data or neural data selection (C_data=0). Official deduplication, '
+                     'No additional data generation or neural data selection (C_data=0). Official deduplication, '
                      'decontamination and splits. No RL. Exact recipe and execution metadata accompany results. '
-                     'FineWeb is also used for the fixed tokenizer, even when absent from a training mixture.'}
+                     'FineWeb is also used for the fixed tokenizer, even when absent from a training mixture. '
+                     'Research use only. Verify answers independently and run generated code only in an isolated sandbox.'}
 
 
 def main():
@@ -124,9 +125,13 @@ def main():
     validate(c, nproc, microbatch)
     plan = budget_plan(c)
     # The packaged runner has a fixed config; prevent a misleading reproduction command.
-    if not args.no_package and Path(args.config).resolve() != (ROOT/'configs/experiments/final.json').resolve():
+    is_final = Path(args.config).resolve() == (ROOT/'configs/experiments/final.json').resolve()
+    if not args.no_package and not is_final:
         raise ValueError('Only final.json can be packaged by runs/experiment.sh. Use --no-package for pilots.')
-    out = ROOT/'results'/c['tag']
+    # A fresh clone already contains the published final run. Keep each reproduction
+    # with its own cache, while preserving the paths used by the pilot analyses.
+    base = Path(os.environ.get('NANOCHAT_BASE_DIR', ROOT/'artifacts/final')).resolve()
+    out = (base if is_final else ROOT)/'results'/c['tag']
     cmds = commands(c,nproc,microbatch,out,not args.no_package,device)
     print(json.dumps(plan,indent=2), flush=True)
     for cmd in cmds:
@@ -139,17 +144,13 @@ def main():
         raise RuntimeError('Apple Metal unavailable')
     if device not in ('mps', 'cuda'):
         raise RuntimeError('Choose an available GPU: DEVICE_TYPE=mps or cuda')
-    base = Path(os.environ['NANOCHAT_BASE_DIR']).resolve()
+    os.environ['NANOCHAT_BASE_DIR'] = str(base)
     for kind in (() if args.resume else ('base_checkpoints','chatsft_checkpoints')):
         if (base/kind/c['tag']).exists():
             raise FileExistsError(f'Checkpoint tag already exists under {base/kind}; choose a fresh cache or tag.')
     if args.resume:
         if not (out/'recipe.json').exists() or json.loads((out/'recipe.json').read_text()) != c:
             raise ValueError('Resume requires an existing, identical recipe')
-    out.mkdir(parents=True, exist_ok=args.resume)
-    (out/'recipe.json').write_text(json.dumps(c,indent=2))
-    (out/'planned_compute.json').write_text(json.dumps(plan,indent=2))
-    (out/'data_card_narrative.json').write_text(json.dumps(data_card(c),indent=2))
     hashes = {str(f.relative_to(ROOT)): hashlib.sha256(f.read_bytes()).hexdigest()
               for folder in ('nanochat','scripts','project','tasks','solvers','configs','runs')
               for f in (ROOT/folder).rglob('*') if f.suffix in ('.py','.json','.sh') and '__pycache__' not in str(f)}
@@ -164,6 +165,10 @@ def main():
             if old[key] != provenance[key]:
                 raise ValueError(f'Resume provenance changed: {key}')
     else:
+        out.mkdir(parents=True, exist_ok=False)
+        (out/'recipe.json').write_text(json.dumps(c,indent=2))
+        (out/'planned_compute.json').write_text(json.dumps(plan,indent=2))
+        (out/'data_card_narrative.json').write_text(json.dumps(data_card(c),indent=2))
         (out/'provenance.json').write_text(json.dumps(provenance,indent=2))
     state_path=out/'progress.json'
     state=json.loads(state_path.read_text()) if args.resume and state_path.exists() else {'completed':[]}

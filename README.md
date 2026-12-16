@@ -1,5 +1,28 @@
 # CS-433 Project 2, Option A: Compute-Limited LLM Training for Math & Code
 
+## Reproduce the final depth-16 model
+
+The archived validation run in `results/d16_final/` scored 15.34 and used 89.51% of the training budget.
+From the repository root on one L40S, use a fresh cache for each independent reproduction.
+
+```bash
+export NANOCHAT_BASE_DIR="$(mktemp -d)"
+bash runs/experiment.sh --dry-run
+bash runs/experiment.sh
+```
+
+The runner writes logs, evaluations and the submission kit under
+`$NANOCHAT_BASE_DIR/results/d16_final/`. Keep this directory and the checkpoints together.
+To continue an interrupted run, use the same cache, code and device settings with
+`bash runs/experiment.sh --resume`. On Kuma, see `slurm/final_run.sbatch` for the cluster settings.
+The packaging checker scans the shell script only. The training and packaging commands run through
+`project/runner.py`, so the checker may warn about indirect calls.
+
+**Research use only.** Verify answers independently and run generated code only in an isolated sandbox.
+
+## Course starter guide
+
+
 You get a fixed compute budget, counted in FLOPs, and an empty model. With that budget you train a small
 language model **from scratch**, to score as high as possible on a **hidden** suite of grade-school math and basic
 Python programming problems. Every model is evaluated the same way: one greedy answer per problem.
