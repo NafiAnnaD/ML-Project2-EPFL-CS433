@@ -1,14 +1,38 @@
 # CS-433 Project 2, Option A: Compute-Limited LLM Training for Math & Code
 
+Team: Marie Berbichashvili, Nafi Anna Dramé. We train a small nanochat model from scratch under the budget
+B = 3·10^18 FLOPs and study three levers: the SFT data mixture, the training noise of SFT, and model size at equal
+compute (isoFLOP study). The report is in the PDF submitted with this repository.
+
+| Submitted model | Value |
+|---|---|
+| Recipe | depth 16 (235M matrix parameters), 1.61B FineWeb pretraining tokens, balanced math-and-code SFT (400 steps), no RL |
+| Config | `configs/experiments/final.json` |
+| Validation score | 15.34 (mean over five SFT data orders: 15.24 ± 1.61) |
+| Pretraining loss | 0.969 bits per byte (0.96 predicted by the isoFLOP fit) |
+| Training compute | 2.685·10^18 FLOPs = 89.5% of B (pretraining 86.7%, SFT 2.8%) |
+
+## Setup
+
+Python ≥ 3.10 and [uv](https://docs.astral.sh/uv/). All versions are pinned in `uv.lock` (PyTorch 2.9.1, CUDA 12.8 build).
+
+```bash
+uv sync --frozen --extra gpu      # CUDA machine
+# uv sync --frozen --extra cpu    # laptop or Apple Silicon (development and notebook only)
+source .venv/bin/activate
+```
+
 ## Reproduce the final depth-16 model
 
 The archived validation run in `results/d16_final/` scored 15.34 and used 89.51% of the training budget.
 From the repository root on one L40S, use a fresh cache for each independent reproduction.
+**It takes about 7 hours on one NVIDIA L40S** (1 h of data preparation, 5.9 h of pretraining, then SFT,
+evaluation and packaging).
 
 ```bash
 export NANOCHAT_BASE_DIR="$(mktemp -d)"
 bash runs/experiment.sh --dry-run
-bash runs/experiment.sh
+bash runs/experiment.sh                # NPROC=<n> for n GPUs
 ```
 
 The runner writes logs, evaluations and the submission kit under
@@ -18,9 +42,62 @@ To continue an interrupted run, use the same cache, code and device settings wit
 The packaging checker scans the shell script only. The training and packaging commands run through
 `project/runner.py`, so the checker may warn about indirect calls.
 
+The submitted run (`results/d16_final/`) was produced this way from an empty cache: its nine data fingerprints
+match those of our earlier runs, `check_flops` passes at depth 16 and context 1,024, and the packaged submission
+scores exactly as the trained model.
+
+**The submission directory** (`policy/`, data manifest, data card, `experiment.sh`, `submission.json`) is 2.9 GB,
+too large for GitHub. TODO: where to obtain it.
+
 **Research use only.** Verify answers independently and run generated code only in an isolated sandbox.
 
-## Course starter guide
+## Reproduce the numbers of the report
+
+| Report | Script or config | Results |
+|---|---|---|
+| Pilots (pretraining data × SFT data) | `project/local_study.py`, `configs/experiments/local_pilot_*.json` | `results/d8_local_pilot_*`, `results/local_selection.json` |
+| SFT mixture, learning rate, length, continuation | `project/sft_study.py`, `optimize.py`, `short_sft_study.py`, `continuation_study.py`, with `configs/studies/*.json` | `results/d8_*`, `results/sft_study`, `results/optimization`, `results/short_sft_study`, `results/continuation` |
+| Depth-12 model | `project/scale_study.py`, `configs/studies/scale.json` | `results/d12_scale` |
+| Training noise (SFT data orders) | `slurm/d8_balanced_l40s.sbatch`, `slurm/d8_sft_seeds.sbatch`, `slurm/d16_sft_seeds.sbatch` | `results/d8_h100_sft_balanced`, `results/cluster_seeds`, `results/d16_sft_seeds` |
+| IsoFLOP study | `slurm/isoflop.sbatch`, `slurm/isoflop_extra.sbatch` | `results/isoflop` |
+| Fixed RL stage | `slurm/rl_quick.sbatch` | `results/rl_quick` |
+| Final model | `runs/experiment.sh`, `slurm/final_run.sbatch` | `results/d16_final` |
+| Train vs held-out loss | `project/generalization.py` | `results/generalization` |
+| Paired bootstrap | `python -m project.analyze <outputs.jsonl> ... --out <dir>` | printed and written to `<dir>` |
+| All figures and the data analysis | `notebooks/report_analysis.ipynb` (run from `notebooks/`) | `report/figures/` |
+
+The Mac runs used `DEVICE_TYPE=mps` and a micro-batch of 2; the cluster runs used one L40S. Scores of the same
+recipe differ by a few points between runs (see the report), so compare runs at the same settings.
+`project/local_study.py` selects a recipe and rewrites `configs/experiments/final.json`: do not run it on the
+submitted commit.
+
+## What we added to the course code
+
+- `configs/experiments/final.json`: the submitted recipe; `project/runner.py`: the experiment runner behind
+  `runs/experiment.sh` (checks the protected files, plans the budget, runs and logs every stage).
+- `project/`: the studies above, `analyze.py` (paired stratified bootstrap), `consolidate.py`,
+  `generalization.py`, `data_filters.py`.
+- `slurm/`: the Kuma (SCITAS) job scripts; `setup_kuma.sh` installs the environment on the cluster.
+- `scripts/chat_sft.py`: new option `--data-seed` (order of the SFT data; 42 keeps the default order).
+- `nanochat/gpt.py`: exact FLOP estimates for `check_flops`.
+- `notebooks/`, `results/`, `report/figures/`, `tests/`.
+
+The protected files of section 7 are unchanged (`project/protected_hashes.json`).
+
+## Tests
+
+```bash
+uv run --no-sync python -m pytest -q tests
+```
+
+## Acknowledgements
+
+The code is a fork of the course starter kit, itself adapted from [nanochat](https://github.com/karpathy/nanochat)
+(Andrej Karpathy, MIT license). Training data comes from the course catalog: FineWeb, FineMath, CodeParrot, GSM8K,
+MBPP, TinyGSM, MetaMathQA, Magicoder OSS-Instruct and SmolTalk. Evaluation data comes from the GPT-3 arithmetic
+tasks, GSM8K, MAWPS and MBPP/MBPP+.
+
+## Course starter guide (unchanged)
 
 
 You get a fixed compute budget, counted in FLOPs, and an empty model. With that budget you train a small
