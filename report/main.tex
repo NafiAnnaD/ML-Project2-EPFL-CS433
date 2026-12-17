@@ -71,7 +71,7 @@ the budget.
 We keep the architecture, the tokenizer and the evaluation unchanged,
 and study two levers: the SFT
 recipe (data mixture, length and learning rate) and the model size
-(depth 8 to 16). Our first experiments ran on an Apple M5 with an 8-core GPU and 16 GB of unified memory; the later ones ran on NVIDIA L40S GPUs of the
+(depth 6 to 16). Our first experiments ran on an Apple M5 with an 8-core GPU and 16 GB of unified memory; the later ones ran on NVIDIA L40S GPUs of the
 EPFL Kuma cluster.
 
 Our contributions are: (i) a staged search from small pilots to
@@ -275,7 +275,7 @@ product; training FLOPs, and hence the budget, are unchanged.
 \section{Results}
 \label{sec:results}
 
-\textbf{Pilots.} The four pilots score 0.9 to 3.6
+\textbf{Pilots.} The four pilots score 0.9 to 3.7
 (Table~\ref{tab:all}), weak evidence for FineWeb with the math-and-code
 SFT mixture.
 
@@ -377,7 +377,7 @@ of our earlier runs, and its packaged submission scores exactly as the
 trained model. Its loss, 0.969 bits per byte (0.96 predicted), is our
 lowest. It scores 15.34 (arithmetic 6.0\%, GSM8K 12.2\%, Python word
 problems 42.0\%, MBPP 1.1\%), within the single-run noise of the
-depth-8 ($+1.87$ $[-1.04, +4.85]$) and depth-12 ($-0.59$) models. Over five SFT
+depth-8 cluster run (13.47; $+1.87$ $[-1.04, +4.85]$) and depth-12 ($-0.59$) models. Over five SFT
 data orders (Fig.~\ref{fig:seeds}), it averages $15.24 \pm 1.61$, with
 the submitted model as median, and beats the depth-8 model by $+2.62$
 (Welch $t$-test, $p = 0.02$; Mann--Whitney, $p = 0.03$). From the baseline, the math-and-code SFT
@@ -403,7 +403,7 @@ and~\ref{fig:arith}; examples in Appendix~\ref{app:examples}). In
 arithmetic, multiplication stays below 20\% and chained one-digit
 operations are almost never solved. In Python word problems, over 90\%
 of the programs run, so the errors are in the reasoning. MBPP-easy stays
-at 0--2\%: 30--44\% of the programs do not parse and another 34--36\%
+at 0--2.2\%: 30--44\% of the programs do not parse and another 34--36\%
 crash; unlike Python word problems, each MBPP problem asks for a
 different function, from only 446 training problems.
 
@@ -453,14 +453,13 @@ study uses single runs, and we could not test RL on a larger model.
 
 % ---------------------------------------------------------------------
 \section{Summary}
-Our balanced depth-8 recipe exceeds the course baseline 
-in a local run using only 5.8\% of the training budget. 
-Repeated SFT runs highlight the importance of data-order 
-variability. The isoFLOP study motivates our final depth-16 
-model, which reaches the predicted pretraining loss and 
-achieves a mean validation score of 15.24 across five 
-SFT data orders. MBPP remains a major limitation, and the 
-fixed RL stage does not improve the tested models.
+Our balanced depth-8 recipe already exceeds the course baseline
+using only 5.8\% of the budget. Repeated SFT runs show the importance
+of the data order. The isoFLOP study motivates our final depth-16
+model, which uses 89.5\% of the budget, reaches the predicted loss
+and scores 15.34 (15.24 on average over five SFT data orders). MBPP
+remains a major limitation, and the fixed RL stage does not improve
+the tested models.
 % ---------------------------------------------------------------------
 \clearpage
 % Not counted in the 4-page limit (200 to 400 words).
@@ -539,7 +538,8 @@ Table~\ref{tab:all} lists every run evaluated on the full validation suite.
   learning-rate fraction. Last column: score difference with the balanced
   depth-8 model and paired stratified bootstrap 95\% interval (2{,}000
   draws, validation problems resampled; training seeds not covered). Bold:
-  interval excludes zero. Mixtures and settings are in \texttt{configs/}.}
+  interval excludes zero. Mixtures and settings are in \texttt{configs/}.
+  Last row: the submitted model, trained on the cluster; no interval computed.}
   \label{tab:all}
   \setlength{\tabcolsep}{4pt}
   \begin{tabular}{lccccccc}
@@ -575,6 +575,9 @@ Table~\ref{tab:all} lists every run evaluated on the full validation suite.
     \midrule
     \multicolumn{8}{l}{\emph{d12, 8{,}000 pretraining steps on FineWeb}} \\
     balanced (400, 0.2)    & 13.0 & 10.2 & 40.5 & 0.0 & 15.93 & 28.4 & $+0.11$ $[-3.18, +3.26]$ \\
+    \midrule
+    \multicolumn{8}{l}{\emph{d16, final model (L40S), 12{,}320 pretraining steps on FineWeb}} \\
+    balanced (400, 0.2)    & 6.0 & 12.2 & 42.0 & 1.1 & 15.34 & 89.5 & -- \\
     \bottomrule
   \end{tabular}
 \end{table}
