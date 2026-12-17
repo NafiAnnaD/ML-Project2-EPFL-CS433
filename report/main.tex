@@ -1,0 +1,808 @@
+\documentclass[10pt,conference,compsocconf]{IEEEtran}
+
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\usepackage{graphicx}	% For figure environment
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{float}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+
+% Placeholder for short missing values, inline.
+% Remove every \fillin{...} before submitting.
+\newcommand{\fillin}[1]{\textcolor{red}{[#1]}}
+
+\begin{document}
+\title{Data Mixture, Model Size and Training Noise in a Small
+Math-and-Code Language Model under a Compute Budget}
+
+\author{
+  Marie Berbichashvili and Nafi Anna Dram\'e\\
+  \textit{EPFL, Switzerland}
+}
+
+\maketitle
+
+% ---------------------------------------------------------------------
+\begin{abstract}
+We train a language model from scratch to solve math and 
+code problems under a training budget of $3 \cdot 10^{18}$ 
+FLOPs, starting from the nanochat starter code [1]. We study 
+two design choices: the supervised fine-tuning (SFT) recipe 
+and model size. In local runs with identical SFT settings, 
+the balanced data mixture improves the validation score 
+of a depth-8 model from 9.44 to 15.81, exceeding the course 
+baseline (8.87) with only 5.8\% of the budget. Across five 
+SFT data orders, the first and balanced recipes score 
+$11.87 \pm 2.75$ and $12.62 \pm 0.95$, respectively, with 
+no statistically significant difference ($p=0.59$). 
+An isoFLOP study across three pretraining budgets finds 
+a loss-optimal model size scaling as $C^{0.51}$, at about 
+seven tokens per parameter. Based on these results, we 
+train a depth-16 model that reaches a validation loss 
+of 0.969 bits per byte and scores 15.34 using 89.5\% of 
+the budget. Across five SFT data orders, it achieves 
+$15.24 \pm 1.61$, compared with $12.62 \pm 0.95$ for the 
+balanced depth-8 model. The fixed reinforcement learning 
+stage reduces performance in all three tested runs, 
+while MBPP-easy remains a major limitation, with only 
+one problem solved by the final model.
+\end{abstract}
+
+% ---------------------------------------------------------------------
+\section{Introduction}
+
+Training a language model involves several stages, each with its own
+compute cost: pretraining on large text corpora, supervised fine-tuning
+on question--answer pairs and, optionally, reinforcement learning. This
+project asks how to train the most capable model for math and code
+problems with a fixed training budget of $B = 3\cdot10^{18}$ FLOPs. The
+score is the mean of the math accuracy (arithmetic~\cite{brown2020language},
+GSM8K-easy~\cite{cobbe2021training}) and the code accuracy (Python word
+problems from MAWPS~\cite{koncel2016mawps}, MBPP-easy~\cite{austin2021program}
+with MBPP+ tests from EvalPlus~\cite{liu2023evalplus}), measured with a fixed
+greedy solver. The course baseline, a 12-layer model pretrained on
+FineWeb, reaches 8.87 on the validation suite while using 35.2\% of
+the budget.
+
+We keep the architecture, the tokenizer and the evaluation unchanged,
+and study two levers: the SFT
+recipe (data mixture, length and learning rate) and the model size
+(depth 8 to 16). Our first experiments ran on an Apple M5 with an 8-core GPU and 16 GB of unified memory; the later ones ran on NVIDIA L40S GPUs of the
+EPFL Kuma cluster.
+
+Our contributions are: (i) a staged search from small pilots to
+full-length runs; (ii) a measurement of the training noise of SFT,
+as large as most differences between recipes; (iii) a small compute-equal
+comparison of model sizes; and (iv) an analysis of the failure modes,
+in particular on MBPP.
+
+\textbf{Related work.} For a fixed budget, Hoffmann et al.\ find that
+parameters and training tokens should grow in equal proportion; their
+compute-optimal Chinchilla model has 70B parameters trained on 1.4T
+tokens, i.e.\ 20 tokens per parameter~\cite{hoffmann2022training}. Adding the
+cost of inference favours smaller models trained on more
+tokens~\cite{sardana2024beyond}; inference is not charged here, so we
+apply the training-only optimum at small scale. On the data side, small
+models trained on targeted synthetic data, such as TinyGSM for
+grade-school math~\cite{liu2023tinygsm}, can rival much larger generic
+models, which motivates our study of the SFT mixture. Our starting
+point, nanochat~\cite{karpathy2025nanochat}, trains a 560M-parameter
+model (depth 20, 20 tokens per parameter, about $4\cdot10^{19}$ FLOPs,
+13 times our budget) that solves 4.6\% of GSM8K after SFT and 7.6\%
+after RL on GSM8K. Finally, fine-tuning outcomes are known to vary with
+the random seed: data order and weight initialization contribute
+comparable variance~\cite{dodge2020finetuning}.
+
+% ---------------------------------------------------------------------
+\section{Data}
+\label{sec:data}
+
+All data come from the course catalog and go through the official
+pipeline: exact deduplication, decontamination against the evaluation
+suite (13/8-word n-grams) and a seeded train/validation split.
+Table~\ref{tab:data} lists the sources used by our models. Pretraining
+of the final models uses FineWeb~\cite{penedo2024fineweb} only; FineMath and CodeParrot were used
+in pilot experiments (Section~\ref{sec:results}). On the SFT side, we
+add MetaMathQA~\cite{yu2024metamath} (its GSM8K-derived subset) and the
+Python subset of Magicoder~\cite{wei2024magicoder} to the baseline
+sources (GSM8K~\cite{cobbe2021training}, MBPP~\cite{austin2021program},
+TinyGSM~\cite{liu2023tinygsm} and SmolTalk~\cite{allal2025smollm2}).
+No source resembles the arithmetic subset. Our only own data
+selection is a rule-based filter (\texttt{project/data\_filters.py}),
+used in one exploratory study, which keeps Magicoder conversations of at
+most 512 tokens whose first Python block parses and defines a top-level
+function; it does not change any text, so $C_{\mathrm{data}} = 0$.
+Decontamination removed 5 MBPP, 5 SmolTalk and 1 TinyGSM training
+examples (Table~\ref{tab:data}). Most removals are related tasks rather
+than copies: an MBPP problem on the median of two sorted arrays matches
+the validation problem on the median of three numbers through their
+shared opening words. To look for near-duplicates below the n-gram
+threshold, we computed, for each GSM8K-easy and MBPP-easy validation
+problem, the highest word overlap (Jaccard) with a training question of
+the same source. The median is 0.30 and 0.34, and only 3 problems of
+each subset exceed 0.5; they share a template but not the task (e.g.\
+the cube sum of the first $n$ even numbers in validation, odd numbers
+in training). We find no leaked problem.
+
+\textbf{What the model sees during SFT.} The SFT mixture gives each
+source a number of passes; \texttt{chat\_sft} shuffles all resulting
+conversations together, so each source contributes in proportion to its
+number of conversations. Fig.~\ref{fig:mixture} shows these proportions,
+read from the training logs. In our first mixture, the synthetic TinyGSM
+problems make up 47\% of the conversations, while GSM8K and MBPP, the
+two sources whose format matches the evaluation, make up 13\% and 1.7\%.
+The balanced mixture raises them to 30\% and 5\% (multipliers 24 and
+64, TinyGSM 0.5). These shares describe the shuffled training pool, of
+which the 400 SFT steps consume only a part. The sources also differ in format and length
+(notebook, Section~1.2): all GSM8K and MetaMathQA answers end with a
+\texttt{\#\#\#\#} number, as scored on GSM8K-easy, and all TinyGSM and
+MBPP answers are short Python programs (median 225 and 141 tokens).
+Magicoder answers are much longer (median 664 tokens, 10\% above the
+1{,}024-token context), so they teach a different code format than the
+short functions of MBPP-easy.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/sft_mixture.pdf}
+  \caption{Share of each source among the SFT conversations, in the
+  first and in the balanced mixture.}
+  \label{fig:mixture}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Training sources after the official pipeline: content and the
+  evaluation subset it resembles, documents kept for training, exact
+  duplicates and contaminated documents removed. ``LLM'': generated by a
+  language model.}
+  \label{tab:data}
+  \footnotesize
+  \setlength{\tabcolsep}{2.5pt}
+  \begin{tabular}{@{}l>{\raggedright\arraybackslash}p{3.3cm}rrr@{}}
+    \toprule
+    Source & Content $\rightarrow$ closest eval subset & Train & Dupl. & Contam. \\
+    \midrule
+    \multicolumn{5}{@{}l}{\emph{Pretraining}} \\
+    FineWeb & web text (4 shards) $\rightarrow$ none & 4{,}182{,}360 & 4{,}070 & 0 \\
+    \midrule
+    \multicolumn{5}{@{}l}{\emph{SFT}} \\
+    GSM8K      & human word problems, steps and \texttt{\#\#\#\#} answer $\rightarrow$ GSM8K-easy & 7{,}100 & 0 & 0 \\
+    MetaMathQA & LLM rewrites of GSM8K problems $\rightarrow$ GSM8K-easy & 233{,}209 & 6{,}291 & 0 \\
+    TinyGSM    & LLM word problems solved by a Python function $\rightarrow$ Python math & 200{,}000 & 17{,}197 & 1 \\
+    MBPP       & human Python tasks with tests (never the test split) $\rightarrow$ MBPP-easy & 446 & 0 & 5 \\
+    Magicoder  & LLM Python tasks inspired by open-source code $\rightarrow$ MBPP-easy & 37{,}784 & 0 & 0 \\
+    SmolTalk   & instruction-following chat, partly LLM-generated $\rightarrow$ none & 46{,}000 & 129 & 5 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% ---------------------------------------------------------------------
+\section{Models and Methods}
+\label{sec:methods}
+
+\textbf{Pipeline.} Figure~\ref{fig:pipeline} (Appendix~\ref{app:extra})
+summarizes the pipeline of the final model and which stages differ from
+the baseline.
+
+
+\textbf{Models.} We use the unmodified nanochat
+architecture~\cite{karpathy2025nanochat}, a decoder-only
+Transformer with pre-normalization (RMSNorm), rotary
+position embeddings and a ReLU$^2$ MLP. A depth-$n$ model has width
+$64n$ and heads of dimension 128; depths 8, 12 and 16 cost
+$F = 6N + 12ndT = 3.0\cdot10^{8}$, $7.7\cdot10^{8}$ and
+$1.6\cdot10^{9}$ FLOPs per token. All models are trained from random
+initialization with the default Muon and AdamW optimizers, a context of
+1{,}024 tokens and 128 sequences per step.
+
+
+\textbf{Evaluation protocol.} Every model is evaluated on the full
+validation suite (638 problems) with the official greedy solver. To
+compare two models, we use a paired stratified bootstrap over problems
+(2{,}000 draws) and report a 95\% confidence interval of the score
+difference. This interval captures the uncertainty due to the finite set
+of problems, not the variability between training runs. To quantify SFT variability, we repeat each selected recipe with five
+data-order seeds (1--4 and 42, \texttt{--data-seed}) from the same
+pretrained checkpoint; as SFT stops before exhausting the pool, the seed
+changes both the order and the subset of examples seen. We report the
+mean and sample standard deviation; pretraining variability is not
+covered.
+To measure memorization, we also compare
+the per-token loss of the SFT model on training and held-out examples of
+GSM8K and MBPP.
+
+\textbf{Experimental design.} We proceed in stages, each informed by
+the previous one: (1) a $2\times2$ pilot crossing the pretraining data
+(FineWeb, or a FineWeb/FineMath/CodeParrot mixture) with the SFT mixture
+(baseline, or a math-and-code mixture), on depth-8 models with 300
+pretraining and 80 SFT steps; (2) a depth-8 model pretrained for 4{,}000
+steps on FineWeb, on which we vary the SFT learning rate, length and
+mixture; (3) further SFT variants from the best depth-8 checkpoint:
+learning rate, length, math- or code-heavy mixtures, continued
+pretraining on domain data, continued SFT and shorter SFT; (4) a
+depth-12 model with the best SFT recipe. At each stage we keep the
+highest validation score, and the lower compute in case of a tie. On the
+cluster, we then (5) reproduce the best depth-8 recipe, (6) repeat the
+SFT of the first and balanced mixtures with five data orders, and (7)
+pretrain models of depth 6 to 16 with the same pretraining compute,
+at three budgets, the larger ones followed by the balanced SFT; (8) we
+apply the fixed RL stage to three balanced SFT models. As in Approach~2 of
+Hoffmann et al.~\cite{hoffmann2022training}, we fit a parabola to the
+final validation loss as a function of $\log N$ at each budget, take its
+minimum as the loss-optimal size $N_{\mathrm{opt}}$, and fit a power law
+$N_{\mathrm{opt}} \propto C^a$ across budgets to choose the size of the
+final model. Each run sets its learning-rate decay to its own length. To isolate the effect of the data mixture, we also compare 
+the two mixtures locally using 400 SFT steps and an initial 
+learning-rate fraction of 0.2. The five-seed cluster 
+experiment, on the other hand, compares the complete SFT 
+recipes.
+
+\textbf{Compute.} Table~\ref{tab:compute} gives the compute of the baseline,
+of our depth-8 and depth-12 models and of the submitted model. The submitted model uses no RL. Our documented exploratory 
+experiments used an additional $6.29 \cdot 10^{18}$ FLOPs, 
+including the isoFLOP study, repeated SFT runs and RL 
+experiments. Shared training stages were counted only once. With the
+unmodified starter code, \texttt{check\_flops} fails for our
+configuration (depth 8, context 1{,}024) on both the Apple GPU and the
+L40S: the measured prefill FLOPs exceed the estimate by 8.3\%. We
+therefore changed only \texttt{estimate\_prefill\_flops} in
+\texttt{nanochat/gpt.py} to count the full $T\times T$ attention
+product; training FLOPs, and hence the budget, are unchanged.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Compute of the baseline and of our models (FLOPs and
+  share of $B = 3\cdot10^{18}$). $C_{\mathrm{RL}} = 0$ and
+  $C_{\mathrm{data}} = 0$ for all.}
+  \label{tab:compute}
+  \begin{tabular}{lccc}
+    \toprule
+    Model & $C_{\mathrm{pretrain}}$ & $C_{\mathrm{SFT}}$ & $C_{\mathrm{total}}$ \\
+    \midrule
+    Baseline (d12) & $1.02\cdot10^{18}$ (34.1\%) & $3.45\cdot10^{16}$ (1.2\%) & 35.2\% \\
+    d8, balanced   & $1.58\cdot10^{17}$ (5.3\%)  & $1.58\cdot10^{16}$ (0.5\%) & 5.8\% \\
+    d12, balanced  & $8.11\cdot10^{17}$ (27.0\%) & $4.06\cdot10^{16}$ (1.4\%) & 28.4\% \\
+    d16, final     & $2.60\cdot10^{18}$ (86.7\%) & $8.44\cdot10^{16}$ (2.8\%) & 89.5\% \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% ---------------------------------------------------------------------
+\section{Results}
+\label{sec:results}
+
+\textbf{Pilots.} The four pilots score 0.9 to 3.6
+(Table~\ref{tab:all}), weak evidence for FineWeb with the math-and-code
+SFT mixture.
+
+
+\textbf{SFT mixture, single runs.} At 400 SFT steps 
+and an initial learning-rate fraction of 0.2, the balanced 
+mixture scores 15.81, compared with 9.44 for the first 
+mixture. This corresponds to an improvement of 6.37 points 
+(95\% bootstrap CI: $[+3.65, +8.96]$), mainly driven 
+by improvements in arithmetic and GSM8K. However, this 
+comparison is based on a single training run per mixture.
+
+\textbf{Training noise.} On the cluster, the same 
+pretraining recipe reproduces the validation loss of the 
+local run (1.0841 vs 1.0842 bits per byte). The SFT scores, 
+however, differ: the balanced recipe scores 13.47 instead 
+of 15.81, while the first recipe scores 16.66 instead 
+of 11.05. The hardware and micro-batch size also differ 
+between these runs. 
+Fig.~\ref{fig:seeds} compares both SFT recipes across five data orders 
+using the same pretrained checkpoint. The balanced recipe 
+achieves $12.62 \pm 0.95$, compared with $11.87 \pm 2.75$ 
+for the first recipe. Although its mean score is higher, 
+the difference is not statistically significant 
+(Welch's t-test, $p=0.59$). The balanced recipe also 
+shows less variability across the five runs. These results 
+highlight a limitation of single-run comparisons: the 
+bootstrap over validation problems does not account for 
+variability between training runs.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/sft_seeds.pdf}
+  \caption{SFT repeated with five data orders on the same pretrained
+  checkpoint (L40S): each dot is one order, the bar its mean and the
+  shading one standard deviation. Diamonds: the single run of the same
+  recipe on the Apple GPU. Circle: the submitted model.}
+  \label{fig:seeds}
+\end{figure}
+
+
+\textbf{Further SFT variants do not improve the depth-8 model.} Other
+learning rates, SFT lengths and mixtures, and continued domain
+pretraining or SFT, all score between 10.6 and 15.2
+(Table~\ref{tab:all}). Given the variability observed across data orders, these single runs are not sufficient to establish a reliable ranking. For the balanced mixture, SFT runs of 100 and 200 steps achieve notably lower scores.
+
+\textbf{A larger model, single run.} A depth-12 model (15.93) does not
+significantly beat the depth-8 one ($+0.11$ $[-3.18, +3.26]$) for
+$4.9\times$ more compute (Fig.~\ref{fig:compute},
+Appendix~\ref{app:extra}).
+
+\textbf{Model size at equal compute.} Fig.~\ref{fig:isoflop} isolates
+the size: at each budget, all models receive the same pretraining
+FLOPs, so smaller models see more tokens. Each budget has a clear
+minimum, which moves to larger models as the budget grows: about 37M,
+69M and 122M parameters at $7.5\cdot10^{16}$, $2.5\cdot10^{17}$ and
+$7.5\cdot10^{17}$ FLOPs, always at about 7 tokens per parameter. The
+three minima lie on a power law $N_{\mathrm{opt}} \propto C^{0.51}$,
+close to the exponent 0.49 of Hoffmann et al.~\cite{hoffmann2022training}.
+Fitted on depths 8, 12 and 16, the parabola of the largest budget
+predicted 1.029 for depth 14, which then measured 1.030. Extrapolated to the $2.6\cdot10^{18}$
+pretraining FLOPs of our final run, the power law gives about 230M
+parameters, the size of depth 16, and a loss of about 0.96 bits per
+byte. Within a budget, the scores after SFT do not follow the loss
+(Fig.~\ref{fig:lossscore}, Appendix~\ref{app:extra}): the SFT noise is
+larger than the effect of the size. Averaged over sizes, the larger
+budget gives a lower loss (1.042 vs 1.108) and a higher score (14.7 vs
+12.5).
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/isoflop.pdf}
+  \caption{IsoFLOP study, as in Fig.~3 of Hoffmann et
+  al.~\cite{hoffmann2022training}. Left: final validation loss (bits per
+  byte, $2^{20}$ FineWeb tokens) against the matrix parameters $N$ at
+  three pretraining budgets $C$, with a parabola in $\log N$ and its
+  minimum. Right: the minima, the fitted power law extrapolated to our
+  final run, and 20 tokens per parameter (dashed). Star: the final run,
+  trained after the fit.}
+  \label{fig:isoflop}
+\end{figure*}
+
+\textbf{Effect of reinforcement learning.} Applied to the three
+balanced depth-8 models of seeds 1 to 3 ($10^{7}$ math and $10^{7}$
+code tokens), RL lowers the score from $12.6 \pm 1.0$ to $4.0 \pm 1.6$
+(paired $t$-test over the three seeds, $p = 0.02$). The mean reward
+starts at 0.11--0.16 on math and 0.35--0.40 on code, then falls to
+about zero within the first 100 steps
+(Fig.~\ref{fig:rl}, Appendix~\ref{app:extra}). The model is not short
+of reward at first: RL degrades it. The RL stage is fixed by the
+project (a policy gradient without a KL term), so we use no RL in the
+final model.
+
+\textbf{The final model.} We fixed its recipe before training it:
+depth 16, 1.61B pretraining tokens (6.9 per parameter), the balanced
+SFT in its default order, no RL. Trained once by the experiment runner
+from an empty data directory, it reproduces all nine data fingerprints
+of our earlier runs, and its packaged submission scores exactly as the
+trained model. Its loss, 0.969 bits per byte (0.96 predicted), is our
+lowest. It scores 15.34 (arithmetic 6.0\%, GSM8K 12.2\%, Python word
+problems 42.0\%, MBPP 1.1\%), within the single-run noise of the
+depth-8 ($+1.87$ $[-1.04, +4.85]$) and depth-12 ($-0.59$) models. Over five SFT
+data orders (Fig.~\ref{fig:seeds}), it averages $15.24 \pm 1.61$, with
+the submitted model as median, and beats the depth-8 model by $+2.62$
+(Welch $t$-test, $p = 0.02$; Mann--Whitney, $p = 0.03$). From the baseline, the math-and-code SFT
+data and the larger model each bring about half of our gain (+3.0
+and +2.6 of +6.4 points), the balanced mixture +0.75
+(Fig.~\ref{fig:gain}, Appendix~\ref{app:extra}).
+
+
+\textbf{Overfitting.} All pretraining runs consume less 
+than one epoch of FineWeb. During SFT, however, the gap 
+between training and held-out losses suggests substantial 
+overfitting. For the balanced depth-8 model, these losses 
+are 0.086 and 1.115 nats/token on GSM8K, and 0.016 and 
+1.426 on MBPP, respectively. Shorter SFT runs lead to 
+lower held-out losses on GSM8K, but also lower validation 
+scores (Fig.~\ref{fig:sftlength}, Appendix~\ref{app:extra}). This suggests a trade-off 
+between fitting the SFT data and improving downstream 
+performance.
+
+
+\textbf{Error analysis} (Appendix~\ref{app:extra}, Figs.~\ref{fig:code}
+and~\ref{fig:arith}; examples in Appendix~\ref{app:examples}). In
+arithmetic, multiplication stays below 20\% and chained one-digit
+operations are almost never solved. In Python word problems, over 90\%
+of the programs run, so the errors are in the reasoning. MBPP-easy stays
+at 0--2\%: 30--44\% of the programs do not parse and another 34--36\%
+crash; unlike Python word problems, each MBPP problem asks for a
+different function, from only 446 training problems.
+
+
+% ---------------------------------------------------------------------
+\section{Discussion}
+\label{sec:discussion}
+
+\textbf{Our scores in context.} Our depth-8 model uses less than 1\% of the
+compute of the nanochat d20 model~\cite{karpathy2025nanochat}, yet
+solves 4--12\% of GSM8K-easy against 4.6\% of the full GSM8K for d20.
+Our subset keeps problems of at most two steps, our SFT repeats GSM8K
+in the evaluation format, and TinyGSM pairs each problem with a Python
+solution, so that the interpreter does the arithmetic~\cite{liu2023tinygsm}.
+At our scale, the format of the SFT data matters more than general
+ability.
+
+\textbf{Hypotheses.} (H1) \emph{Compute-optimal scaling holds at our scale, at fewer
+tokens per parameter.} Our optimum grows with compute at the rate found
+by Hoffmann et al.~\cite{hoffmann2022training}, but at about 7 rather
+than 20 tokens per parameter, a ratio that Sardana et al.\ find less
+compute-efficient in their setting~\cite{sardana2024beyond}. Possible reasons are the Muon
+optimizer, the nanochat architecture and our count of $N$, which
+excludes the input embeddings; our fit also rests on only eleven
+runs. Their downstream accuracy follows the loss; ours does so only across
+budgets. (H2) \emph{MBPP needs code in pretraining.}
+MBPP accuracy grows log-linearly with model size, from models of 244M
+parameters upwards~\cite{austin2021program}; our models are smaller and
+pretrained on web text only, and 30--44\% of their programs do not even
+parse. A FineWeb/CodeParrot mixture at full length would test this; our
+pilots were too short to do so. (H3) \emph{Arithmetic fails for lack of
+arithmetic-formatted data.} No catalog source contains bare
+arithmetic, and we may not create any, which matches the low accuracy
+on multiplication and chains. (H4) \emph{The SFT noise comes from
+fitting a few repeated examples.} The balanced mixture uses multipliers of 24 for GSM8K 
+and 64 for MBPP, increasing the representation of these 
+sources in the SFT pool. Since training consumes only part 
+of this pool, the choice of data order also determines 
+which examples are seen. This may contribute to the 
+variability observed across runs.
+
+\textbf{Limitations.} The model selection uses the same validation
+suite as the reported scores, which makes the scores of the selected
+models optimistic; the final size was chosen on the FineWeb loss
+instead, so smaller sizes were not compared at full budget. The isoFLOP
+study uses single runs, and we could not test RL on a larger model.
+
+% ---------------------------------------------------------------------
+\section{Summary}
+Our balanced depth-8 recipe exceeds the course baseline 
+in a local run using only 5.8\% of the training budget. 
+Repeated SFT runs highlight the importance of data-order 
+variability. The isoFLOP study motivates our final depth-16 
+model, which reaches the predicted pretraining loss and 
+achieves a mean validation score of 15.24 across five 
+SFT data orders. MBPP remains a major limitation, and the 
+fixed RL stage does not improve the tested models.
+% ---------------------------------------------------------------------
+\clearpage
+% Not counted in the 4-page limit (200 to 400 words).
+\section*{Ethical Risks}
+We assessed our project with the Digital Ethics
+Canvas~\cite{hardebolle2023canvas}. We also considered the energy cost
+of training: the cluster accounting reported about 0.9~kg of CO$_2$
+equivalent for our 23 GPU hours on Kuma, while the training on a
+personal computer was not measured. Benchmark contamination is
+addressed by the official decontamination. We focus on the risk we
+judge most relevant: students relying on the model instead of learning.
+
+\textbf{Risk.} Our model solves math exercises and writes Python code.
+Its direct stakeholders would be students who use it to do their
+exercises: they would skip the practice the exercises are meant for,
+and, since most answers are wrong, they would also hand in wrong
+solutions or run incorrect code. Teachers are affected indirectly, as
+they can no longer tell whether submitted work reflects what students
+learned. For our model, the severity for learning is moderate and the
+likelihood of wrong answers is high; the risk to learning would grow
+with a more accurate model.
+
+\textbf{Evaluation.} We measured the error rate of the submitted model
+on the 638 validation problems: it answers 82.0\% of them incorrectly.
+On MBPP-easy, it solves 1 of 91 problems, and 32 of its 91 programs do
+not even parse. Generated code was only executed in the course sandbox, with time and memory limits. We could not measure the effect on learning itself, which would require a study with students.
+
+\textbf{How we took it into account.} We do not deploy the model, and we report its accuracy per subset rather than a single score, so that its limits are visible. We added a warning to the README and to the data card of the submission: the model is for research use only, its answers must be verified independently, and generated code must run only in an isolated sandbox. The main barrier is that the solver is fixed by the project: we could not add abstention, uncertainty estimates or refusals for homework-like requests.
+% ---------------------------------------------------------------------
+\section*{Acknowledgements}
+We thank the CS-433 teaching team for the project, the starter code
+and the baseline, and EPFL's SCITAS for access to the Kuma cluster
+through the course allocation, on which we ran the final model and all
+cluster experiments. The code builds on nanochat by Andrej
+Karpathy~\cite{karpathy2025nanochat} (MIT license).
+% ---------------------------------------------------------------------
+
+\bibliographystyle{IEEEtran}
+\bibliography{literatures}
+
+% ---------------------------------------------------------------------
+\clearpage
+\onecolumn
+\raggedbottom
+\appendices
+
+
+\noindent\textbf{Contents of the appendix} (not counted in the 4-page limit)\par\medskip
+\newcommand{\tocline}[4]{\noindent\hspace*{#1}\makebox[6.4em][l]{#2}#3\dotfill\ \pageref{#4}\par}
+\tocline{0em}{Appendix~\ref{app:runs}}{All runs (Table~\ref{tab:all})}{app:runs}
+\tocline{0em}{Appendix~\ref{app:extra}}{Additional figures}{app:extra}
+\tocline{2em}{Fig.~\ref{fig:gain}}{Gain over the baseline}{fig:gain}
+\tocline{2em}{Fig.~\ref{fig:pipeline}}{Training pipeline}{fig:pipeline}
+\tocline{2em}{Fig.~\ref{fig:code}}{Code failures}{fig:code}
+\tocline{2em}{Fig.~\ref{fig:rl}}{Fixed RL stage}{fig:rl}
+\tocline{2em}{Fig.~\ref{fig:lossscore}}{Pretraining loss vs.\ score}{fig:lossscore}
+\tocline{2em}{Fig.~\ref{fig:curves}}{IsoFLOP training curves}{fig:curves}
+\tocline{2em}{Fig.~\ref{fig:compute}}{Score vs.\ compute}{fig:compute}
+\tocline{2em}{Fig.~\ref{fig:sftlength}}{SFT length}{fig:sftlength}
+\tocline{2em}{Fig.~\ref{fig:arith}}{Arithmetic per problem type}{fig:arith}
+\tocline{0em}{Appendix~\ref{app:examples}}{Example answers}{app:examples}
+\tocline{0em}{Appendix~\ref{app:datacard}}{Data card and runner}{app:datacard}
+\tocline{0em}{Appendix~\ref{app:ai}}{Use of AI tools}{app:ai}
+\bigskip
+
+
+
+\section{All runs}
+\label{app:runs}
+Table~\ref{tab:all} lists every run evaluated on the full validation suite.
+
+\begin{table}[H]
+  \centering
+  \caption{All evaluated runs: validation accuracy (\%) per subset, score
+  and share of $B$. SFT settings in parentheses: steps and initial
+  learning-rate fraction. Last column: score difference with the balanced
+  depth-8 model and paired stratified bootstrap 95\% interval (2{,}000
+  draws, validation problems resampled; training seeds not covered). Bold:
+  interval excludes zero. Mixtures and settings are in \texttt{configs/}.}
+  \label{tab:all}
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{lccccccc}
+    \toprule
+    Run & Arith. & GSM8K & Py-math & MBPP & Score & \% $B$ & $\Delta$ vs.\ balanced [95\% CI] \\
+    \midrule
+    \multicolumn{8}{l}{\emph{Pilots, d8, 300 + 80 steps (pretraining + SFT)}} \\
+    web, baseline SFT      & 1.5 & 2.0 & 0.0 & 0.0 & 0.89 & 0.5 & {\boldmath$-14.93$ $[-17.52, -12.37]$} \\
+    web, domain SFT        & 6.5 & 4.1 & 4.0 & 0.0 & 3.65 & 0.5 & {\boldmath$-12.17$ $[-14.84, -9.53]$} \\
+    domain, baseline SFT   & 7.5 & 2.0 & 0.5 & 1.1 & 2.78 & 0.5 & {\boldmath$-13.03$ $[-15.68, -10.31]$} \\
+    domain, domain SFT     & 3.0 & 2.0 & 8.0 & 0.0 & 3.26 & 0.5 & {\boldmath$-12.55$ $[-15.17, -9.85]$} \\
+    \midrule
+    \multicolumn{8}{l}{\emph{d8, 4{,}000 pretraining steps on FineWeb}} \\
+    first mix (200, 0.8)   & 5.0 & 4.1 & 34.0 & 1.1 & 11.05 & 5.5 & {\boldmath$-4.77$ $[-7.73, -1.80]$} \\
+    first mix (200, 0.2)   & 8.5 & 6.1 & 20.5 & 0.0 & 8.78 & 5.5 & {\boldmath$-7.03$ $[-9.88, -4.17]$} \\
+    first mix (400, 0.2)   & 6.5 & 4.8 & 26.5 & 0.0 & 9.44 & 5.8 & {\boldmath$-6.37$ $[-8.96, -3.65]$} \\
+    balanced (400, 0.2)    & 24.0 & 12.2 & 27.0 & 0.0 & 15.81 & 5.8 & reference \\
+    balanced (400, 0.4)    & 14.0 & 10.9 & 36.0 & 0.0 & 15.22 & 5.8 & $-0.59$ $[-3.70, +2.12]$ \\
+    balanced (800, 0.2)    & 7.0 & 11.6 & 41.0 & 0.0 & 14.89 & 6.3 & $-0.92$ $[-3.74, +1.98]$ \\
+    math-heavy (600, 0.2)  & 9.0 & 10.2 & 21.0 & 2.2 & 10.60 & 6.1 & {\boldmath$-5.21$ $[-8.24, -2.17]$} \\
+    code-heavy (600, 0.2)  & 4.0 & 10.2 & 32.5 & 2.2 & 12.23 & 6.1 & {\boldmath$-3.59$ $[-6.73, -0.40]$} \\
+    balanced (200, 0.2)    & 16.0 & 6.1 & 14.0 & 0.0 & 9.03 & 5.5 & {\boldmath$-6.78$ $[-9.68, -3.98]$} \\
+    balanced (100, 0.2)    & 3.0 & 2.0 & 3.0 & 0.0 & 2.01 & 5.4 & {\boldmath$-13.80$ $[-16.54, -11.05]$} \\
+    \midrule
+    \multicolumn{8}{l}{\emph{d8, + 800 steps of domain pretraining}} \\
+    balanced (600, 0.2)    & 7.5 & 15.6 & 26.0 & 2.2 & 12.84 & 7.1 & $-2.98$ $[-6.06, +0.18]$ \\
+    code-heavy (600, 0.2)  & 9.0 & 12.9 & 37.0 & 0.0 & 14.73 & 7.1 & $-1.08$ $[-3.78, +1.82]$ \\
+    \midrule
+    \multicolumn{8}{l}{\emph{Continued SFT of d8 balanced, 100 steps}} \\
+    same mixture           & 23.0 & 6.8 & 24.5 & 0.0 & 13.58 & 5.9 & $-2.24$ $[-4.92, +0.36]$ \\
+    filtered Magicoder     & 18.0 & 10.2 & 28.0 & 0.0 & 14.05 & 5.9 & $-1.76$ $[-4.27, +0.72]$ \\
+    code-heavy, filtered   & 25.0 & 8.8 & 24.5 & 0.0 & 14.59 & 5.9 & $-1.23$ $[-3.73, +1.36]$ \\
+    \midrule
+    \multicolumn{8}{l}{\emph{d12, 8{,}000 pretraining steps on FineWeb}} \\
+    balanced (400, 0.2)    & 13.0 & 10.2 & 40.5 & 0.0 & 15.93 & 28.4 & $+0.11$ $[-3.18, +3.26]$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Additional figures}
+\label{app:extra}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.62\textwidth]{figures/gain_decomposition.pdf}
+  \caption{Gain over the course baseline, step by step: the
+  math-and-code SFT data of the depth-8 recipe, the balanced mixture,
+  and the final depth-16 model. Each step uses the mean over five SFT
+  data orders where they exist (the baseline is a single run). As the
+  score is the mean of the four subset accuracies, each bar splits
+  exactly by subset. Black tick: net change; whisker: one standard
+  deviation due to the SFT data order.}
+  \label{fig:gain}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \resizebox{\textwidth}{!}{%
+  \begin{tikzpicture}[
+      node distance=4mm and 5mm,
+      stage/.style={draw, rounded corners=2pt, align=center, font=\scriptsize,
+                    minimum height=13mm, text width=21mm, inner sep=2pt},
+      fixed/.style={stage, fill=gray!12, draw=gray!70, text=gray!40!black},
+      ours/.style={stage, fill=red!12, draw=red!70!black, line width=0.9pt},
+      off/.style={stage, dashed, text=gray, draw=gray},
+      arrow/.style={-{Stealth[length=2mm]}, thick},
+      note/.style={font=\tiny, text=gray!70!black, align=center},
+  ]
+  \node[ours] (data) {\textbf{1. Data}\\+ MetaMathQA,\\Magicoder (SFT)};
+  \node[fixed, right=of data] (tok) {\textbf{2. Tokenizer}\\fixed BPE\\32,768 tokens};
+  \node[ours, right=of tok] (pre) {\textbf{3. Pretraining}\\d16, FineWeb\\12{,}320 steps $\times$ 128\\(1.61B tokens)};
+  \node[ours, right=of pre] (sft) {\textbf{4. SFT}\\balanced math\\+ code mixture\\400 steps, low LR};
+  \node[off, right=of sft] (rl) {\textbf{5. RL}\\not used};
+  \node[fixed, right=of rl] (eval) {\textbf{6. Evaluation}\\official solver\\greedy, 638 val.};
+  \node[fixed, right=of eval] (sub) {\textbf{7. Submission}\\checkpoint\\+ data card\\+ runner};
+  \draw[arrow] (data) -- (tok);
+  \draw[arrow] (tok) -- (pre);
+  \draw[arrow] (pre) -- (sft);
+  \draw[arrow, dashed, gray] (sft) -- (rl);
+  \draw[arrow, dashed, gray] (rl) -- (eval);
+  \draw[arrow] (eval) -- (sub);
+  \node[note, below=1mm of pre] (preN) {$2.60 \cdot 10^{18}$ FLOPs\\86.7\% of $B$};
+  \node[note, below=1mm of sft] (sftN) {$8.44 \cdot 10^{16}$ FLOPs\\2.8\% of $B$};
+  \node[note, below=1mm of data] (dataN) {free ($C_{\mathrm{data}}=0$)};
+  \draw[arrow] ([yshift=-1mm]sftN.south) -- ++(0,-4mm) -| (eval.south);
+  \node[ours, text width=12mm, minimum height=4mm, font=\tiny,
+        below=8mm of data.south west, anchor=north west] (l1) {modified};
+  \node[fixed, text width=12mm, minimum height=4mm, font=\tiny, right=2mm of l1] (l2) {as baseline};
+  \node[off, text width=12mm, minimum height=4mm, font=\tiny, right=2mm of l2] {not used};
+  \begin{scope}[on background layer]
+    \node[draw=blue!60!black, dashed, rounded corners, inner sep=3mm,
+          fit=(pre)(sft)(rl)(preN)(sftN),
+          label={[font=\scriptsize, text=blue!60!black]above:%
+                 Training budget $B = 3\cdot10^{18}$ FLOPs (89.5\% used)}] {};
+  \end{scope}
+  \end{tikzpicture}}
+  \caption{Training pipeline of the final depth-16 model. Red stages differ from
+  the course baseline, grey stages are unchanged; only the stages in the
+  blue box count towards the budget $B$.}
+  \label{fig:pipeline}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.62\textwidth]{figures/code_failures.pdf}
+  \caption{Outcome of each code answer, by first failure: syntax error,
+  error while running (including a missing function) or wrong result.
+  Labels in \%.}
+  \label{fig:code}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.62\textwidth]{figures/rl_collapse.pdf}
+  \caption{Fixed RL stage on three balanced depth-8 SFT models. Left:
+  validation score before and after RL. Right: mean reward of the
+  sampled answers during RL (thin: raw; thick: 10-step moving
+  average).}
+  \label{fig:rl}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.62\textwidth]{figures/loss_vs_score.pdf}
+  \caption{Score after the balanced SFT against the pretraining loss,
+  for the isoFLOP runs of the two larger budgets. Error bars: standard
+  deviation of the score over SFT data orders (Fig.~\ref{fig:seeds}).
+  Large hollow markers: mean of each budget. Star: the final model.}
+  \label{fig:lossscore}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.62\textwidth]{figures/isoflop_curves.pdf}
+  \caption{Validation loss during pretraining of every isoFLOP run, as
+  in Fig.~2 of Hoffmann et al.~\cite{hoffmann2022training}. Only the
+  final points are comparable across runs: earlier points come before
+  the learning-rate decay. Purple: the final run.}
+  \label{fig:curves}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.62\textwidth]{figures/score_vs_compute.pdf}
+  \caption{Validation score against training compute (pretraining and
+  SFT, logarithmic axis) for all runs evaluated on the full validation
+  suite.}
+  \label{fig:compute}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.62\textwidth]{figures/sft_length.pdf}
+  \caption{Balanced depth-8 model with SFT stopped after 100, 200 or
+  400 steps. Left: loss on 64 GSM8K training and held-out examples.
+  Right: validation score.}
+  \label{fig:sftlength}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.62\textwidth]{figures/arithmetic_types.pdf}
+  \caption{Arithmetic accuracy per problem type (validation set, 13 to
+  43 problems per type).}
+  \label{fig:arith}
+\end{figure}
+
+\section{Example answers}
+\sloppy
+\label{app:examples}
+Two answers of the depth-12 model on the validation set, verbatim.
+
+\noindent\emph{Python word problem} (\texttt{python\_math/\allowbreak xqNHNf18thgykLAa}): ``Ora had 4 Book. He
+mince each Book into 17 slices. How many Book slices did Ora make?''
+(expected 68).
+{\scriptsize
+\begin{verbatim}
+def solution() -> int:
+    total_slices = 4
+    slices_per_book = 17
+    total_slices_minced = total_slices / slices_per_book
+    result = total_slices_minced
+    return result
+\end{verbatim}
+}
+\noindent The program runs, but divides instead of multiplying (docstring
+removed here).
+
+\noindent\emph{MBPP} (\texttt{mbpp\_easy/339}): ``Write a python function to find the maximum occuring
+divisor in an interval. Your code should pass this test: \texttt{assert
+find\_Divisor(2,2) == 2}''.
+{\scriptsize
+\begin{verbatim}
+def find_Divisor(n, d):
+    occuringDivisor = int(n ** 2)
+    if ( occuringDivisor == 2):
+        return occuringDivisor
+    elif ( occuringDivisor == 1):
+        return occuringDivisor
+    else:
+        return occuringDivisor
+\end{verbatim}
+}
+\noindent The function has the right name and signature but does not
+use \texttt{d} and returns $n^2$ in every branch.
+
+\section{Data card and runner}
+\label{app:datacard}
+\textbf{Data card} (generated by the runner, \texttt{data\_card.json} of
+the submission). Team: Marie Berbichashvili, Nafi Anna Dram\'e.
+Pretraining: FineWeb, token sampling weight 1. SFT, in passes over each
+built source and subject to the 400-step cap: GSM8K 24, MBPP 64,
+TinyGSM 0.5, MetaMathQA 1, Magicoder 1, SmolTalk 0.1. All sources go
+through the official deduplication, decontamination and splits; no
+generated data and no neural data selection ($C_{\mathrm{data}} = 0$);
+no RL; trained from random initialization with the fixed FineWeb
+tokenizer.
+
+\textbf{Runner.} \texttt{NANOCHAT\_BASE\_DIR=<empty directory> NPROC=1
+bash runs/experiment.sh} rebuilds the submitted model from
+\texttt{configs/experiments/final.json}: \texttt{runs/experiment.sh}
+calls \texttt{project/runner.py}, which checks the protected files,
+then runs \texttt{prepare\_data}, \texttt{tok\_train},
+\texttt{check\_flops}, \texttt{base\_train}, \texttt{chat\_sft},
+\texttt{evaluate}, \texttt{make\_submission} and the evaluation of the
+packaged submission, and logs each stage in
+\texttt{results/d16\_final/}. Because these calls are in
+\texttt{runner.py}, \texttt{make\_submission} warns that
+\texttt{experiment.sh} does not call them; the run that produced the
+submitted model (7.1~h on one L40S, from an empty directory) shows that
+it does. \texttt{check\_flops} passes at depth 16 and context 1{,}024.
+
+\section{Use of AI tools}
+\label{app:ai}
+Following the ICLR author guidelines on LLM use\footnote{\url{https://iclr.cc/Conferences/2027/AIPolicyForAuthors}},
+we report how we used generative AI tools.
+
+We chose the levers to study, designed the experiments, ran all experiments and took every decision about what to run next and which model to submit. Marie Berbichashvili built the experiment runner, the local study pipeline, the SFT experiments and the tests, with the help
+of ChatGPT (OpenAI). Nafi Anna Dram\'e did the cluster experiments and the final model with the help of Claude (Anthropic).  
+
+Nafi Anna Dram\'e used Claude (Anthropic) as an assistant for:
+suggesting experiment ideas, which we then selected (the isoFLOP study,
+repeated SFT data orders and the test of the RL stage); debugging code;
+writing the job scripts for the Kuma cluster and the \texttt{--data-seed}
+option; writing the analysis code (statistical tests and figures);
+formulating, from our questions, interpretations of the results and the
+hypotheses of the Discussion; drafting parts of the report and of the
+README (such as the section on how to run the code); correcting the
+English; setting up the Kuma cluster; and summarizing the cited papers
+and checking our citations against their PDFs.  
+
+
+Marie Berbichashvili used ChatGPT (OpenAI) to better understand
+the project requirements and underlying concepts, assist with
+drafting and refining parts of the report, correct grammatical
+errors, and improve the clarity and coherence of the writing.
+She also occasionally used it to help interpret experimental
+results, explore possible next steps, and cross-check reported
+results against experimental logs. All final decisions regarding
+the experimental direction were made by the authors.
+
+No training data was generated with AI. All AI-written code was reread
+and run by us, every number comes from the logs in our repository, and
+we reviewed all AI-assisted analyses and text and take responsibility
+for the final content.
+
+\end{document}

@@ -46,8 +46,7 @@ The submitted run (`results/d16_final/`) was produced this way from an empty cac
 match those of our earlier runs, `check_flops` passes at depth 16 and context 1,024, and the packaged submission
 scores exactly as the trained model.
 
-**The submission directory** (`policy/`, data manifest, data card, `experiment.sh`, `submission.json`) is 2.9 GB,
-too large for GitHub. TODO: where to obtain it.
+**The submission directory** (`policy/`, data manifest, data card, `experiment.sh`, `submission.json`) is 2.9 GB, too large for GitHub. It is stored on the Kuma cluster at `/home/ndrame/ML-Project2-EPFL-CS433/results/d16_final/submission` and is available on request.
 
 **Research use only.** Verify answers independently and run generated code only in an isolated sandbox.
 
